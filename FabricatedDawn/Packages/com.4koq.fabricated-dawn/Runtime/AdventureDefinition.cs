@@ -27,6 +27,7 @@ namespace FabricatedDawn
         public string requiredEvent;
         public string[] requiredEvents = Array.Empty<string>();
         public string visibleAfterPuzzle;
+        public string[] visibleAfterPuzzles = Array.Empty<string>();
         public string hiddenAfterPuzzle;
         public string hiddenAfterEvent;
         public ItemDefinition item;
@@ -35,11 +36,25 @@ namespace FabricatedDawn
         public string dialogueId;
         public string destinationRoom;
         public string solvesPuzzle;
+        // Optional reversible household action; its state is saved with events.
+        public string toggleEvent;
+        [TextArea] public string alternateResponse;
         public string unlocksRoom;
         [TextArea] public string response;
         [TextArea] public string lockedResponse;
         public bool checkpointAfter;
         public bool sceneHotspot;
+        public bool reverseView;
+        public float apparitionSeconds;
+        public bool apparitionApproaches;
+        public string afterApparition;
+    }
+
+    [Serializable]
+    public sealed class AdventureBackgroundState
+    {
+        public string afterPuzzle;
+        public Sprite background;
     }
 
     [Serializable]
@@ -60,6 +75,13 @@ namespace FabricatedDawn
         public Color placeholderColor = new Color(.22f, .28f, .24f);
         public Sprite presentBackground;
         public Sprite pastBackground;
+        public Sprite reverseBackground;
+        public string backgroundAfterPuzzle;
+        public Sprite changedBackground;
+        // Ordered visual milestones; the last completed state takes precedence.
+        public AdventureBackgroundState[] backgroundStates = Array.Empty<AdventureBackgroundState>();
+        public string lightsOffEvent;
+        public bool startReversed;
         public AdventureHotspot[] hotspots = Array.Empty<AdventureHotspot>();
     }
 

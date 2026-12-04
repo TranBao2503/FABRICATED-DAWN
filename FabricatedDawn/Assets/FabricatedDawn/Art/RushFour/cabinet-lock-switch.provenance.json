@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-02",
+  "use_case": "precise-object-edit",
+  "original": "Assets/FabricatedDawn/Art/RushFour/bedroom.png",
+  "unchanged_layout": "Approved two-storey floor plan, furniture footprints, green doorway and enclosed hall view, bed without books, desk with books, no new windows",
+  "closed": {
+    "output": "bedroom.png",
+    "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-81c62dd2-df96-4b32-a17b-051ea4b1238c.png",
+    "references": ["exec-8c1f2d32-2cee-420b-ac4e-7a407895ed44.png", "codex-clipboard-bb3bee47-f34d-40a9-89dc-a8b065472aed.png"],
+    "prompt": "Use case: precise-object-edit. Image1 EDIT TARGET: exact illustrated bedroom; Image2 REFERENCE ONLY for practical wardrobe hardware placement, do NOT copy its wardrobe design or wood color or logos. In Image1 change ONLY cabinet hardware in the tiny central hand-height area of the existing orange double-door wardrobe. Keep the two recessed brass vertical pull handles where they are. REMOVE the incorrectly offset keyhole that is far right of the right pull. Instead put a small ROUND recessed brass lock cylinder with a key slit DIRECTLY BELOW the right door's pull handle, aligned vertically with that handle, just like practical integrated furniture lock below a handle in Image2. Lock is set INTO the wooden right door, close to the central join, NOT a padlock and NOT a broad decorative keyhole escutcheon. Clearly plausible real furniture joinery and discreet scale, readable in game. Keep both doors closed. Preserve all other pixels and exact1672x941 canvas: room, bed, books on desk, ivory wall light switch and wire, green doorway and hall, lighting and same hand-painted medium. No added text or watermark."
+  },
+  "open": {
+    "output": "bedroom-open.png",
+    "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-6d47e8e7-4af2-4447-9072-a31c969a01e3.png",
+    "references": ["exec-81c62dd2-df96-4b32-a17b-051ea4b1238c.png"],
+    "prompt": "Use case: precise-object-edit. Edit target: exact approved illustrated bedroom. Create only its physically plausible WARDROBE OPEN state. Preserve identical camera, 1672x941 canvas, furniture outer footprint, all room/background, switch+wire, doorway and corridor, books and colors. The wardrobe LEFT leaf stays closed. Its RIGHT door (hinges on outer right side) swings OUTWARD toward viewer about105degrees. View now sees the INNER face of that right leaf. Keep door just to the right of cabinet and left of green doorway, not occluding hallway. Right cabinet half is open and shows neatly hung simple student shirts and folded clothes on two shelves, no notes or accessories. CRITICAL REAL FURNITURE HARDWARE: the integrated round key cylinder is directly below right pull handle on the OUTER face in closed reference. On open door INNER face, at exactly that same height just below handle and close to the free edge, show the SMALL plain dull brass rectangular surface-mounted BACK lock case (about3cm by4cm, two tiny screws) and short metal LATCH tongue at the free edge. The tongue retracts into case after unlocking. Show matching strike plate on central meeting edge of still-closed left leaf. No decorative escutcheon on inside, NO keyhole graphic on inner face, NO exterior hanging padlock, NO latch up high or far from edge. Small hardware realistic in scale but readable, not enormous. This is an open regular early2000s Vietnamese student wardrobe, NOT spooky. Exact same traditional hand-painted paper texture, restrained outlines, lighting, no UI or text."
+  },
+  "interaction": {
+    "open_puzzle": "M1_CABINET",
+    "light_state_event": "light-off:bedroom-2",
+    "light_switch_bounds": [0.660, 0.335, 0.033, 0.065],
+    "light_switch_mandatory": false,
+    "audio_added": false
+  }
+}

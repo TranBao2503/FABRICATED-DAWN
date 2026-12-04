@@ -1,0 +1,7 @@
+{
+  "tool": "OpenAI Imagegen built-in",
+  "source": "AssetVault/Story/fd-005_anh-gia-dinh/01_goc-chinh.png",
+  "prompt": "Use case: precise-object-edit. EDIT TARGET: the supplied framed family photograph game asset. Change ONLY the three facial regions: completely obscure the father's, mother's, and daughter's ENTIRE faces with dense, rough, matte BLACK INK/charcoal scribbling, as if somebody deliberately angrily blackened their faces on this physical photograph. Each face must be totally unrecognizable, from forehead to chin; no visible eyes, nose, mouth, or readable expression. Keep hair outside facial area, body poses, clothing, family composition, aged paper, all cracks and worn wooden frame EXACTLY unchanged. The marks should follow each face region with hand-scrawled irregular edges, not censor bars, pixelation, blur, smooth blank ovals, or holes. Preserve original muted hand-painted texture and subtle natural shading. Do NOT add blood, ghosts, glowing eyes, extra scratches elsewhere or any new object. Exactly ONE complete framed picture, centered and uncropped, same front-facing rectangular frame and framing proportions. Preserve genuine transparent alpha outside the frame; no floor, wall, drop shadow, environment, text, labels or UI. High-resolution transparent PNG, matching original canvas/composition.",
+  "scope": "Blacken all three faces; preserve photo frame, clothing, cracks and transparency. Separate variant, original retained.",
+  "visibility": "Ghost world only, after the M4 world-change door."
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "tool": "OpenAI Imagegen built-in",
+  "file": "bedroom.png",
+  "prompt": "Use case: precise-object-edit. Edit ONLY the placement of textbooks in this existing FABRICATED DAWN bedroom background. REMOVE the three stacked textbooks next to the pillow on the LEFT bed, filling the exposed area seamlessly with the same plain woven sedge mat. The bed must contain only the pillow and mat, with NO books anywhere on the bed. MOVE these textbooks onto the RIGHT study desk, combining them with the books already there into one modest neatly aligned stack of about five or six thin schoolbooks. Keep this single combined stack in the existing desk-book area, centered near x79% y76% of the whole image, left of the pen cup; keep most of the desk surface empty and keep the back-left desk area x62-69%, y63-70% clear for a separate key sprite. Preserve the pen cup, all existing furniture exactly, wooden wardrobe WITHOUT any paper/note/pin, open green doorway, accurately connected distant brown hallway door and green star hallway tiles, room's plain cement floor, viewpoint, framing, lighting, hand-painted muted gouache watercolor style and delicate outlines. Do not add any key, paper, letters, text, UI, new furniture, windows, doorway, people or other objects. No changes to mood or architecture. One opaque16:9 game background. Only move books from the bed onto the desk.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-5f9abc57-cc35-437c-91f0-46e89dff4224.png",
+  "changes": [
+    "Books moved off bed to desk",
+    "Desk hotspot follows visible book pile and completes once",
+    "Legacy unpack interaction removed from later bedroom",
+    "Explicit turn-around and sleep action buttons",
+    "Objective describes next action in the current room"
+  ]
+}

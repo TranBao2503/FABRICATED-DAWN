@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-01",
+  "tool": "OpenAI Imagegen built-in",
+  "file": "bedroom.png",
+  "prompt": "Use case: precise-object-edit. EDIT the existing FABRICATED DAWN bedroom2 game background. Remove ONLY the small pale paper note and its round pin from the RIGHT panel of the reddish wooden wardrobe (around x40-43% y38-45% of the full image). Replace the paper/pin area with uninterrupted matching reddish brown hand-painted wood grain, seamlessly aligned with the existing cabinet panel. Preserve absolutely everything else: exact image size/framing, wardrobe geometry/doors/panels, bed and books on left, desk and books/cup on right, open green doorway and the correctly aligned distant brown hallway door visible through it, existing light, watercolor/gouache brushwork, ink contours, plain grey bedroom cement floor, hallway green star tiles. Do not add any paper, notes, text, objects, key, people, windows, doors, lights, decorations or UI. No redraw/reposition of furniture or hallway, no changes to mood/color. One opaque16:9 production background. It is a very small object removal, not a redesign.",
+  "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-03decf7e-d69d-42d1-bc82-fd9338469b0b.png",
+  "scope": "Remove only the wardrobe note and pin. Preserve all architecture, portal, furniture and lighting. Narrative split: ordinary routine -> a few days later signs -> evening invitation."
+}

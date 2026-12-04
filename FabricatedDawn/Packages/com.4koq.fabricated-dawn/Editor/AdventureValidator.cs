@@ -73,13 +73,22 @@ namespace FabricatedDawn.Editor
                     if (!Finite(h.bounds.x) || !Finite(h.bounds.y) || !Finite(h.bounds.width) || !Finite(h.bounds.height) ||
                         h.bounds.width <= 0 || h.bounds.height <= 0 || h.bounds.xMin < 0 || h.bounds.yMin < 0 ||
                         h.bounds.xMax > 1 || h.bounds.yMax > 1) errors.Add("Invalid hotspot bounds: " + h.id);
-                    foreach (var puzzle in new[] { h.requiredPuzzle, h.visibleAfterPuzzle, h.hiddenAfterPuzzle }.Concat(h.requiredPuzzles ?? Array.Empty<string>()))
+                    foreach (var puzzle in new[] { h.requiredPuzzle, h.visibleAfterPuzzle, h.hiddenAfterPuzzle }
+                        .Concat(h.requiredPuzzles ?? Array.Empty<string>()).Concat(h.visibleAfterPuzzles ?? Array.Empty<string>()))
                         if (!string.IsNullOrEmpty(puzzle) && !puzzleIds.Contains(puzzle)) errors.Add("Puzzle has no producer: " + h.id + " -> " + puzzle);
                     if ((h.kind == InteractionKind.Pickup || h.kind == InteractionKind.UseItem) &&
                         (h.item == null || !Array.Exists(content.items, x => x == h.item))) errors.Add("Unknown item: " + h.id);
                     if (h.kind == InteractionKind.ReadClue && content.Clue(h.clueId) == null) errors.Add("Unknown clue: " + h.id);
                     if (h.kind == InteractionKind.Talk && content.Dialogue(h.dialogueId) == null) errors.Add("Unknown dialogue: " + h.id);
                     if (h.kind == InteractionKind.Travel && content.Room(h.destinationRoom) == null) errors.Add("Unknown destination: " + h.id);
+                    if (!Finite(h.apparitionSeconds) || h.apparitionSeconds < 0 || h.apparitionSeconds > 3)
+                        errors.Add("Invalid apparition duration: " + h.id);
+                    if (h.apparitionSeconds > 0) {
+                        if (h.hiddenAfterEvent != "interaction:" + h.id || h.artworkBounds.width <= 0 || h.artworkBounds.height <= 0)
+                            errors.Add("Apparition must be a one-shot visual event: " + h.id);
+                        if (!string.IsNullOrEmpty(h.afterApparition) && !room.hotspots.Any(x => x.id == h.afterApparition))
+                            errors.Add("Unknown apparition follow-up: " + h.id);
+                    }
                     if (!string.IsNullOrEmpty(h.unlocksRoom) && content.Room(h.unlocksRoom) == null) errors.Add("Unknown unlock: " + h.id);
                 }
             }

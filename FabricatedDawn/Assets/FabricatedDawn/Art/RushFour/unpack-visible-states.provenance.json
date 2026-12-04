@@ -1,0 +1,32 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-02",
+  "stateOrder": [
+    {
+      "file": "bedroom.png",
+      "puzzle": null,
+      "source": "exec-52d81a9c-5dfd-4112-a582-93a3772c4624.png",
+      "prompt": "Use case: precise-object-edit. EDIT TARGET: the provided approved 1672x941 hand-painted Vietnamese student bedroom game background. Make its BEFORE UNPACKING state. ONLY two small local object edits: (1) Put a modest untidy pile of two ordinary clean cotton student shirts and two folded trousers on the bamboo BED MAT in front of the pillow, centered approximately x=280,y=765 with total bounds x=180..365,y=690..825. Same muted cream, pale blue, olive and beige clothing colors as the wardrobe in this game, normal small human clothes scale. Keep pillow visible. (2) On the DESK ONLY, where the tidy textbook stack is now at x1260..1410,y645..755, replace that already-neat stack with those same three or four plain blue/green/red school textbooks lying slightly misaligned, one notebook partly open on top. All books remain on the DESK, keep their overall cluster within x1235..1450,y625..770, do not move pen cup. No writing is required. Keep wardrobe CLOSED with recessed round lock directly BELOW right pull handle, exact wardrobe doors, ivory wall light switch+wire, room furniture/architecture and hallway-through-door view completely unchanged. Same warm light and traditional hand-painted paper texture. No UI, people, windows, added furniture, letters, note or watermark. Exact canvas and fixed camera."
+    },
+    {
+      "file": "bedroom-open.png",
+      "puzzle": "M1_CABINET",
+      "source": "exec-d083a50c-6de5-464f-b89f-2725f2518210.png",
+      "prompt": "Use case: precise-object-edit. IMAGE1 EDIT TARGET is exact approved bedroom with OPEN wardrobe and its inner lock case and latch. IMAGE2 supports ONLY the exact positions and shapes of the unpacked clothes on bed and open notebook on desk. Create the intermediate state JUST AFTER UNLOCKING, BEFORE PUTTING CLOTHES AWAY. Preserve Image1 camera, room, OPEN wardrobe door angle, hinges, inside metal lock case/latch/strike, green doorway/hall view, ivory switch and wire, furniture and lighting. ONLY edits: empty the right-half wardrobe completely of all hanging shirts and folded clothing, leave the wooden hanger rail and empty wooden shelves intact. Copy the same small pile of cream/pale-blue shirts and olive/beige trousers from Image2 onto the exact same place of bed mat (left foreground next to and below pillow). Match Image2 DESK book arrangement with the open notebook lying on the blue/green/red textbooks, all books stay on desk. Leave left wardrobe door closed. No books in wardrobe. No random items in empty wardrobe. Identical1672x941 full scene, same traditional 2D painted paper finish and color palette. Absolutely no changes to architecture, bed, floor, table, windows, doorway, switch or lock. No characters, text, UI or presentation layout."
+    },
+    {
+      "file": "bedroom-clothes-stored.png",
+      "puzzle": "M1_DAY_CLOTHES",
+      "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-e80b36ea-eea4-4a1e-9273-4c6e11b09fb5.png",
+      "prompt": "Use case: precise-object-edit. IMAGE1 is EDIT TARGET, exact approved1672x941 painted bedroom after putting clothes away but before arranging desk books. IMAGE2 is REFERENCE for the exact FOUR garments that were on bed before storing them. Correct ONLY the wardrobe contents in Image1. Remove the excessive clothes. Inside the opened RIGHT half of the wardrobe there must be EXACTLY TWO shirts total: one cream shirt and one muted light-gray/blue shirt, hanging on EXACTLY TWO wooden hangers, with a visible gap so each shirt is countable. These are the two shirts in the bed pile of Image2, same colors and student scale. On the BOTTOM shelf put EXACTLY TWO folded pairs of trousers total: ONE olive-green pair on the left and ONE beige pair on the right. Each is a SINGLE folded garment, no stack, no additional fabric layers that read as extra pairs. The MIDDLE shelf is completely EMPTY. Everything else inside the right compartment is empty wooden space. No other shirts, no jackets, no extra trousers, no extra hangers, no duplicated garments. This inventory is conserved: two shirts + two trousers before and after, only their location and folding/hanging changes. Bed stays completely clear of clothes. Preserve ALL other details and positions exactly: opened wardrobe door angle, inset lock below handle and visible inner lock box and latch, closed left cabinet door, green bedroom door and correct hall view, switch+wire, bed pillow, furniture, and the partly OPEN notebook on desk. Same full canvas, camera, lighting and traditional hand-painted paper medium. No new objects, architecture, labels, text or UI."
+    },
+    {
+      "file": "bedroom-tidy.png",
+      "puzzle": "M1_DAY_UNPACK",
+      "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-f959ae98-5f0a-4159-8e92-2fd194cfba85.png",
+      "prompt": "Use case: precise-object-edit. IMAGE1 EDIT TARGET is the approved tidy bedroom with closed stack of textbooks on desk but too many clothes inside wardrobe. IMAGE2 is the CORRECTED CLOTHING REFERENCE: exactly TWO shirts on two hangers (one cream, one muted gray-blue) and exactly TWO folded pairs of trousers on bottom shelf (one olive-green, one beige); empty middle shelf. Replace ONLY Image1 wardrobe contents with precisely those FOUR garments of Image2 in the exact same positions and sizes. No additional clothes, no additional hangers, no stacks of folded shirts, no extra trouser layers. The number of garments must be identical to Image2. Preserve Image1 desk with CLOSED neatly stacked books, pen cup, clean bed, exact existing wardrobe open door+inner lock case/latch and integrated lock placement, green doorway and hallway view, switch+wire, furniture positions, canvas1672x941, fixed camera, lighting, colors and hand-painted watercolor paper finish. Nothing changes outside inside-clothes area. No text, characters, UI or new objects."
+    }
+  ],
+  "constraints": "Clothes only enter wardrobe; books always remain on desk; approved architecture, integrated lock+inner latch and wall switch preserved.",
+  "clothingCountCorrection": "clothes-count-match.provenance.json"
+}

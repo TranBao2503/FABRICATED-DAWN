@@ -106,3 +106,31 @@
 .fd-rush .fd-door-transition .fd-card { background-color: #131b1c; border-width: 0; width: 1360px; }
 .fd-rush .fd-door-transition .fd-dialogue-title { color: #d9c8a2; }
 .fd-rush .fd-door-transition .fd-dialogue-body { color: #f1e6cd; font-size: 38px; }
+
+/* Exploration targets stay clickable without displaying their names. */
+.fd-quiet-hotspot, .fd-quiet-hotspot:hover, .fd-quiet-hotspot:focus, .fd-quiet-hotspot:active {
+    background-color: rgba(0, 0, 0, 0); border-color: rgba(0, 0, 0, 0);
+}
+.fd-rush .fd-quick-name { display: none; }
+.fd-rush .fd-quick-image { margin-right: 0; }
+.fd-rush .fd-quick-with-art { padding: 8px 12px; min-width: 88px; }
+.fd-rush .fd-quick-tray {
+    left: auto; right: 60px; width: 330px; flex-direction: column; align-items: stretch;
+}
+.fd-rush .fd-quick-tray .fd-caption { align-self: stretch; max-width: 330px; margin-right: 0; margin-bottom: 8px; font-size: 23px; }
+.fd-rush .fd-quick-scroll { width: 100%; min-height: 100px; flex-shrink: 0; }
+.fd-door-plaque {
+    position: absolute; left: 44%; top: 24%; width: 6%; height: 4.5%;
+    font-size: 30px; color: #382b1f; background-color: #bca16b;
+    border-color: #6e5736; border-width: 1px; -unity-text-align: middle-center;
+}
+.fd-turn-view {
+    position: absolute; right: 60px; top: 125px; min-height: 48px;
+    font-size: 24px; padding: 8px 22px; color: #f7ead0;
+    background-color: #3c4438; border-width: 1px; border-color: #797356;
+    border-radius: 8px;
+}
+.fd-turn-view:hover { background-color: #555e47; }
+
+/* The physical switch dims the scene without covering HUD or blocking clicks. */
+.fd-room-lights-off { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(10, 16, 26, .46); }

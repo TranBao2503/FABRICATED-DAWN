@@ -37,5 +37,28 @@
       "name": "hidden-room"
     }
   ],
-  "note": "Repainted with OpenAI Imagegen; provisional art awaiting team approval. Existing AssetVault objects retained. No character portraits generated for this version."
+  "note": "Repainted with OpenAI Imagegen; provisional art awaiting team approval. Existing AssetVault objects retained. No character portraits generated for this version.",
+  "hallwayCorrection": {
+    "date": "2026-11-27",
+    "tool": "OpenAI Imagegen built-in",
+    "prompt": "Use case: precise-object-edit. EDIT this existing 16:9 hand-inked matte-gouache point-and-click background, fixing ONLY impossible architecture around the RIGHT stairwell and bathroom door. Critical correction: the narrow pale bathroom door on the rear-right wall currently opens over a stair void. Create an unmistakable continuous full-width tiled rear landing / WALKABLE FLOOR STRIP at least one adult shoulder-width deep, joining the left main landing, going under the rear window, and continuing all the way across to the bathroom threshold. The entire bottom of that pale bathroom door must meet this SAME flat tiled floor, with 90cm clear standing space IN FRONT. No stairs, diagonal wall or rail may run across the door. Shift the rectangular stair opening toward the FRONT-RIGHT foreground, beginning BELOW the rear walkway, so descending stairs start at the FRONT edge of the landing, not at the bathroom threshold. Rebuild the low balustrade as a geometrically coherent L-shaped guard around the NEW opening, leaving a clear passage behind it from left floor to bathroom. Keep the bathroom door's center x=.80,y=.46 and its size and back-wall position unchanged. Keep all other doors, window, furniture, wall decor, camera, horizon, hand-drawn thin brown outlines, muted cream and sage palette, flat painted texture exactly as input. Add one subtle floor tile with a single missing green petal, centered near x=.56,y=.77 on unobstructed rear landing below the window; not a new item. No people, labels, UI, arrows, text or isometric diagram. It must visibly be possible to WALK to the bathroom across a continuous flat floor. Opaque complete environment.",
+    "past": "Derived from corrected hall, preserving floor and staircase geometry; restore concealed left door, family decor and dark outside window.",
+    "files": [
+      "hall.png",
+      "hall-past.png"
+    ]
+  },
+  "planCorrection": {
+    "date": "2026-11-27",
+    "tool": "OpenAI Imagegen built-in",
+    "promptFile": "plan-layout-prompts.json",
+    "supersedes": "hallwayCorrection",
+    "files": [
+      "bedroom.png",
+      "hall.png",
+      "hall-reverse.png",
+      "hall-past.png"
+    ],
+    "note": "Shared geometric camera guides derived from user floor plan. No hall windows or extra side doors. Past access reuses rear bedroom doorway."
+  }
 }

@@ -21,6 +21,23 @@ namespace FabricatedDawn
         public DialogueDefinition ActiveDialogue { get; private set; }
         public int DialogueLine { get; private set; }
         public AdventureRoom CurrentRoom => Content.Room(Story.State.roomId);
+        public bool IsRoomLightOff => !string.IsNullOrEmpty(CurrentRoom.lightsOffEvent) &&
+            Story.State.completedEvents.Contains(CurrentRoom.lightsOffEvent);
+
+        public Sprite BackgroundForView(bool reverse = false)
+        {
+            var room = CurrentRoom;
+            if (reverse && room.reverseBackground != null) return room.reverseBackground;
+            if (Story.State.world != WorldPhase.Present) return room.pastBackground;
+            var background = room.presentBackground;
+            if (room.changedBackground != null && !string.IsNullOrEmpty(room.backgroundAfterPuzzle) &&
+                Story.State.solvedPuzzles.Contains(room.backgroundAfterPuzzle)) background = room.changedBackground;
+            foreach (var state in room.backgroundStates ?? Array.Empty<AdventureBackgroundState>())
+                if (state != null && state.background != null && !string.IsNullOrEmpty(state.afterPuzzle) &&
+                    Story.State.solvedPuzzles.Contains(state.afterPuzzle)) background = state.background;
+            return background;
+        }
+
         public bool Completed => Story.State.ending == StoryEnding.Good ||
             (!string.IsNullOrEmpty(Content.completionPuzzleId) && Story.State.solvedPuzzles.Contains(Content.completionPuzzleId));
         public string Objective
@@ -63,6 +80,7 @@ namespace FabricatedDawn
             if (h == null) return false;
             var state = Story.State;
             return (string.IsNullOrEmpty(h.visibleAfterPuzzle) || state.solvedPuzzles.Contains(h.visibleAfterPuzzle)) &&
+                Array.TrueForAll(h.visibleAfterPuzzles ?? Array.Empty<string>(), state.solvedPuzzles.Contains) &&
                 (string.IsNullOrEmpty(h.hiddenAfterPuzzle) || !state.solvedPuzzles.Contains(h.hiddenAfterPuzzle)) &&
                 (string.IsNullOrEmpty(h.hiddenAfterEvent) || !state.completedEvents.Contains(h.hiddenAfterEvent)) &&
                 !(h.kind == InteractionKind.Pickup && h.item != null && state.completedEvents.Contains("pickup:" + h.item.id));
@@ -132,9 +150,19 @@ namespace FabricatedDawn
             if (!string.IsNullOrEmpty(h.solvesPuzzle)) Story.SolvePuzzle(h.solvesPuzzle);
             if (!string.IsNullOrEmpty(h.unlocksRoom) && !Story.State.unlockedRooms.Contains(h.unlocksRoom))
                 Story.State.unlockedRooms.Add(h.unlocksRoom);
+            string message = h.response;
+            if (!string.IsNullOrEmpty(h.toggleEvent))
+            {
+                if (Story.State.completedEvents.Contains(h.toggleEvent))
+                {
+                    Story.State.completedEvents.Remove(h.toggleEvent);
+                    message = h.alternateResponse;
+                }
+                else Story.CompleteEvent(h.toggleEvent);
+            }
             Story.CompleteEvent("interaction:" + h.id);
             return new InteractionResult { succeeded = true, checkpoint = h.checkpointAfter,
-                message = h.response, examinedArtwork = h.kind == InteractionKind.ReadClue ? h.artwork : null, clueId = h.kind == InteractionKind.ReadClue ? h.clueId : null };
+                message = message, examinedArtwork = h.kind == InteractionKind.ReadClue ? h.artwork : null, clueId = h.kind == InteractionKind.ReadClue ? h.clueId : null };
         }
 
         public bool AdvanceDialogue()

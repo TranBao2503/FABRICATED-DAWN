@@ -20,6 +20,17 @@
         "GDD scope: opening, separate shrine, chapters1–4, eight planned, no early final ending",
         "All active backgrounds and item icons resolve; people use replaceable stick figures",
         "Full opening and M1 route reaches the game without Prologue",
+        "Ordinary day has no note or scare and requires the meal before WC",
+        "Time skip follows finished routine, preserves belongings and opens later signs",
+        "Desk unpacking finishes once and never returns as a misleading later task",
+        "Wardrobe opening requires its key and persists in art across revisits and saves",
+        "Bedroom wall switch toggles repeatedly without gating chores and saves its state",
+        "Clothes move into the wardrobe before textbooks are arranged on the desk",
+        "Existing unpacked checkpoints show the tidy room without asking to store clothes again",
+        "Family photo appears only after the world change; M3 investigation needs no photo",
+        "Vanished fifth bowl removes its art, click target and stale tray hint across saves",
+        "Mirror follows wash, fleeting shadow, empty turn and handprint without replay",
+        "Only GDD M1/M2/M4 apparition beats exist; M4 glimpse and night cannot repeat",
         "M2 first wrong turn spends exactly one amulet charge; second produces Bad End",
         "M2 bedroom rescue also allows returning to the separate shrine",
         "M3 conclusions require all evidence and never expose the child's hidden cause",
@@ -29,7 +40,9 @@
         "M4 wrong paths retain evidence; map and two observations unlock stable route",
         "Side-door wrong item cannot consume anything or change the house",
         "One door action changes whole world and checkpoints at old entrance; sanctuary intact",
-        "M4 conclusion requires exits plus matching object, ends at milestone without final ending"
+        "M4 conclusion requires exits plus matching object, ends at milestone without final ending",
+        "Two hall camera directions remain available through M4 and preserve travel",
+        "Ghost hall uses its own aged reverse art instead of the daylight hall"
     ],
     "failed": []
 }

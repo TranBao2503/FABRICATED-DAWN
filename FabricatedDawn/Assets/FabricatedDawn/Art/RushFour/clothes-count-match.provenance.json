@@ -1,0 +1,31 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-02",
+  "assetDirectory": "F:/Ổ D/Project Dawn/FabricatedDawn/Assets/FabricatedDawn/Art/RushFour",
+  "conservedClothing": {
+    "shirts": 2,
+    "trousers": 2,
+    "colors": {
+      "shirts": [
+        "cream",
+        "muted gray-blue"
+      ],
+      "trousers": [
+        "olive-green",
+        "beige"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "file": "bedroom-clothes-stored.png",
+      "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-e80b36ea-eea4-4a1e-9273-4c6e11b09fb5.png",
+      "prompt": "Use case: precise-object-edit. IMAGE1 is EDIT TARGET, exact approved1672x941 painted bedroom after putting clothes away but before arranging desk books. IMAGE2 is REFERENCE for the exact FOUR garments that were on bed before storing them. Correct ONLY the wardrobe contents in Image1. Remove the excessive clothes. Inside the opened RIGHT half of the wardrobe there must be EXACTLY TWO shirts total: one cream shirt and one muted light-gray/blue shirt, hanging on EXACTLY TWO wooden hangers, with a visible gap so each shirt is countable. These are the two shirts in the bed pile of Image2, same colors and student scale. On the BOTTOM shelf put EXACTLY TWO folded pairs of trousers total: ONE olive-green pair on the left and ONE beige pair on the right. Each is a SINGLE folded garment, no stack, no additional fabric layers that read as extra pairs. The MIDDLE shelf is completely EMPTY. Everything else inside the right compartment is empty wooden space. No other shirts, no jackets, no extra trousers, no extra hangers, no duplicated garments. This inventory is conserved: two shirts + two trousers before and after, only their location and folding/hanging changes. Bed stays completely clear of clothes. Preserve ALL other details and positions exactly: opened wardrobe door angle, inset lock below handle and visible inner lock box and latch, closed left cabinet door, green bedroom door and correct hall view, switch+wire, bed pillow, furniture, and the partly OPEN notebook on desk. Same full canvas, camera, lighting and traditional hand-painted paper medium. No new objects, architecture, labels, text or UI."
+    },
+    {
+      "file": "bedroom-tidy.png",
+      "source": "C:/Users/Admin/.codex/generated_images/01a19c88-1fc1-7471-81e6-777d3b3bf819/exec-f959ae98-5f0a-4159-8e92-2fd194cfba85.png",
+      "prompt": "Use case: precise-object-edit. IMAGE1 EDIT TARGET is the approved tidy bedroom with closed stack of textbooks on desk but too many clothes inside wardrobe. IMAGE2 is the CORRECTED CLOTHING REFERENCE: exactly TWO shirts on two hangers (one cream, one muted gray-blue) and exactly TWO folded pairs of trousers on bottom shelf (one olive-green, one beige); empty middle shelf. Replace ONLY Image1 wardrobe contents with precisely those FOUR garments of Image2 in the exact same positions and sizes. No additional clothes, no additional hangers, no stacks of folded shirts, no extra trouser layers. The number of garments must be identical to Image2. Preserve Image1 desk with CLOSED neatly stacked books, pen cup, clean bed, exact existing wardrobe open door+inner lock case/latch and integrated lock placement, green doorway and hallway view, switch+wire, furniture positions, canvas1672x941, fixed camera, lighting, colors and hand-painted watercolor paper finish. Nothing changes outside inside-clothes area. No text, characters, UI or new objects."
+    }
+  ]
+}
