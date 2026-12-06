@@ -1,0 +1,11 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "Evening continuation is hidden until the group story is completed",
+        "Talking to any of the three friends reveals the same single next action",
+        "An already-completed legacy checkpoint opens the new action without replaying dialogue",
+        "Side door stays locked for wrong items and visibly changes to its unlocked state",
+        "Manager feet and click region are placed on the shrine floor"
+    ],
+    "failed": []
+}

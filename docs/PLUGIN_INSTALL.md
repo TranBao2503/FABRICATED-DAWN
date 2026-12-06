@@ -1,29 +1,15 @@
-# Cài và sử dụng
+# Công cụ hỗ trợ dự án
 
 ## Codex
 
-Plugin riêng tư đã được lưu vào tài khoản:
+Source plugin nằm ở `tools/fabricated-dawn-assistant`: hai skill `document-reader`, `unity-workflow` và các script Node. Xem [README plugin](../tools/fabricated-dawn-assistant/README.md).
 
-[Fabricated Dawn Assistant](https://chatgpt.com/plugins/plugins_6ae89af08fcc8191835a0a977cd9b105)
-
-Mở link và thêm/chọn plugin trong Codex. Nếu chat hiện tại chưa nạp skills, chọn plugin trong một chat mới. Gói gồm `document-reader` và `unity-workflow`; không có MCP server hoặc tool live Unity riêng.
-
-Google Docs dùng Google Drive đã kết nối với host. Workflow đọc không sửa tài liệu. Các script local cần Node.js; thao tác Unity cần Unity Editor.
+[Plugin riêng tư đã lưu trước đây](https://chatgpt.com/plugins/plugins_6ae89af08fcc8191835a0a977cd9b105) thuộc tài khoản ban đầu; không mặc định tài khoản khác đã cài hoặc có quyền. Plugin không có MCP server điều khiển Unity trực tiếp. Google Docs chỉ đọc.
 
 ## Unity
 
-Dự án đã chuẩn bị nằm trong `UnityProject` tại workspace. Thêm thư mục này vào Unity Hub, mở với **6000.6.6f1**, sau đó chọn **Tools > Fabricated Dawn > Toolkit**.
+Mở project **Game** với Unity **6000.6.6f1**. Scene chơi hiện tại là `Assets/FabricatedDawn/Chapters/Opening/Opening.unity`; menu Tools → Fabricated Dawn → Game.
 
-Muốn cài vào một dự án khác: mở Package Manager, chọn **Install package from tarball**, chọn `dist/com.4koq.fabricated-dawn-0.1.0.tgz`. Không cài chồng vào dự án đã có package cùng tên.
+Runtime đang dùng là `Game/Packages/com.4koq.fabricated-dawn`, phiên bản 0.2.0. Template và hai gói trong `tools/releases` là bản 0.1.0 cũ, phục vụ cài vào project mới hoặc tham khảo, **không cài chồng vào Game**.
 
-Gói ZIP plugin Codex lưu tại `dist/fabricated-dawn-assistant-0.1.0.zip`. Cả hai gói chỉ chứa mã công cụ, hướng dẫn và bản tổng hợp thiết kế; không chứa bản sao đầy đủ của Google Docs.
-
-## Bằng chứng đã chạy
-
-- Unity 6000.6.6f1 trả mã 0, biên dịch mã và tạo scene/dữ liệu.
-- 16/16 kiểm tra hành vi qua; scaffold chạy lại giữ nguyên catalog.
-- Báo cáo nội dung: 8 màn, 8 phòng, 13 vật phẩm, không có lỗi. Cảnh báo art/icon tạm và True Ending chưa duyệt là dự kiến.
-- Kiểm tra gói và helper: hai skill, JSON hợp lệ, đường dẫn tham chiếu tồn tại, mã Unity trong plugin trùng nguồn đã thử, installer giữ manifest và từ chối ghi đè, batch từ chối lệnh ngoài danh sách/Unity đang mở.
-- Chưa kiểm chứng thao tác UI trong Play mode hoặc build phát hành.
-
-Thông tin phiên bản để cập nhật sau này: plugin `plugins_6ae89af08fcc8191835a0a977cd9b105`, release `pluginrel_6ae89af316008191ae348a503ab650c9`, phiên bản `0.1.0`, riêng tư theo tài khoản.
+Kiểm tra installer: từ root repo chạy `node tests/plugin-checks.mjs`. Script dùng fixture riêng trong `tests/.tmp`, không thay project Game. Các báo cáo cũ nằm ở `archive/verification`; chúng không thay thế kiểm tra bản hiện tại.

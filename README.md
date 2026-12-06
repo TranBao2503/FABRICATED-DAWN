@@ -1,35 +1,31 @@
 # Fabricated Dawn
 
-Game kinh dị giải đố point-and-click Việt Nam của nhóm 1, lớp thiết kế game 65CNTT.
+Game kinh dị giải đố point-and-click Việt Nam, bối cảnh Hà Nội năm 2004. Project chính là **Game/**, Unity **6000.6.6f1**. Nội dung hiện có đã tách thành Mở đầu và Chapter 1–4, mỗi phần có scene và dữ liệu riêng.
 
-## Chơi bản hiện tại — Màn 1–4
+## Mở game
 
-1. Unity Hub → **Add project from disk** → chọn thư mục **`FabricatedDawn`** trong repo. Dùng Unity **6000.6.6f1**.
-2. Mở `Assets/FabricatedDawn/Scenes/RushDemo.unity`, nhấn **Play → Bắt đầu**.
-3. Khi cần dựng lại: **Tools → Fabricated Dawn → Demo Màn 1–4 → Chuẩn bị và mở**.
+1. Mở thư mục `Game` trong Unity Hub.
+2. Mở `Assets/FabricatedDawn/Chapters/Opening/Opening.unity`, bấm Play → Bắt đầu/Tiếp tục.
+3. Hoặc menu **Tools → Fabricated Dawn → Game → Mở game**. Các mục Mở Chapter 1–4 cho phép mở từng màn để làm việc.
 
-Mở đầu giới thiệu Nam và nhóm sinh viên Thủy Lợi thuê nhà ở Hà Nội năm 2004. Chơi liên tục tới hết Màn 4: sinh hoạt và điềm lạ → Vỗ Vai Ma → hỏi chuyện/đối chiếu chứng cứ → cầu thang lặp và cánh cửa đổi cả căn nhà. Phòng thờ là phòng riêng trên tầng 2. Nhân vật là người que tạm; chưa thêm âm thanh. Nền và thoại triển khai đang chờ nhóm duyệt.
+Trong Editor, mở riêng một chapter rồi Bắt đầu sẽ preview đúng phần đó với trạng thái đầu màn được lấy từ luồng chơi cũ. Khi chơi từ Mở đầu, game tự chuyển scene, giữ inventory, manh mối, lựa chọn và save. Chưa thêm menu chọn chapter cho người chơi.
 
-**Bản demo đầy đủ vẫn dự kiến 8 màn** với Bad End và ending thường. Cuối Màn 4 hiện là mốc tạm dừng phát triển, chưa phải ending thường.
+## Tìm đúng thư mục
 
-Xem [cách chơi, phạm vi, nguồn art và kiểm tra](docs/DEMO_1_4.md). Các scene `ChapterOne`, `StoryDemo` cũ được giữ để tham khảo; scene hiện tại là **RushDemo**.
+| Thư mục | Chứa gì |
+| --- | --- |
+| `Game/Assets/FabricatedDawn/Chapters/` | Game.asset, Mở đầu, Chapter01–04 và thiết lập dùng chung. |
+| `Game/Assets/FabricatedDawn/Art/` | Art dùng chung, giữ nguyên hình và GUID. |
+| `Game/Assets/FabricatedDawn/Development/LegacyScenes/` | Các scene demo/toolkit cũ, được loại khỏi danh sách build đang bật. |
+| `docs/` | Bàn giao, cách làm việc và bản đồ thư mục. |
+| `tools/` | Plugin Codex, template toolkit và gói phát hành cũ. |
+| `references/` | Ảnh tham khảo. |
+| `tests/` | Kiểm tra plugin/installer. Kiểm tra gameplay và chuyển scene nằm trong Game. |
+| `archive/` | Project scaffold, tài liệu và báo cáo cũ. |
 
-## Công cụ dự án
+- [Cách mở và sửa từng chapter](docs/CHAPTERS.md)
+- [Bàn giao cho người tiếp tục code](docs/HANDOFF.md)
+- [Bản đồ thư mục](docs/STRUCTURE.md)
+- [Kế hoạch](docs/PROJECT_PLAN.md)
 
-- **Fabricated Dawn Assistant**: plugin Codex đọc tài liệu và hỗ trợ phát triển Unity; [hướng dẫn](fabricated-dawn-assistant/README.md).
-- **Fabricated Dawn Toolkit**: UPM package trong `FabricatedDawn/Packages/com.4koq.fabricated-dawn`, có dữ liệu, inventory, tương tác, checkpoint và các công cụ Editor.
-- `UnityProject` là scaffold toolkit ban đầu; dùng **FabricatedDawn** để mở bản game hiện tại.
-- Google Docs gốc chỉ được đọc; không sửa, bình luận hay thay quyền chia sẻ.
-
-## Tài liệu
-
-- [Hướng dẫn demo 1–4](docs/DEMO_1_4.md)
-- [Kế hoạch dự án ban đầu](docs/PROJECT_PLAN.md)
-- [Bản đọc thiết kế](fabricated-dawn-assistant/skills/unity-workflow/references/project-brief.md)
-- [Hướng dẫn Unity Toolkit](FabricatedDawn/Packages/com.4koq.fabricated-dawn/README.md)
-
-## Kiểm tra
-
-**Tools → Fabricated Dawn → Demo Màn 1–4 → Kiểm tra mạch chơi** kiểm tra đường chơi đầy đủ, nhánh lỗi, checkpoint và giới hạn ending; chạy kèm bộ kiểm tra ChapterOne và StoryDemo cũ. Báo cáo JSON trong `FabricatedDawn/Assets/FabricatedDawn/Reports`.
-
-**Kiểm tra giao diện trong Play** chạy một tour UI trong Unity, kiểm tra vùng bấm và khung chữ; ảnh và báo cáo ở thư mục tạm `FabricatedDawn-RushUI`. Đây là kiểm tra bản chơi trong Editor, chưa phải xác nhận chất lượng bản build phát hành.
+Đây là cấu trúc dự án để phát triển game tiếp từ nội dung hiện có; chưa phải game hoàn thiện. Chapter 5–8 chưa được triển khai. Mục tiêu cuối vẫn đủ tám màn, Bad End và ending thường; chưa có âm thanh và nhân vật vẫn là người que. Google Docs gốc chỉ đọc.

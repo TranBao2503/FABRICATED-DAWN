@@ -1,0 +1,1336 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2006173a7e3ddc64b97823ec4a0bd8ab, type: 3}
+  m_Name: Chapter04
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureChapterDefinition
+  number: 4
+  title: "C\xE1nh c\u1EEDa tr\u1EDF v\u1EC1"
+  scenePath: Assets/FabricatedDawn/Chapters/Chapter04/Chapter04.unity
+  entryRoomId: M4_LOOP_A
+  rooms:
+  - id: M4_LOOP_A
+    title: "Chi\u1EBFu ngh\u1EC9 \xB7 ph\xF2ng 203"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 0
+    presentOnly: 1
+    nightScene: 1
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 70bc305fafe02ce429a9532a40d67907, type: 3}
+    pastBackground: {fileID: 21300000, guid: 70bc305fafe02ce429a9532a40d67907, type: 3}
+    reverseBackground: {fileID: 21300000, guid: 78d4e31ac3fa3274d8f7f0a3f47169a2, type: 3}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_MARK_A
+      label: "Nh\xECn \xF4 g\u1EA1ch tr\u01B0\u1EDBc ph\xF2ng ph\xEDa sau"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.2
+        y: 0.75
+        width: 0.08
+        height: 0.1
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M4_FIXED_A
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_MARK_A
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam ghi l\u1EA1i \u0111i\u1EC1u v\u1EEBa th\u1EA5y v\xE0o s\u1ED5."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_STAIRS_A
+      label: "Th\u1EED xu\u1ED1ng c\u1EA7u thang"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.735
+        y: 0.56
+        width: 0.25
+        height: 0.3
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_LOOP_B
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110i h\u1EBFt l\u1ED1i, c\u1EA3 nh\xF3m l\u1EA1i \u0111\u1EE9ng tr\u01B0\u1EDBc chi\u1EBFu ngh\u1EC9 c\u0169."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_WRONG_A
+      label: "Ph\xF2ng 203 \xB7 th\u1EED \u0111i l\u1ED1i n\xE0y"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_LOOP_B
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110i h\u1EBFt l\u1ED1i, c\u1EA3 nh\xF3m l\u1EA1i \u0111\u1EE9ng tr\u01B0\u1EDBc chi\u1EBFu ngh\u1EC9 c\u0169."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_ROUTE_A
+      label: "Theo d\u1EA5u g\u1EA1ch, t\xECm l\u1ED1i v\u1EC1 b\u1EBFp \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.49
+        y: 0.8
+        width: 0.13
+        height: 0.075
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M3_RENOVATION
+      - M1_ROUTE_CLUE
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles:
+      - M4_MARK_A
+      - M4_MARK_B
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_SIDE
+      solvesPuzzle: M4_LOOP
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: "\u0110\u1EEBng v\u1ED9i theo bi\u1EC3n ph\xF2ng. C\u1EA7n quan s\xE1t d\u1EA5u m\u1ED1c \u1EDF hai l\u01B0\u1EE3t v\xE0 \u0111\u1ED1i chi\u1EBFu s\u01A1 \u0111\u1ED3 s\u1EEDa nh\xE0."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_LOOP_B
+    title: "Chi\u1EBFu ngh\u1EC9 \xB7 ph\xF2ng 302"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 0
+    presentOnly: 1
+    nightScene: 1
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 70bc305fafe02ce429a9532a40d67907, type: 3}
+    pastBackground: {fileID: 21300000, guid: 70bc305fafe02ce429a9532a40d67907, type: 3}
+    reverseBackground: {fileID: 21300000, guid: 78d4e31ac3fa3274d8f7f0a3f47169a2, type: 3}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_MARK_B
+      label: "Nh\xECn \xF4 g\u1EA1ch tr\u01B0\u1EDBc ph\xF2ng ph\xEDa sau"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.2
+        y: 0.75
+        width: 0.08
+        height: 0.1
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M4_FIXED_B
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_MARK_B
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam ghi l\u1EA1i \u0111i\u1EC1u v\u1EEBa th\u1EA5y v\xE0o s\u1ED5."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_STAIRS_B
+      label: "Th\u1EED xu\u1ED1ng c\u1EA7u thang"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.735
+        y: 0.56
+        width: 0.25
+        height: 0.3
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_LOOP_A
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110i h\u1EBFt l\u1ED1i, c\u1EA3 nh\xF3m l\u1EA1i \u0111\u1EE9ng tr\u01B0\u1EDBc chi\u1EBFu ngh\u1EC9 c\u0169."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_WRONG_B
+      label: "Ph\xF2ng 302 \xB7 th\u1EED \u0111i l\u1ED1i n\xE0y"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_LOOP_A
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110i h\u1EBFt l\u1ED1i, c\u1EA3 nh\xF3m l\u1EA1i \u0111\u1EE9ng tr\u01B0\u1EDBc chi\u1EBFu ngh\u1EC9 c\u0169."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_ROUTE_B
+      label: "Theo d\u1EA5u g\u1EA1ch, t\xECm l\u1ED1i v\u1EC1 b\u1EBFp \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.49
+        y: 0.8
+        width: 0.13
+        height: 0.075
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M3_RENOVATION
+      - M1_ROUTE_CLUE
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles:
+      - M4_MARK_A
+      - M4_MARK_B
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_SIDE
+      solvesPuzzle: M4_LOOP
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: "\u0110\u1EEBng v\u1ED9i theo bi\u1EC3n ph\xF2ng. C\u1EA7n quan s\xE1t d\u1EA5u m\u1ED1c \u1EDF hai l\u01B0\u1EE3t v\xE0 \u0111\u1ED1i chi\u1EBFu s\u01A1 \u0111\u1ED3 s\u1EEDa nh\xE0."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_FATHER_GLIMPSE
+      label: "B\xF3ng ng\u01B0\u1EDDi tho\xE1ng qua c\u1EA7u thang"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.62
+        y: 0.22
+        width: 0.17
+        height: 0.5
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.62
+        y: 0.22
+        width: 0.17
+        height: 0.5
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: interaction:M4_FATHER_GLIMPSE
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1ED9t ti\u1EBFng ho khan. B\xF3ng ng\u01B0\u1EDDi \u0111\xE0n \xF4ng v\u1EE5t khu\u1EA5t ph\xEDa c\u1EA7u thang."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0.32
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_SIDE
+    title: "C\u1EEDa ph\u1EE5 sau b\u1EBFp"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 0
+    presentOnly: 1
+    nightScene: 1
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 0ab6c6e1d44373f43804c8e39a1be97a, type: 3}
+    pastBackground: {fileID: 21300000, guid: 0ab6c6e1d44373f43804c8e39a1be97a, type: 3}
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: M4_SIDE_DOOR
+    changedBackground: {fileID: 21300000, guid: 5f2772dc7e3b3e4469c05ed6c0b81e4e, type: 3}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_UNLOCK
+      label: "D\xF9ng ch\xECa m\u1EDF ch\u1ED1t m\u1ED9t v\u1EA1ch"
+      kind: 2
+      bounds:
+        serializedVersion: 2
+        x: 0.64
+        y: 0.405
+        width: 0.065
+        height: 0.13
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M3_RENOVATION
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: M4_LOOP
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M4_SIDE_DOOR
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 4e1c310acedce8744b87e34002f65f84, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_SIDE_DOOR
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ch\u1ED1t v\u1EEBa kh\xEDt d\u1EA5u tr\xEAn ch\xECa. C\u1EEDa ph\u1EE5 \u0111\xE3 m\u1EDF kh\xF3a."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_OPEN_DOOR
+      label: "M\u1EDF c\u1EEDa ph\u1EE5, b\u01B0\u1EDBc ra ngo\xE0i \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.51
+        y: 0.125
+        width: 0.19
+        height: 0.58
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 1
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: M4_SIDE_DOOR
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M4_SIDE_DOOR
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_PAST_ENTRY
+      solvesPuzzle: M4_CHANGED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\u1EEDa m\u1EDF. Ch\u1EC9 m\u1ED9t b\u01B0\u1EDBc ch\xE2n, c\u1EA3 nh\xF3m \u0111\xE3 tr\u1EDF l\u1EA1i l\u1ED1i v\xE0o \u2014 nh\u01B0ng to\xE0n b\u1ED9 c\u0103n nh\xE0 l\xE0 m\u1ED9t h\xECnh d\u1EA1ng kh\xE1c."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_SIDE_BACK
+      label: "Quay v\u1EC1 chi\u1EBFu ngh\u1EC9 \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.02
+        y: 0.53
+        width: 0.2
+        height: 0.1
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_LOOP_A
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_PAST_ENTRY
+    title: "L\u1ED1i v\xE0o \xB7 c\u0103n nh\xE0 n\u0103m x\u01B0a"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    pastBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_CHECK_EXIT
+      label: "Ki\u1EC3m tra c\xE1nh c\u1EEDa v\u1EEBa \u0111i qua"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.02
+        y: 0.53
+        width: 0.2
+        height: 0.13
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M4_EXIT_CLUE
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_EXIT
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam ghi l\u1EA1i \u0111i\u1EC1u v\u1EEBa th\u1EA5y v\xE0o s\u1ED5."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_CHECK_WINDOW
+      label: "Nh\xECn ra c\u1EEDa s\u1ED5"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.06
+        y: 0.26
+        width: 0.15
+        height: 0.23
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M4_WINDOW_CLUE
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_WINDOW
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam ghi l\u1EA1i \u0111i\u1EC1u v\u1EEBa th\u1EA5y v\xE0o s\u1ED5."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_PAST_UP
+      label: "L\xEAn chi\u1EBFu ngh\u1EC9 \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.675
+        y: 0.105
+        width: 0.325
+        height: 0.825
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_PAST_HALL
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_FAMILY_PHOTO
+      label: "B\u1EE9c \u1EA3nh gia \u0111\xECnh (?)"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.414
+        y: 0.271
+        width: 0.093
+        height: 0.128
+      visualClass: 
+      artwork: {fileID: 21300000, guid: f4c2d60a6b314de4aa22a3000b948bd3, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.4095
+        y: 0.249
+        width: 0.1
+        height: 0.178
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M3_PHOTO
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "1 b\u1EE9c \u1EA3nh gia \u0111\xECnh (?) nh\u01B0ng t\u1EA5t c\u1EA3 c\xE1c th\xE0nh vi\xEAn \u0111\u1EC1u b\u1ECB b\xF4i \u0111en m\u1EB7t nh\xECn kh\xF4ng r\xF5"
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_PAST_HALL
+    title: "H\xE0nh lang c\u0169 \xB7 m\u1ED9t c\u1EEDa ph\xF2ng v\u1EEBa hi\u1EC7n ra"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    reverseBackground: {fileID: 21300000, guid: 060c3d707548e2d47bcb9fe18188c811, type: 3}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_TO_HIDDEN
+      label: "C\u1EEDa ph\xF2ng trong \u1EA3nh \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_HIDDEN
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_PAST_DOWN
+      label: "Xu\u1ED1ng l\u1ED1i v\xE0o \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.735
+        y: 0.56
+        width: 0.25
+        height: 0.3
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_PAST_ENTRY
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_HIDDEN
+    title: "C\u0103n ph\xF2ng b\u1ECB s\u1EEDa m\u1EA5t"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_MATCH_OBJECT
+      label: "\u0110\u1ED1i chi\u1EBFu th\u1ECF v\u1EA3i v\u1EDBi \u1EA3nh"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.503
+        y: 0.411
+        width: 0.046
+        height: 0.091
+      visualClass: 
+      artwork: {fileID: 21300000, guid: 2c1188c621ab4b108b4b05567172214f, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.498125
+        y: 0.406
+        width: 0.05625
+        height: 0.1
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M4_OBJECT_CLUE
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_OBJECT
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam ghi l\u1EA1i \u0111i\u1EC1u v\u1EEBa th\u1EA5y v\xE0o s\u1ED5."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_CONFIRM
+      label: "C\u0103n nh\xE0 \u0111\xE3 kh\xE9p k\xEDn quanh ch\xFAng ta"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.12
+        y: 0.31
+        width: 0.36
+        height: 0.13
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles:
+      - M4_EXIT
+      - M4_WINDOW
+      - M4_OBJECT
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles:
+      - M4_EXIT
+      - M4_WINDOW
+      - M4_OBJECT
+      hiddenAfterPuzzle: M4_COMPLETE
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: M4_COMPLETE
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\u1EEDa ra kh\xF4ng c\xF2n, b\xEAn ngo\xE0i \u0111\xE3 \u0111\u1ED5i, c\u0103n ph\xF2ng trong \u1EA3nh l\u1EA1i hi\u1EC7n ra. Kh\xF4ng ph\u1EA3i ch\u1EC9 \u0111i l\u1EA1c. C\u1EA3 nh\xF3m \u0111ang b\u1ECB gi\u1EEF trong m\u1ED9t phi\xEAn b\u1EA3n kh\xE1c c\u1EE7a c\u0103n nh\xE0."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_HIDDEN_BACK
+      label: "Ra h\xE0nh lang c\u0169 \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.872
+        y: 0.12
+        width: 0.128
+        height: 0.67
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_PAST_HALL
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_REST
+      label: "C\u1EA3 nh\xF3m ng\u1ED3i l\u1EA1i t\xEDnh \u0111\u01B0\u1EDDng \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.3
+        y: 0.68
+        width: 0.36
+        height: 0.09
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M4_COMPLETE
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M4_MILESTONE
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  - id: M4_MILESTONE
+    title: "Cu\u1ED1i M\xE0n 4 \xB7 ph\xEDa sau c\xE1nh c\u1EEDa"
+    subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
+    chapter: 4
+    ending: 0
+    description: 
+    narration: "C\u0102N NH\xC0 KH\xD4NG C\xD2N L\u1ED0I RA\n\nB\u1ED1n ng\u01B0\u1EDDi hi\u1EC3u r\u1EB1ng mu\u1ED1n tho\xE1t, h\u1ECD ph\u1EA3i l\u1EA7n l\u1EA1i chuy\u1EC7n c\u0169 ngay trong nh\u1EEFng c\u0103n ph\xF2ng n\xE0y.\n\nM\xE0n 4 ho\xE0n t\u1EA5t \xB7 c\xE2u chuy\u1EC7n c\xF2n ti\u1EBFp."
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    pastBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M4_FINAL_FAMILY_PHOTO
+      label: "B\u1EE9c \u1EA3nh gia \u0111\xECnh (?)"
+      kind: 3
+      bounds:
+        serializedVersion: 2
+        x: 0.414
+        y: 0.271
+        width: 0.093
+        height: 0.128
+      visualClass: 
+      artwork: {fileID: 21300000, guid: f4c2d60a6b314de4aa22a3000b948bd3, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.4095
+        y: 0.249
+        width: 0.1
+        height: 0.178
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M3_PHOTO
+      dialogueId: 
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "1 b\u1EE9c \u1EA3nh gia \u0111\xECnh (?) nh\u01B0ng t\u1EA5t c\u1EA3 c\xE1c th\xE0nh vi\xEAn \u0111\u1EC1u b\u1ECB b\xF4i \u0111en m\u1EB7t nh\xECn kh\xF4ng r\xF5"
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  clues:
+  - id: M3_PHOTO
+    title: "\u1EA2nh gia \u0111\xECnh (?)"
+    body: "1 b\u1EE9c \u1EA3nh gia \u0111\xECnh (?) nh\u01B0ng t\u1EA5t c\u1EA3 c\xE1c th\xE0nh vi\xEAn \u0111\u1EC1u b\u1ECB b\xF4i \u0111en m\u1EB7t nh\xECn kh\xF4ng r\xF5"
+  - id: M4_FIXED_A
+    title: "D\u1EA5u m\u1ED1c \u1EDF chi\u1EBFu ngh\u1EC9"
+    body: "L\u01B0\u1EE3t th\u1EE9 nh\u1EA5t: tr\u01B0\u1EDBc c\u1EEDa ph\xF2ng ph\xEDa sau v\u1EABn l\xE0 \xF4 g\u1EA1ch b\xF4ng khuy\u1EBFt c\xE1nh. Bi\u1EC3n ph\xF2ng v\xE0 h\u01B0\u1EDBng c\u1EA7u thang tr\xF4ng kh\xF4ng gi\u1ED1ng l\xFAc s\xE1ng."
+  - id: M4_FIXED_B
+    title: "D\u1EA5u m\u1ED1c v\u1EABn c\xF2n nguy\xEAn"
+    body: "L\u01B0\u1EE3t k\u1EBF ti\u1EBFp: bi\u1EC3n ph\xF2ng \u0111\xE3 \u0111\u1ED5i, nh\u01B0ng \xF4 g\u1EA1ch khuy\u1EBFt c\xE1nh \u1EDF nguy\xEAn ch\u1ED7. S\u01A1 \u0111\u1ED3 s\u1EEDa nh\xE0 ch\u1EC9 \u0111\u01B0\u1EDDng t\u1EEB \u0111\xE2y v\u1EC1 ph\xEDa b\u1EBFp v\xE0 c\u1EEDa ph\u1EE5."
+  - id: M4_EXIT_CLUE
+    title: "C\u1EEDa sau kh\xF4ng d\u1EABn ra ng\xF5"
+    body: "C\xE1nh c\u1EEDa v\u1EEBa m\u1EDF \u0111\xE3 \u0111\u01B0a c\u1EA3 nh\xF3m tr\u1EDF v\u1EC1 l\u1ED1i v\xE0o. Ph\xEDa sau ch\u1EC9 c\xF2n m\u1ED9t b\u1EE9c t\u01B0\u1EDDng k\xEDn. C\u0103n nh\xE0 v\xE0 \u0111\u1ED3 \u0111\u1EA1c \u0111\u1EC1u \u0111\xE3 \u0111\u1ED5i c\xF9ng m\u1ED9t l\xFAc."
+  - id: M4_WINDOW_CLUE
+    title: "B\xEAn ngo\xE0i c\u1EEDa s\u1ED5"
+    body: "Ngo\xE0i c\u1EEDa s\u1ED5 kh\xF4ng c\xF2n l\xE0 ng\xF5 quen thu\u1ED9c. Nh\u1EEFng kho\u1EA3ng t\u1ED1i kh\xF4ng n\u1ED1i \u0111\u01B0\u1EE3c v\u1EDBi \u0111\u01B0\u1EDDng ph\u1ED1. Kh\xF4ng th\u1EC3 b\u01B0\u1EDBc ra theo l\u1ED1i n\xE0y."
+  - id: M4_OBJECT_CLUE
+    title: "C\u0103n ph\xF2ng trong \u1EA3nh"
+    body: "C\u0103n ph\xF2ng ph\xEDa sau v\u1ED1n \u0111\xF3ng k\xEDn nay \u0111\xE3 m\u1EDF \u0111\u01B0\u1EE3c. T\u1EE7 g\u1ED7, th\u1ECF v\u1EA3i v\xE0 ch\u1ED7 \u0111\u1EB7t \u0111\u1ED3 \u0111\u1EC1u gi\u1ED1ng \u1EA3nh gia \u0111\xECnh treo \u1EDF l\u1ED1i v\xE0o."
+  dialogues: []
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 4,\n    \"roomId\": \"M4_LOOP_A\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M1_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_WARD\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_INCENSE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_MATCHES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_BATTERIES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_SIDEKEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M1_ROUTE_CLUE\",\n        \"M1_BOWL_CLUE\",\n        \"M1_MIRROR_CLUE\",\n        \"M1_HAND_CLUE\",\n        \"M1_BALLOON_CLUE\",\n        \"M3_LEASE\",\n        \"M3_FAMILY\",\n        \"M3_GRANDMA\",\n        \"M3_NEIGHBOR\",\n        \"M3_RENOVATION\"\n    ],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\",\n        \"M1_CABINET\",\n        \"M1_DAY_CLOTHES\",\n        \"M1_DAY_UNPACK\",\n        \"M1_DAY_BIA\",\n        \"M1_DAY_BANG\",\n        \"M1_DAY_BAO\",\n        \"M1_DAY_MEAL\",\n        \"M1_DAY_COOK\",\n        \"M1_DAY_WASH\",\n        \"M1_ROUTE\",\n        \"M1_DAY_DONE\",\n        \"M1_SIGNS_BEGIN\",\n        \"M1_SIGNS_BIA\",\n        \"M1_SIGNS_BANG\",\n        \"M1_SIGNS_BAO\",\n        \"M1_BOWL\",\n        \"M1_WASHED\",\n        \"M1_MIRROR\",\n        \"M1_TURNED\",\n        \"M1_HAND\",\n        \"M1_NIGHT\",\n        \"M1_FLOAT\",\n        \"M1_NIGHT_WC\",\n        \"M1_BALLOON\",\n        \"M1_READY\",\n        \"DEMO_GAME_START\",\n        \"DEMO_CORNER_1\",\n        \"DEMO_CORNER_2\",\n        \"DEMO_CORNER_3\",\n        \"DEMO_CORNER_4\",\n        \"DEMO_M2_COMPLETE\",\n        \"M3_BEGIN\",\n        \"M3_ELDER\",\n        \"M3_EVIDENCE\",\n        \"M3_FACT_CRIME\",\n        \"M3_FACT_HIDDEN\",\n        \"M3_FACT_KIN\",\n        \"M3_COMPARE\",\n        \"M3_PACK\",\n        \"M4_BEGIN\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\",\n        \"pickup:M1_KEY\",\n        \"interaction:M1_DAY_KEY_PICK\",\n        \"interaction:M1_DAY_CABINET_USE\",\n        \"interaction:M1_DAY_PUT_CLOTHES\",\n        \"interaction:M1_DAY_PACK\",\n        \"interaction:M1_DAY_BED_OUT\",\n        \"interaction:M1_DAY_HALL_DOWN\",\n        \"interaction:M1_DAY_BIA\",\n        \"dialogue:M1_BIA_TALK\",\n        \"interaction:M1_DAY_BANG\",\n        \"dialogue:M1_BANG_TALK\",\n        \"interaction:M1_DAY_BAO\",\n        \"dialogue:M1_BAO_TALK\",\n        \"interaction:M1_DAY_RICE_0\",\n        \"interaction:M1_DAY_LIVING_KITCHEN\",\n        \"interaction:M1_DAY_COOK\",\n        \"interaction:M1_DAY_KITCHEN_BACK\",\n        \"interaction:M1_DAY_LIVING_UP\",\n        \"interaction:M1_DAY_HALL_WC\",\n        \"interaction:M1_DAY_WASH\",\n        \"interaction:M1_DAY_WC2_BACK\",\n        \"interaction:M1_DAY_HALL_SHRINE\",\n        \"interaction:M1_DAY_SHRINE_SIGN\",\n        \"interaction:M1_DAY_SHRINE_BACK\",\n        \"interaction:M1_DAY_HALL_BED\",\n        \"interaction:M1_DAY_REST\",\n        \"interaction:M1_DAYS_LATER_NEXT\",\n        \"interaction:M1_BIA\",\n        \"dialogue:M1_SIGNS_BIA_TALK\",\n        \"interaction:M1_BANG\",\n        \"dialogue:M1_SIGNS_BANG_TALK\",\n        \"interaction:M1_BAO\",\n        \"dialogue:M1_SIGNS_BAO_TALK\",\n        \"interaction:M1_BOWL_LOOK\",\n        \"interaction:M1_LIVING_UP\",\n        \"interaction:M1_HALL_WC\",\n        \"interaction:M1_WASH\",\n        \"interaction:M1_MIRROR\",\n        \"interaction:M1_TURN\",\n        \"interaction:M1_HAND\",\n        \"interaction:M1_WC2_BACK\",\n        \"interaction:M1_HALL_BED\",\n        \"interaction:M1_SLEEP\",\n        \"interaction:M1_NIGHT_OUT\",\n        \"interaction:M1_FLOAT\",\n        \"interaction:M1_NIGHT_TO_WC\",\n        \"interaction:M1_NIGHT_WASH\",\n        \"interaction:M1_NIGHT_RETURN\",\n        \"interaction:M1_BALLOON_RETURN\",\n        \"interaction:M1_RETURN_BED\",\n        \"interaction:M1_NEXT_EVENING\",\n        \"interaction:M1_END_GROUP\",\n        \"dialogue:M1_END_TALK\",\n        \"interaction:M1_TO_M2\",\n        \"interaction:DEMO_GAME_BEGIN\",\n        \"dialogue:DEMO_GAME_DIALOGUE\",\n        \"interaction:DEMO_CORNER_HOTSPOT_1\",\n        \"interaction:DEMO_CORNER_HOTSPOT_2\",\n        \"interaction:DEMO_CORNER_HOTSPOT_3\",\n        \"interaction:DEMO_CORNER_HOTSPOT_4\",\n        \"interaction:DEMO_RUN\",\n        \"interaction:DEMO_ESCAPE_UP\",\n        \"interaction:DEMO_ESCAPE_SHRINE\",\n        \"interaction:RUSH_MANAGER\",\n        \"dialogue:RUSH_MANAGER_TALK\",\n        \"interaction:RUSH_TO_M3\",\n        \"interaction:M3_READ_LEASE\",\n        \"interaction:M3_HOME_PHONE\",\n        \"interaction:M3_CALL_FAMILY\",\n        \"dialogue:M3_FAMILY_TALK\",\n        \"interaction:M3_CALL_GRANDMA\",\n        \"dialogue:M3_GRANDMA_TALK\",\n        \"interaction:M3_PHONE_BACK\",\n        \"interaction:M3_HOME_STREET\",\n        \"interaction:M3_ASK_NEIGHBOR\",\n        \"dialogue:M3_NEIGHBOR_TALK\",\n        \"interaction:M3_STREET_SHOP\",\n        \"interaction:M3_ASK_ELDER\",\n        \"dialogue:M3_ELDER_TALK\",\n        \"pickup:RUSH_WARD\",\n        \"interaction:M3_TAKE_WARD\",\n        \"pickup:RUSH_INCENSE\",\n        \"interaction:M3_BUY_INCENSE\",\n        \"pickup:RUSH_MATCHES\",\n        \"interaction:M3_BUY_MATCHES\",\n        \"pickup:RUSH_BATTERIES\",\n        \"interaction:M3_BUY_BATTERIES\",\n        \"interaction:M3_SHOP_BACK\",\n        \"interaction:M3_STREET_HOME\",\n        \"interaction:M3_HOME_BOARD\",\n        \"interaction:M3_FACT_CRIME\",\n        \"interaction:M3_FACT_HIDDEN\",\n        \"interaction:M3_FACT_KIN\",\n        \"interaction:M3_COMPARE\",\n        \"interaction:M3_BOARD_BACK\",\n        \"interaction:M3_HOME_PACK\",\n        \"pickup:RUSH_SIDEKEY\",\n        \"interaction:M3_TAKE_SIDEKEY\",\n        \"interaction:M3_PACK_GROUP\",\n        \"dialogue:M3_PACK_TALK\",\n        \"interaction:M3_LEAVE\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BED_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_PACK_ROOM\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_HIDDEN\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"

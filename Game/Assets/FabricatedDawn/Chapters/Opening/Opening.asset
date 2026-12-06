@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2006173a7e3ddc64b97823ec4a0bd8ab, type: 3}
+  m_Name: Opening
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureChapterDefinition
+  number: 0
+  title: "M\u1EDF \u0111\u1EA7u"
+  scenePath: Assets/FabricatedDawn/Chapters/Opening/Opening.unity
+  entryRoomId: RUSH_INTRO
+  rooms:
+  - id: RUSH_INTRO
+    title: "H\xE0 N\u1ED9i \xB7 n\u0103m 2004"
+    subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
+    chapter: 1
+    ending: 0
+    description: 
+    narration: "H\xC0 N\u1ED8I, N\u0102M 2004\n\nT\xF4i l\xE0 Tr\u1EA7n V\u0103n Nam, sinh vi\xEAn \u0110\u1EA1i h\u1ECDc Th\u1EE7y L\u1EE3i. T\xF4i c\xF9ng Bia, B\u0103ng v\xE0 B\u1EA3o thu\xEA chung m\u1ED9t c\u0103n nh\xE0 \u0111\u1EC3 ti\u1EC7n \u0111i h\u1ECDc.\n\nNh\xE0 v\u1ED1n c\u1EE7a h\u1ECD h\xE0ng b\xEAn n\u1ED9i. B\xE0 cho thu\xEA r\u1EBB, nh\u1EDD ch\xFAng t\xF4i tr\xF4ng nom v\xE0 gi\u1EEF y\xEAn t\u0129nh \u1EDF ph\xF2ng th\u1EDD tr\xEAn g\xE1c.\n\nH\xF4m \u1EA5y, t\xF4i tr\u1EDF v\u1EC1 sau bu\u1ED5i h\u1ECDc. B\u0103ng g\u1ECDi xu\u1ED1ng \u0103n c\u01A1m, c\xF2n t\xF4i v\u1EABn ch\u01B0a c\u1EA5t qu\u1EA7n \xE1o v\xE0 x\u1EBFp xong s\xE1ch v\u1EDF."
+    isTitleCard: 0
+    pastOnly: 0
+    presentOnly: 1
+    nightScene: 1
+    introCard: 1
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 2b888d01a2d311a4d9934920d307e926, type: 3}
+    pastBackground: {fileID: 21300000, guid: 2b888d01a2d311a4d9934920d307e926, type: 3}
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: RUSH_INTRO_NEXT
+      label: "B\u01B0\u1EDBc v\xE0o nh\u1EEFng ng\xE0y \u1EDF tr\u1ECD \u203A"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.33
+        y: 0.75
+        width: 0.34
+        height: 0.085
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M1_DAY_BEDROOM
+      solvesPuzzle: RUSH_INTRO_DONE
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110\xE3 t\u1EDBi l\u1ED1i ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+  clues: []
+  dialogues: []
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 1,\n    \"roomId\": \"RUSH_INTRO\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [],\n    \"solvedPuzzles\": [],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BED_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_PACK_ROOM\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_HIDDEN\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"

@@ -1,0 +1,10 @@
+{
+    "unityVersion": "",
+    "passed": [
+        "Locked background set and GUIDs match the approved snapshot",
+        "First-day rooms on both floors retain daylight",
+        "Night lighting survives the real ground-floor to upstairs chase route",
+        "Ghost-world lighting survives stairs, hidden room and checkpoint restore"
+    ],
+    "failed": []
+}

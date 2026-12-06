@@ -1,0 +1,93 @@
+using System;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+namespace FabricatedDawn.CaseFile
+{
+    public sealed partial class CaseFileAdventureUI
+    {
+        public AdventureCampaignDefinition campaign;
+        public AdventureChapterDefinition chapter;
+        private AdventureDefinition runtimeContent;
+        private bool chapterLoading;
+        private bool chapterPreview;
+        private static ChapterTransfer pendingChapter;
+        public string CheckpointPath => saves?.FilePath;
+
+        private sealed class ChapterTransfer
+        {
+            public string contentId, roomId, checkpoint, selectedItem, feedback, checkpointPath;
+        }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetChapterTransfer() => pendingChapter = null;
+
+        private void InitializeChapterContent()
+        {
+            if (campaign == null) return;
+            if (chapter == null || Array.IndexOf(campaign.chapters, chapter) < 0)
+                throw new InvalidOperationException("Scene has no chapter belonging to its game campaign.");
+#if UNITY_EDITOR
+            chapterPreview = chapter.number > 0 && pendingChapter == null;
+#endif
+            runtimeContent = campaign.CreateContent();
+            content = runtimeContent;
+        }
+
+        private bool ResumeChapterTransfer()
+        {
+            if (campaign == null || pendingChapter == null) return false;
+            var transfer = pendingChapter;
+            pendingChapter = null;
+            if (transfer.contentId != content.contentId || campaign.ChapterForRoom(transfer.roomId) != chapter)
+                throw new InvalidOperationException("Chapter transition does not match the destination scene.");
+            session.Restore(transfer.checkpoint);
+            saves = new CheckpointStore(transfer.checkpointPath, content.contentId);
+            if (!string.IsNullOrEmpty(transfer.selectedItem)) session.SelectItem(transfer.selectedItem);
+            feedback = transfer.feedback;
+            return true;
+        }
+
+        public void BeginCurrentChapter()
+        {
+            session = new AdventureSession(content);
+#if UNITY_EDITOR
+            // Opening a chapter directly in the Editor is a preview, not a chapter-select feature in the game.
+            if (chapterPreview)
+                session.Restore(chapter.editorPreviewCheckpoint);
+#endif
+            feedback = "Bắt đầu hành trình của Nam.";
+            Show(CaseFileScreen.Hud);
+        }
+
+        private void RestartGame()
+        {
+            chapterPreview = false;
+            session = new AdventureSession(content);
+            feedback = "Bắt đầu hành trình của Nam.";
+            Show(CaseFileScreen.Hud);
+        }
+
+        private void LateUpdate()
+        {
+            if (campaign == null || session == null || chapterLoading ||
+                (CurrentScreen != CaseFileScreen.Hud && CurrentScreen != CaseFileScreen.Ending)) return;
+            var destination = campaign.ChapterForRoom(session.CurrentRoom.id);
+            if (destination == null) throw new InvalidOperationException("Current room has no chapter scene.");
+            if (destination == chapter) return;
+            pendingChapter = new ChapterTransfer {
+                contentId = content.contentId, roomId = session.CurrentRoom.id,
+                checkpoint = session.Story.CaptureCheckpoint(), selectedItem = session.SelectedItemId,
+                feedback = feedback, checkpointPath = saves.FilePath
+            };
+            chapterLoading = true;
+            try { SceneManager.LoadSceneAsync(destination.scenePath, LoadSceneMode.Single); }
+            catch { chapterLoading = false; pendingChapter = null; throw; }
+        }
+
+        private void OnDestroy()
+        {
+            if (runtimeContent != null) Destroy(runtimeContent);
+        }
+    }
+}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 227845ab668d29345b63687bf9d9456b, type: 3}
+  m_Name: Game
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureCampaignDefinition
+  settings: {fileID: 11400000, guid: 4e75e41abd4a4224f8a11e6fff6bec81, type: 2}
+  chapters:
+  - {fileID: 11400000, guid: 0a4d034ba31dda043a292758e2cbd4b7, type: 2}
+  - {fileID: 11400000, guid: 76502feed749fea49968492f788230d2, type: 2}
+  - {fileID: 11400000, guid: 955db0a2d6015704c9e5ee8accb09bf4, type: 2}
+  - {fileID: 11400000, guid: a099cb208371a6043b9e2fe5b5699f64, type: 2}
+  - {fileID: 11400000, guid: a903707a88083894ea53a978fe6b116f, type: 2}

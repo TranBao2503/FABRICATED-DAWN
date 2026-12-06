@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40bac395c83864d4da9f8adfe51dcc60, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureDefinition
+  contentId: fabricated-dawn-rush-four-v1
+  startRoomId: RUSH_INTRO
+  isStoryDemo: 1
+  plannedChapterCount: 8
+  initialItems:
+  - {fileID: 11400000, guid: 47570f2c060d48f44bc2edd20d1c8ba0, type: 2}
+  initiallyUnlockedRooms:
+  - M1_BEDROOM
+  - M1_HALL
+  - M1_LIVING
+  - M1_KITCHEN
+  - M1_WC1
+  - M1_WC2
+  - M1_SHRINE
+  - M1_YARD
+  - M1_ALLEY
+  - M1_BED_NIGHT
+  - M1_HALL_NIGHT
+  - M1_WC_NIGHT
+  - M1_HALL_RETURN
+  - M1_LATER
+  - M1_READY
+  - DEMO_LIVING
+  - DEMO_CHASE_STAIRS
+  - DEMO_CHASE_HALL
+  - DEMO_BAD
+  - DEMO_M2_SHRINE
+  - RUSH_INTRO
+  - M3_HOME
+  - M3_PHONE
+  - M3_STREET
+  - M3_SHOP
+  - M3_BOARD
+  - M3_PACK_ROOM
+  - M4_LOOP_A
+  - M4_LOOP_B
+  - M4_SIDE
+  - M4_PAST_ENTRY
+  - M4_PAST_HALL
+  - M4_HIDDEN
+  - M4_MILESTONE
+  - M1_DAY_BEDROOM
+  - M1_DAY_HALL
+  - M1_DAY_LIVING
+  - M1_DAY_KITCHEN
+  - M1_DAY_WC1
+  - M1_DAY_WC2
+  - M1_DAY_SHRINE
+  - M1_DAY_YARD
+  - M1_DAY_ALLEY
+  - M1_DAYS_LATER
+  initialObjective: "H\xE0 N\u1ED9i, 2004 \xB7 Nh\u1EEFng ng\xE0y \u1EDF tr\u1ECD"
+  objectiveUpdates:
+  - afterPuzzle: RUSH_INTRO_DONE
+    text: "D\u1ECDn \u0111\u1ED3: t\xECm ch\xECa tr\xEAn b\xE0n, ch\u1ECDn ch\xECa r\u1ED3i m\u1EDF t\u1EE7."
+  - afterPuzzle: M1_CABINET
+    text: "C\u1EA5t ch\u1ED3ng qu\u1EA7n \xE1o tr\xEAn gi\u01B0\u1EDDng v\xE0o t\u1EE7."
+  - afterPuzzle: M1_DAY_CLOTHES
+    text: "X\u1EBFp g\u1ECDn gi\xE1o tr\xECnh tr\xEAn b\xE0n, r\u1ED3i xu\u1ED1ng ph\xF2ng kh\xE1ch."
+  - afterPuzzle: M1_DAY_UNPACK
+    text: "Xu\u1ED1ng ph\xF2ng kh\xE1ch, n\xF3i chuy\u1EC7n v\u1EDBi Bia, B\u0103ng, B\u1EA3o r\u1ED3i \u0103n c\u01A1m."
+  - afterPuzzle: M1_DAY_MEAL
+    text: "\u0102n c\u01A1m xong. L\xEAn WC t\u1EA7ng 2 r\u1EEDa m\u1EB7t."
+  - afterPuzzle: M1_DAY_WASH
+    text: "Gh\xE9 ph\xF2ng th\u1EDD \u0111\u1EC3 nh\u1EDB \u0111\u01B0\u1EDDng, r\u1ED3i v\u1EC1 ph\xF2ng ng\u1EE7 ngh\u1EC9."
+  - afterPuzzle: M1_ROUTE
+    text: "\u0110\xE3 nh\u1EDB l\u1ED1i \u0111i trong nh\xE0. V\u1EC1 gi\u01B0\u1EDDng ngh\u1EC9 khi xong b\u1EEFa c\u01A1m v\xE0 r\u1EEDa m\u1EB7t."
+  - afterPuzzle: M1_DAY_DONE
+    text: "M\u1ED9t ng\xE0y \u1EDF tr\u1ECD \u0111\xE3 qua. Nh\u1EEFng bu\u1ED5i h\u1ECDc v\xE0 b\u1EEFa c\u01A1m ti\u1EBFp t\u1EE5c."
+  - afterPuzzle: M1_SIGNS_BEGIN
+    text: "V\xE0i ng\xE0y sau \xB7 n\xF3i chuy\u1EC7n v\u1EDBi ba b\u1EA1n r\u1ED3i xem m\xE2m c\u01A1m."
+  - afterPuzzle: M1_BOWL
+    text: "L\xEAn WC t\u1EA7ng 2, b\u1EA5m v\xE0o v\xF2i n\u01B0\u1EDBc \u0111\u1EC3 r\u1EEDa m\u1EB7t."
+  - afterPuzzle: M1_MIRROR
+    text: "Ch\u1ECDn Quay l\u1EA1i nh\xECn ph\xEDa sau \u0111\u1EC3 ki\u1EC3m tra b\xF3ng trong g\u01B0\u01A1ng."
+  - afterPuzzle: M1_TURNED
+    text: "Xem d\u1EA5u b\xE0n tay nh\u1ECF s\xE1t m\xE9p d\u01B0\u1EDBi g\u01B0\u01A1ng."
+  - afterPuzzle: M1_HAND
+    text: "\u0110\xE3 ghi l\u1EA1i d\u1EA5u tay. V\u1EC1 ph\xF2ng v\xE0 ch\u1ECDn Ngh\u1EC9 t\u1EDBi khuya."
+  - afterPuzzle: M1_NIGHT
+    text: "N\u1EEDa \u0111\xEAm \xB7 ra h\xE0nh lang \u0111\u1EC3 \u0111i v\u1EC7 sinh."
+  - afterPuzzle: M1_FLOAT
+    text: "V\xE0o c\u1EEDa WC m\xE0u kem b\xEAn ph\u1EA3i r\u1ED3i r\u1EEDa tay."
+  - afterPuzzle: M1_NIGHT_WC
+    text: "Tr\u1EDF l\u1EA1i ph\xF2ng ng\u1EE7. Ki\u1EC3m tra \u0111i\u1EC1u v\u1EEBa thay \u0111\u1ED5i ngo\xE0i h\xE0nh lang."
+  - afterPuzzle: M1_BALLOON
+    text: "V\u1EC1 ph\xF2ng ng\u1EE7, \u0111\u1EE3i tr\u1EDDi s\xE1ng."
+  - afterPuzzle: M1_READY
+    text: "T\u1ED1i h\xF4m sau \xB7 nghe c\xE1c b\u1EA1n nh\u1EAFc l\u1EA1i nh\u1EEFng chuy\u1EC7n l\u1EA1."
+  - afterPuzzle: DEMO_GAME_START
+    text: "M\xE0n 2: \u0111i theo l\u01B0\u1EE3t qua b\u1ED1n g\xF3c ph\xF2ng."
+  - afterPuzzle: DEMO_CORNER_4
+    text: "C\xF3 ng\u01B0\u1EDDi \u1EDF g\xF3c tr\u1ED1ng. Ch\u1EA1y ra c\u1EA7u thang!"
+  - afterPuzzle: DEMO_M2_COMPLETE
+    text: "\u0110\xE3 t\u1EDBi ph\xF2ng th\u1EDD. N\xF3i chuy\u1EC7n v\u1EDBi b\xE1c qu\u1EA3n l\xFD, \u0111\u1EE3i tr\u1EDDi s\xE1ng."
+  - afterPuzzle: M3_BEGIN
+    text: "\u0110\u1ECDc gi\u1EA5y thu\xEA nh\xE0; g\u1ECDi v\u1EC1 nh\xE0, h\u1ECFi b\xE0 cho thu\xEA v\xE0 ng\u01B0\u1EDDi h\xE0ng x\xF3m."
+  - afterPuzzle: M3_EVIDENCE
+    text: "\u0110\u1ED1i chi\u1EBFu gi\u1EA5y thu\xEA, \u1EA3nh, l\u1EDDi ng\u01B0\u1EDDi nh\xE0 v\xE0 l\u1EDDi h\xE0ng x\xF3m \u1EDF b\xE0n ph\xF2ng kh\xE1ch."
+  - afterPuzzle: M3_COMPARE
+    text: "L\u1EA5y ch\xECa c\u1EEDa ph\u1EE5 trong ng\u0103n t\u1EE7. Gh\xE9 h\xE0ng t\u1EA1p h\xF3a, h\u1ECFi ng\u01B0\u1EDDi bi\u1EBFt vi\u1EC7c th\u1EDD c\xFAng r\u1ED3i nh\u1EADn v\u1EADt tr\u1EA5n."
+  - afterPuzzle: M3_PACK
+    text: "\u0110\xE3 gom h\xE0nh l\xFD. Th\u1EED xu\u1ED1ng c\u1EA7u thang \u0111\u1EC3 r\u1EDDi c\u0103n nh\xE0."
+  - afterPuzzle: M4_BEGIN
+    text: "C\u1EA7u thang \u0111\u01B0a nh\xF3m tr\u1EDF l\u1EA1i. Th\u1EED l\u1ED1i \u0111i, ghi l\u1EA1i th\u1EE9 kh\xF4ng \u0111\u1ED5i qua m\u1ED7i l\u01B0\u1EE3t."
+  - afterPuzzle: M4_MARK_B
+    text: "\u0110\u1ED1i chi\u1EBFu \xF4 g\u1EA1ch tr\u01B0\u1EDBc ph\xF2ng ph\xEDa sau v\u1EDBi s\u01A1 \u0111\u1ED3 s\u1EEDa nh\xE0. Ch\u1ECDn l\u1ED1i d\u1EABn v\u1EC1 ph\xEDa b\u1EBFp."
+  - afterPuzzle: M4_LOOP
+    text: "\u0110\xE3 t\xECm \u0111\u01B0\u1EE3c c\u1EEDa ph\u1EE5. Ch\u1ECDn ch\xECa trong t\xFAi r\u1ED3i m\u1EDF ch\u1ED1t theo s\u01A1 \u0111\u1ED3."
+  - afterPuzzle: M4_SIDE_DOOR
+    text: "C\u1EEDa \u0111\xE3 m\u1EDF kh\xF3a. B\u01B0\u1EDBc qua c\u1EEDa ph\u1EE5 \u0111\u1EC3 t\xECm l\u1ED1i ra."
+  - afterPuzzle: M4_CHANGED
+    text: "C\u0103n nh\xE0 \u0111\xE3 \u0111\u1ED5i kh\xE1c. Ki\u1EC3m tra c\u1EEDa ra, c\u1EEDa s\u1ED5 v\xE0 c\u0103n ph\xF2ng v\u1EEBa xu\u1EA5t hi\u1EC7n."
+  - afterPuzzle: M4_WINDOW
+    text: "T\xECm c\u0103n ph\xF2ng gi\u1ED1ng trong \u1EA3nh gia \u0111\xECnh v\xE0 \u0111\u1ED1i chi\u1EBFu \u0111\u1ED3 v\u1EADt b\xEAn trong."
+  completedObjective: "M\xE0n 4 ho\xE0n t\u1EA5t. C\u1EA3 nh\xF3m b\u1ECB gi\u1EEF l\u1EA1i trong c\u0103n nh\xE0 c\u0169; c\xE2u chuy\u1EC7n v\u1EABn c\xF2n ti\u1EBFp."
+  completionPuzzleId: M4_COMPLETE
+  items:
+  - {fileID: 11400000, guid: d633d815f8b7b8c4cb34419ca4a599ab, type: 2}
+  - {fileID: 11400000, guid: 47570f2c060d48f44bc2edd20d1c8ba0, type: 2}
+  - {fileID: 11400000, guid: 4e1c310acedce8744b87e34002f65f84, type: 2}
+  - {fileID: 11400000, guid: adb842b2a86fb4441abbf79d81342d71, type: 2}
+  - {fileID: 11400000, guid: 620708b9c160a7c41b78a2004eeeed86, type: 2}
+  - {fileID: 11400000, guid: 992a394e77ec2bc4296600a019f5c19c, type: 2}
+  - {fileID: 11400000, guid: b7e973f0fed6f484dbe2829334f267ce, type: 2}
+  rooms: []
+  clues: []
+  dialogues: []

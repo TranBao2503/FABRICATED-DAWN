@@ -7,6 +7,10 @@
 **/*.csproj
 **/*.sln
 dist/
-verification/installer-fixture/
+tests/.tmp/
 asset-review/
 
+
+# Local artifacts produced by checks and old IDE state
+tests/reports/
+archive/local/
