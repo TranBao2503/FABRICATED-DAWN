@@ -67,7 +67,8 @@ namespace FabricatedDawn.CaseFile
                 session.Restore(chapter.editorPreviewCheckpoint);
 #endif
             session.Horror.Enter(null);
-            feedback = "Bắt đầu hành trình của Nam.";
+            feedback = session.CurrentRoom.chapter is 7 or 8 && !string.IsNullOrWhiteSpace(session.CurrentRoom.description)
+                ? session.CurrentRoom.description : "Bắt đầu hành trình của Nam.";
             Show(CaseFileScreen.Hud);
         }
 

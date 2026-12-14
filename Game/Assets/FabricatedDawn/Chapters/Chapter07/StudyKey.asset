@@ -17,5 +17,5 @@ MonoBehaviour:
   origin: 1
   pastOnly: 1
   uses: 1
-  purpose: "M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n. S\u01A1n \u1EDF \u0111\u1EA7u k\u1EB9p \u0111\xE3 tr\xF3c."
+  purpose: "K\u1EB9p t\xF3c b\u1EB1ng th\xE9p nh\u1EB7t d\u01B0\u1EDBi l\u1EDBp gi\u1EA5y l\xF3t h\u1ED9p. M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n, \u0111\u1EA7u kia \u0111\xE3 tr\xF3c s\u01A1n."
   icon: {fileID: 21300000, guid: 242f68c636b705f45915920d27fa88ae, type: 3}

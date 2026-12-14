@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using FabricatedDawn.Editor;
@@ -26,6 +27,19 @@ namespace FabricatedDawn.CaseFile.Editor
         private static bool interruptedWarning;
         private static IEnumerator woodBoxTour;
         private static IEnumerator lockPickTour;
+        private static bool careShot;
+        private static readonly List<string> shots = new List<string>();
+
+        private static void Shot(string name)
+        {
+            if (Application.isBatchMode || SessionState.GetBool(WoodBoxOnly, false) ||
+                SessionState.GetBool(LockPickOnly, false)) return;
+            var path = Path.Combine(directory, name + ".png");
+            ScreenCapture.CaptureScreenshot(path);
+            shots.Add(path);
+        }
+
+        private static bool ShotsReady() => shots.TrueForAll(File.Exists);
 
         static Chapter07PlayVerification() => EditorApplication.playModeStateChanged += OnPlay;
 
@@ -146,6 +160,7 @@ namespace FabricatedDawn.CaseFile.Editor
                     case 1:
                         if (woodBoxTour != null)
                         {
+                            if (!careShot) { careShot = true; Shot("m7-care-initial"); }
                             if (woodBoxTour.MoveNext()) return;
                             woodBoxTour = null;
                             if (SessionState.GetBool(WoodBoxOnly, false))
@@ -155,6 +170,7 @@ namespace FabricatedDawn.CaseFile.Editor
                             }
                             story = session.Story.State;
                         }
+                        Shot("m7-care-after-box");
                         RequirePointerTarget(root, "M7_LOG");
                         RequirePointerTarget(root, "M7_CARE_EXIT");
                         string beforeReading = session.Story.CaptureCheckpoint();
@@ -214,6 +230,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "fd-observation-close");
                         Click(root, "M7_TAKE_KEY");
                         Click(root, "M7_KITCHEN_EXIT");
+                        Shot("m7-living");
                         Pass("Looking, reading and recording are separate; the hairpin requires inspecting the tin liner across three rooms.");
                         break;
                     case 2:
@@ -224,7 +241,7 @@ namespace FabricatedDawn.CaseFile.Editor
                             Click(root, "M7_TO_STUDY");
                             if (lockPickOnly) report.passed.Clear();
                             Require(root.Q<Button>("M7_RECORD") == null, "The record is exposed while the cabinet is locked.");
-                            ClickInQuickTray(root, "Bút chì");
+                            ClickInQuickTray(root, session.Content.Item("ITEM_PENCIL").displayName);
                             Click(root, "M7_ARCHIVE_LOCK");
                             Require(Has(story, "ITEM_PENCIL") && root.Q("fd-lock-pick") == null &&
                                 !story.solvedPuzzles.Contains("M7_ARCHIVE_UNLOCKED"), "A wrong tool opened the cabinet or was consumed.");
@@ -236,6 +253,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         if (lockPickTour.MoveNext()) return;
                         lockPickTour = null;
                         story = session.Story.State;
+                        Shot("m7-study-after-archive");
                         Require(story.solvedPuzzles.Contains("M7_ARCHIVE_UNLOCKED") && Has(story, "M7_STUDY_KEY"),
                             "Picking the four pins did not open the cabinet or consumed the hairpin.");
                         Require(session.Horror.Has("horror:H7_ARCHIVE_DRAWER") &&
@@ -285,6 +303,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(story.completedEvents.Contains("interaction:M7_CARE_SHADOW"), "The contradiction did not trigger the investigation cue.");
                         Click(root, "M7_LIVING_STAIRS");
                         Click(root, "M7_TO_STUDY");
+                        Shot("m7-study-revisit");
                         Click(root, "M7_TAPE_BOARD");
                         Require(root.Q<Button>("fd-evidence-submit") == null, "The complicity board opened without the transcript.");
                         Require(root.Q<Button>("M7_CASSETTE") == null, "The cassette was visible before its box was checked.");
@@ -307,7 +326,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "M7_TAPE_REPAIR");
                         Require(!story.solvedPuzzles.Contains("M7_TAPE_REPAIRED") && Has(story, "ITEM_CASSETTE"),
                             "Using the raw cassette repaired it or consumed it.");
-                        ClickInQuickTray(root, "Bút chì");
+                        ClickInQuickTray(root, session.Content.Item("ITEM_PENCIL").displayName);
                         Click(root, "M7_TAPE_REPAIR");
                         Require(Has(story, "ITEM_PENCIL") && story.solvedPuzzles.Contains("M7_TAPE_REPAIRED"),
                             "The pencil did not repair the tape.");
@@ -334,12 +353,14 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "M7_TAPE_BOARD");
                         Cite(root, "M7_DIVORCE_NOTE", "M7_LETTER");
                         Answer(root, "complicity");
+                        Shot("m7-memory");
                         Require(!story.solvedPuzzles.Contains("M7_COMPLICITY_RECONCILED"), "Divorce notes substituted for the recorded admission.");
                         Cite(root, "M7_TAPE_EVIDENCE", "M7_LETTER");
                         Answer(root, "ignorance");
                         Require(!story.solvedPuzzles.Contains("M7_COMPLICITY_RECONCILED"), "Wrong conclusion opened the memory room.");
                         Answer(root, "complicity");
                         Click(root, "M7_STUDY_EXIT");
+                        Click(root, "fd-turn-view");
                         Click(root, "M7_TO_MEMORY");
                         Require(session.CurrentRoom.id == "M7_MEMORY", "The revealed memory room did not open.");
                         Click(root, "M7_TIMELINE_BOARD");
@@ -388,11 +409,13 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(session.CurrentRoom.id == "M7_MEMORY", "Leaving skipped the knife memory.");
                         Dialogue(root, "M7_KNIFE_MEMORY");
                         Require(ui.ApparitionPlaying, "The wife's recollection lacked its staged shadow and sound.");
+                        Shot("m7-memory-knife");
                         break;
                     case 7:
                         Require(story.completedEvents.Contains("horror:H7_WIFE_MEMORY"), "The wife's recollection did not finish.");
                         Click(root, "M7_LEAVE_MEMORY");
                         Require(session.CurrentRoom.id == "M7_CHASE", "Chase transition failed.");
+                        Shot("m7-chase-hall");
                         break;
                     case ChasePhase:
                         Require(interruptedWarning, "Warning was not observed while its input blocker was active.");
@@ -443,12 +466,14 @@ namespace FabricatedDawn.CaseFile.Editor
                         EditorSceneManager.LoadSceneAsyncInPlayMode(ScenePath, new UnityEngine.SceneManagement.LoadSceneParameters());
                         break;
                     case 9:
+                        if (!ShotsReady()) return;
                         if (ui.CurrentScreen != CaseFileScreen.MainMenu) return;
                         ui.UseVerificationCheckpointDirectory(directory);
                         ui.Show(CaseFileScreen.MainMenu);
                         Click(root, "menu-item-01");
                         Require(ui.Session.CurrentRoom.id == "M7_MILESTONE" && ui.Session.Completed,
                             "Reopening the scene lost the preview checkpoint.");
+                        Shot("m7-milestone-hall");
                         if (SessionState.GetBool(Integrated, false))
                         {
                             SilenceAndReduce(ui, root);

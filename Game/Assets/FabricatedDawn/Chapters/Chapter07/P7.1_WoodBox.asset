@@ -80,16 +80,16 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: dc968d37e2cffbb4fbed13830e5dd7c4, type: 3}
   petalOrder: 00000000030000000100000002000000i
   inspectHints:
-  - "Nh\xECn k\u1EF9 nh\u1EEFng m\u1EB7t c\u1EE7a h\u1ED9p m\xE0 l\xFAc \u0111\u1EB7t tr\xEAn t\u1EE7 m\xECnh kh\xF4ng th\u1EA5y."
-  - "D\u01B0\u1EDBi \u0111\xE1y c\xF3 v\u1EBFt kh\u1EAFc. Th\u1EED t\xECm gi\u1EA5y ghi v\u1EC1 c\xE1i h\u1ED9p \u1EDF ph\xF2ng b\xE0n gi\u1EA5y."
+  - "Xem nh\u1EEFng m\u1EB7t h\u1ED9p b\u1ECB che khi n\xF3 n\u1EB1m tr\xEAn t\u1EE7."
+  - "\u0110\u1EC3 \xFD v\u1EBFt kh\u1EAFc d\u01B0\u1EDBi \u0111\xE1y v\xE0 l\u1EDDi d\u1EB7n trong m\u1EA3nh gi\u1EA5y g\u1EA5p."
   - "Ghi l\u1EA1i l\u1EDDi d\u1EB7n \u1EDF b\xE0n, xem d\u1EA5u kh\u1EAFc d\u01B0\u1EDBi \u0111\xE1y r\u1ED3i tr\u1EDF l\u1EA1i t\u1EA5m \u0111\u1ED3ng."
   slidingHints:
-  - "Nh\xECn kho\u1EA3ng g\u1ED7 c\xF2n tr\u1ED1ng d\u01B0\u1EDBi hai thanh \u0111\u1EE9ng."
-  - "M\u1EA3nh gi\u1EA5y n\xF3i thanh g\u1ED7 n\u1EB1m ngang d\u01B0\u1EDBi c\xF9ng \u0111i v\u1EC1 ph\xEDa c\xF2n tr\u1ED1ng."
+  - "T\xECm kho\u1EA3ng tr\u1ED1ng m\xE0 c\xE1c thanh \u0111\u1EE9ng c\xF3 th\u1EC3 tr\u01B0\u1EE3t v\xE0o."
+  - "M\u1EA3nh gi\u1EA5y nh\u1EAFc t\u1EDBi thanh n\u1EB1m ngang d\u01B0\u1EDBi c\xF9ng v\xE0 ph\xEDa c\xF2n tr\u1ED1ng."
   - "\u0110\u1EA9y thanh d\u01B0\u1EDBi sang ph\u1EA3i, h\u1EA1 hai thanh \u0111\u1EE9ng, r\u1ED3i r\xFAt thanh \u0111\u1ED3ng sang tr\xE1i."
   petalHints:
   - "M\u1EA5y c\xE1nh hoa n\u1ED5i l\xEAn kh\u1ECFi m\u1EB7t g\u1ED7."
-  - "Ph\u1EA7n cu\u1ED1i m\u1EA3nh gi\u1EA5y nh\u1EAFc t\u1EDBi b\u1EA3n l\u1EC1 v\xE0 ch\u1ED7 kh\xF3a."
+  - "\u0110\u1ECDc cu\u1ED1i m\u1EA3nh gi\u1EA5y. Ng\u01B0\u1EDDi vi\u1EBFt l\u1EA5y b\u1EA3n l\u1EC1 v\xE0 kh\xF3a l\xE0m m\u1ED1c."
   - "\u1EA4n tr\xEAn, tr\xE1i, ph\u1EA3i, d\u01B0\u1EDBi. Sau \u0111\xF3 nh\u1EA5c m\xE9p n\u1EAFp d\u01B0\u1EDBi c\xF9ng."
   turnCue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
   metalCue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}

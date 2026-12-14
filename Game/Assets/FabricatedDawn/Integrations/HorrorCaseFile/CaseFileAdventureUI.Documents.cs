@@ -132,7 +132,7 @@ namespace FabricatedDawn.CaseFile
             }
         }
 
-        private static void AddContactShadow(VisualElement stage, Sprite sprite, Rect box)
+        private static void AddContactShadow(VisualElement stage, Sprite sprite, Rect box, Rect contact = default)
         {
             if (contactShadow == null)
             {
@@ -154,13 +154,16 @@ namespace FabricatedDawn.CaseFile
             float aspect = sprite.rect.width / sprite.rect.height * 1080 / 1920;
             float height = Mathf.Min(box.height, box.width / aspect);
             float width = height * aspect;
+            if (contact.width <= 0)
+                contact = new Rect(box.center.x - .48f * width, box.center.y + .39f * height, width,
+                    Mathf.Min(.021f, height * .31f));
             var shadow = new VisualElement { pickingMode = PickingMode.Ignore };
             shadow.AddToClassList("fd-contact-shadow");
             shadow.style.backgroundImage = new StyleBackground(contactShadow);
-            shadow.style.left = Length.Percent(100 * (box.center.x - .48f * width));
-            shadow.style.top = Length.Percent(100 * (box.center.y + .39f * height));
-            shadow.style.width = Length.Percent(100 * width);
-            shadow.style.height = Length.Percent(100 * Mathf.Min(.021f, height * .31f));
+            shadow.style.left = Length.Percent(100 * contact.x);
+            shadow.style.top = Length.Percent(100 * contact.y);
+            shadow.style.width = Length.Percent(100 * contact.width);
+            shadow.style.height = Length.Percent(100 * contact.height);
             stage.Add(shadow);
         }
 

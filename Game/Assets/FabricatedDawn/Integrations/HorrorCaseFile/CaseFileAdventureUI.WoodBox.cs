@@ -18,8 +18,10 @@ namespace FabricatedDawn.CaseFile
                 work.SetEnabled(true);
                 refreshHints(session.WoodBoxProgress.stage switch
                 {
-                    WoodBoxStage.Inspect => "Kéo hộp để xoay · Lăn chuột để nhìn gần",
-                    WoodBoxStage.Open => "Cuốn sổ của bé.",
+                    WoodBoxStage.Inspect => "Hộp có tấm khóa đồng. Kéo ngang để xoay, lăn chuột để nhìn gần.",
+                    WoodBoxStage.Sliding => "Tấm đồng đã nhấc ra. Kéo các thanh dọc theo rãnh để mở lối cho thanh đồng.",
+                    WoodBoxStage.Petals => "Thanh đồng đã rời rãnh. Các cánh hoa trên nắp ấn xuống được.",
+                    WoodBoxStage.Open => "Trong hộp có một cuốn sổ quăn góc. Mở sổ xem người nhà đã ghi gì.",
                     _ => ""
                 });
                 switch (session.WoodBoxProgress.stage)
@@ -65,7 +67,7 @@ namespace FabricatedDawn.CaseFile
                     {
                         if (!game.OpenLatch())
                         {
-                            message.text = "Tấm đồng vẫn mắc.";
+                            message.text = LatchRefusal(progress);
                             KnockMinigamePiece(picture, box.caughtCue);
                             return;
                         }
@@ -79,12 +81,18 @@ namespace FabricatedDawn.CaseFile
                         "Mũi tên dưới đáy", () =>
                         {
                             game.ExamineMark();
-                            message.text = box.exitsLeft ? "Mũi tên khắc chỉ sang trái." : "Mũi tên khắc chỉ sang phải.";
+                            message.text = box.exitsLeft ? "Ở đáy có một mũi tên khắc về bên trái." :
+                                "Ở đáy có một mũi tên khắc về bên phải.";
                             PlayChapterCue(box.turnCue);
                             picture.Q("fd-box-mark").AddToClassList("fd-box-mark-seen");
                         });
                     if (progress.markSeen) mark.AddToClassList("fd-box-mark-seen");
                 }
+
+                string LatchRefusal(WoodBoxCheckpoint state) =>
+                    !state.markSeen ? "Tấm đồng vẫn mắc. Còn mấy mặt hộp mình chưa xem kỹ." :
+                    !session.Story.State.clues.Contains(box.sourceClue) ? "Có dấu chỉ hướng rồi. Phải tìm xem người nhà có ghi cách mở ở đâu không." :
+                    "Tấm đồng vẫn mắc. Thử nhìn lại chỗ tiếp giáp giữa tấm đồng và mặt gỗ.";
             }
 
             void Slide()
@@ -138,7 +146,11 @@ namespace FabricatedDawn.CaseFile
                         else
                         {
                             MoveMinigamePiece(piece, 0, 0);
-                            if (result == WoodBoxMove.Blocked) KnockMinigamePiece(piece, box.caughtCue, rail.horizontal);
+                            if (result == WoodBoxMove.Blocked)
+                            {
+                                message.text = "Thanh vừa chạm vào vật cản trong rãnh.";
+                                KnockMinigamePiece(piece, box.caughtCue, rail.horizontal);
+                            }
                         }
                     }, () => MoveMinigamePiece(piece, 0, 0));
                 }
@@ -163,6 +175,11 @@ namespace FabricatedDawn.CaseFile
                             if (result == WoodBoxMove.Still) return;
                             PlayChapterCue(result == WoodBoxMove.Moved ? box.petalCue : box.caughtCue);
                             UpdateFlower();
+                            message.text = result == WoodBoxMove.Blocked
+                                ? "Cánh vừa ấn bật lên theo mấy cánh kia. Mình nên xem lại lời dặn."
+                                : session.WoodBoxProgress.petalsPressed == box.petalOrder.Length
+                                    ? "Các cánh hoa đã nằm sát mặt gỗ. Mép nắp vừa nhích lên."
+                                    : "Cánh hoa đã lún xuống và nằm yên.";
                             if (result == WoodBoxMove.Blocked) KnockMinigamePiece(work.Q("fd-box-petal-" + index), null);
                         });
                     petal.style.backgroundImage = new StyleBackground(box.petal);
@@ -180,6 +197,7 @@ namespace FabricatedDawn.CaseFile
                     if (delta.y > -72) return;
                     if (!game.Lift())
                     {
+                        message.text = "Mép nắp nhích lên một chút rồi mắc lại.";
                         KnockMinigamePiece(lid, box.caughtCue, false);
                         return;
                     }

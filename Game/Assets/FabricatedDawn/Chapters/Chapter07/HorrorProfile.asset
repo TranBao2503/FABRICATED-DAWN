@@ -31,33 +31,15 @@ MonoBehaviour:
     volume: 0.19
   props:
   - sceneId: M7_CARE_CORNER
-    after: 
-    until: horror:H7_FEVER_CHILD
-    sprite: {fileID: 21300000, guid: 838fa35e88004652bea89e7ac05b343b, type: 3}
-    bounds:
-      serializedVersion: 2
-      x: 0.262
-      y: 0.274
-      width: 0.112
-      height: 0.155
-    rotation: 0
-    opacity: 1
-    revealCrop:
-      serializedVersion: 2
-      x: 0
-      y: 0
-      width: 0.86
-      height: 1
-  - sceneId: M7_CARE_CORNER
     after: horror:H7_FEVER_CHILD
-    until: 
-    sprite: {fileID: 21300000, guid: 838fa35e88004652bea89e7ac05b343b, type: 3}
+    until:
+    sprite: {fileID: 21300000, guid: ed7035dbb6f68a2419edd938821af2af, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.262
-      y: 0.274
-      width: 0.112
-      height: 0.155
+      x: 0.770933014
+      y: 0.495217853
+      width: 0.069976077
+      height: 0.108395324
     rotation: 0
     opacity: 1
     revealCrop:
@@ -72,10 +54,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d2a8b269d2b731e4ab2f6a8775b58c24, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.366
-      y: 0.697
-      width: 0.089
-      height: 0.064
+      x: 0.448
+      y: 0.516
+      width: 0.145
+      height: 0.062
     rotation: 0
     opacity: 1
     revealCrop:
@@ -84,16 +66,23 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.452
+      y: 0.561
+      width: 0.137
+      height: 0.012
+    tint: {r: 0.6313726, g: 0.72156864, b: 0.70980394, a: 1}
   - sceneId: M7_LIVING
     after: 
     until: horror:H7_RETURN_PHOTO
     sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.42
-      y: 0.276
-      width: 0.076
-      height: 0.11
+      x: 0.424
+      y: 0.28
+      width: 0.065
+      height: 0.1
     rotation: 0
     opacity: 1
     revealCrop:
@@ -102,16 +91,17 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    tint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
   - sceneId: M7_LIVING
     after: horror:H7_RETURN_PHOTO
     until: 
     sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.477
-      y: 0.42
-      width: 0.056
-      height: 0.1
+      x: 0.45
+      y: 0.442
+      width: 0.055
+      height: 0.092
     rotation: -12
     opacity: 1
     revealCrop:
@@ -120,6 +110,13 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.457
+      y: 0.52
+      width: 0.046
+      height: 0.01
+    tint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
   - sceneId: M8_CHILD_ROOM
     after: encounter:child-decoy
     until: 
@@ -174,6 +171,13 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.423
+      y: 0.75
+      width: 0.056
+      height: 0.013
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
   - sceneId: M8_CHILD_ROOM
     after: 
     until: 
@@ -192,6 +196,13 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.499
+      y: 0.749
+      width: 0.036
+      height: 0.013
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
   - sceneId: M8_CHILD_ROOM
     after: 
     until: puzzle:M8_ANCHOR_CHILD
@@ -210,6 +221,57 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+  - sceneId: M8_FOYER
+    after:
+    until: interaction:M8_NOISE_HALL
+    sprite: {fileID: 21300000, guid: c50e3e98987444547a79eef77e9bafb9, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.278
+      y: 0.664
+      width: 0.095
+      height: 0.142
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.295
+      y: 0.778
+      width: 0.065
+      height: 0.024
+    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+  - sceneId: M8_FOYER
+    after: interaction:M8_NOISE_HALL
+    until:
+    sprite: {fileID: 21300000, guid: c50e3e98987444547a79eef77e9bafb9, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.260
+      y: 0.676
+      width: 0.095
+      height: 0.142
+    rotation: -4
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.277
+      y: 0.79
+      width: 0.065
+      height: 0.024
+    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
   events:
   - eventId: H7_WOOD_BOX_OPEN
     spirit: 3
@@ -423,7 +485,7 @@ MonoBehaviour:
       sound: {fileID: 8300000, guid: 9fd46b65e7519fb4cb5efc64f9b55583, type: 3}
       volume: 0.44
       pitch: 1
-      caption: "\u0110\xE8n ch\u1EDBp. Ng\u0103n d\u01B0\u1EDBi v\u1EEBa h\xE9 ra."
+      caption: "\u0110\xE8n v\u1EEBa ch\u1EDBp. Ng\u0103n d\u01B0\u1EDBi m\u1EB7t t\u1EE7 h\xE9 ra."
       cutaway: {fileID: 0}
       image: {fileID: 0}
       bounds:
@@ -742,15 +804,21 @@ MonoBehaviour:
       sound: {fileID: 8300000, guid: e40cffa95a954694ca95865ebbd95e06, type: 3}
       volume: 0.48
       pitch: 1
-      caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC \u1EDF c\u1EEDa. M\u1ED9t ng\u01B0\u1EDDi m\u1EB7c \xE1o vest v\u1EEBa l\xF9i \u0111i."
+      caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC ngo\xE0i c\u1EEDa. B\xF3ng \xE1o vest v\u1EEBa l\xF9i khu\u1EA5t."
       cutaway: {fileID: 0}
       image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.548
-        y: 0.135
-        width: 0.116
-        height: 0.62
+        x: 0.905
+        y: 0.25
+        width: 0.075
+        height: 0.495
+      depthWindow:
+        serializedVersion: 2
+        x: 0.883
+        y: 0.155
+        width: 0.092
+        height: 0.614
       withdraw: 1
       light: 0
       flash: 0
@@ -795,7 +863,7 @@ MonoBehaviour:
       sound: {fileID: 8300000, guid: cb3b727ff8e7b5d4aaf11708a6fcf3ff, type: 3}
       volume: 0.36
       pitch: 1
-      caption: "\u01A0, l\u1EA1i c\xE1i t\u1EE7 n\xE0y."
+      caption: "\u01A0, l\u1EA1i c\xE1i t\u1EE7 n\xE0y. M\xECnh v\u1EEBa \u0111i qua m\xE0."
       cutaway: {fileID: 0}
       image: {fileID: 0}
       bounds:
@@ -942,10 +1010,16 @@ MonoBehaviour:
       image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.797
-        y: 0.152
-        width: 0.165
-        height: 0.69
+        x: 0.908
+        y: 0.247
+        width: 0.078
+        height: 0.507
+      depthWindow:
+        serializedVersion: 2
+        x: 0.881
+        y: 0.15
+        width: 0.098
+        height: 0.617
       withdraw: 1
       light: 0
       flash: 0
@@ -1259,10 +1333,16 @@ MonoBehaviour:
       image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.417
-        y: 0.142
-        width: 0.18
-        height: 0.643
+        x: 0.468
+        y: 0.252
+        width: 0.08
+        height: 0.485
+      depthWindow:
+        serializedVersion: 2
+        x: 0.441
+        y: 0.17
+        width: 0.112
+        height: 0.562
       withdraw: 1
       light: 0
       flash: 0
@@ -1363,10 +1443,16 @@ MonoBehaviour:
       image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.49
-        y: 0.24
-        width: 0.066
-        height: 0.26
+        x: 0.558
+        y: 0.265
+        width: 0.083
+        height: 0.399
+      depthWindow:
+        serializedVersion: 2
+        x: 0.535
+        y: 0.245
+        width: 0.109
+        height: 0.411
       withdraw: 0
       light: 0
       flash: 0

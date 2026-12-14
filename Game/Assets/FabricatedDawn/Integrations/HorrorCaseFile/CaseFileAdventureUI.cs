@@ -213,6 +213,7 @@ namespace FabricatedDawn.CaseFile
             }
             Hide("vitals"); Hide("ammo"); Hide("torch"); Hide("crosshair"); Hide("notifications");
             Hide("hints"); Hide("gear"); Hide("vignette");
+            if (session.CurrentRoom.id == "M7_CARE_CORNER") screen.AddToClassList("fd-care-room");
             SetClass("s07-objective__kicker", session.CurrentRoom.title.ToUpperInvariant());
             Set("objective-title", ObjectiveForView());
             var stage = screen.Q<VisualElement>("gameplay-view");
@@ -236,11 +237,13 @@ namespace FabricatedDawn.CaseFile
                      session.Story.State.solvedPuzzles.Contains(actor.artworkAfterPuzzle));
                 var propSprite = alternate ? actor.alternateArtwork : actor.artwork;
                 var propBounds = alternate && actor.alternateArtworkBounds.width > 0 ? actor.alternateArtworkBounds : actor.artworkBounds;
-                if (actor.contactShadow && propSprite != null) AddContactShadow(stage, propSprite, propBounds);
+                if (actor.contactShadow && propSprite != null)
+                    AddContactShadow(stage, propSprite, propBounds, actor.artworkContact);
                 VisualElement image = actor.stickFigure ? new StickFigureElement(actor.characterTag) : new VisualElement();
                 image.pickingMode = PickingMode.Ignore;
                 image.AddToClassList("fd-scene-image");
                 if (!actor.stickFigure) image.style.backgroundImage = new StyleBackground(propSprite);
+                if (actor.artworkTint.a > 0) image.style.unityBackgroundImageTintColor = actor.artworkTint;
                 if (actor.artworkRotation != 0) image.style.rotate = new Rotate(new Angle(actor.artworkRotation));
                 if (actor.artworkDepth is > 0 and < 1)
                 {

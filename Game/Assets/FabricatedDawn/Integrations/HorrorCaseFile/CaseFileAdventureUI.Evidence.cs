@@ -157,6 +157,7 @@ namespace FabricatedDawn.CaseFile
         {
             var card = InvestigationCard(title);
             Text(card, puzzle.prompt, "fd-investigation-intro");
+            bool investigationChapter = documents != null && session.CurrentRoom.chapter is 7 or 8;
             var workspace = new VisualElement();
             workspace.AddToClassList("fd-investigation-work");
             card.Add(workspace);
@@ -264,9 +265,17 @@ namespace FabricatedDawn.CaseFile
 
             void Refresh()
             {
-                selection.text = limit == 1 ? "Chọn một phương án." : chosen.Count == 0
-                    ? $"Chọn {limit} thẻ theo thứ tự."
-                    : string.Join("\n", chosen.Select((option, index) => $"{index + 1}. {option.label}"));
+                if (limit == 1 && !investigationChapter)
+                    selection.text = "Chọn một phương án.";
+                else if (chosen.Count != 0)
+                    selection.text = string.Join("\n", chosen.Select((option, index) =>
+                        limit == 1 ? $"Nam đang nghĩ: {option.label}" : $"{index + 1}. {option.label}"));
+                else if (limit > 1)
+                    selection.text = investigationChapter ? $"Chọn {limit} bước theo thứ tự. Có thể xem lại ghi chép bên cạnh." :
+                        $"Chọn {limit} thẻ theo thứ tự.";
+                else
+                    selection.text = links.Length > 0 ? "Chọn cách giải thích và tìm đoạn ghi chép ủng hộ nó." :
+                        "So các lựa chọn với những gì Nam đã thấy.";
                 for (int index = 0; index < options.Count; index++)
                 {
                     bool selected = chosen.Contains(puzzle.options[index]);
@@ -275,7 +284,9 @@ namespace FabricatedDawn.CaseFile
                 }
                 for (int i = 0; i < sources.Length; i++)
                 {
-                    pinned[i].text = sources[i] == null ? "Chưa gắn nguồn." : content.Clue(sources[i]).body;
+                    pinned[i].text = sources[i] == null
+                        ? investigationChapter ? "Chọn đoạn ghi chép trả lời câu hỏi này." : "Chưa gắn nguồn."
+                        : content.Clue(sources[i]).body;
                     foreach (var button in sourceButtons[i])
                         button.EnableInClassList("fd-investigation-selected", (string)button.userData == sources[i]);
                 }

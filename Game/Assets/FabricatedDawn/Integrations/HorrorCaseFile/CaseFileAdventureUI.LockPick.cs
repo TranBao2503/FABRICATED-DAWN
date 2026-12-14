@@ -7,12 +7,11 @@ namespace FabricatedDawn.CaseFile
     {
         private void ShowLockPick(LockPickMinigame game, string title)
         {
-            const float pinBand = .59f;
             const float leverTilt = 16f;
             var data = game.Lock;
             var (work, message, refreshHints) = BeginMinigame(game, title, "fd-lock-pick", "fd-lock");
             feedback = "";
-            Set("fd-gameplay-feedback", feedback);
+            Hide("fd-gameplay-feedback");
             float aspect = data.housing.rect.width / data.housing.rect.height;
             float width = Mathf.Min(1100, 524 * aspect);
             float height = width / aspect;
@@ -43,13 +42,15 @@ namespace FabricatedDawn.CaseFile
             var springs = new VisualElement[data.pins.Length];
             var grips = new VisualElement[data.pins.Length];
             game.WrongAttempt += () => PlayChapterCue(data.slipCue);
-            refreshHints("");
+            refreshHints("Ổ còn giữ ngăn tủ. Kéo cán đồng để giữ lực rồi thử nâng các chốt bằng kẹp tóc.");
             MinigameDrag(lever, work, delta => RotateLever(delta.y), delta =>
             {
                 if (Mathf.Abs(delta.y) >= 33 && game.SetTension(delta.y > 0))
                 {
                     PlayChapterCue(data.leverCue);
                     lever.EnableInClassList("fd-lock-lever-held", game.Tension);
+                    message.text = game.Tension ? "Cán đồng đã giữ lực. Nhấc một chốt và để ý vạch ngang." :
+                        "Cán đã nhả. Các chốt đã đặt vẫn nằm nguyên.";
                 }
                 RotateLever(0);
             }, () => RotateLever(0));
@@ -76,17 +77,34 @@ namespace FabricatedDawn.CaseFile
                         RestTop(current) - lift * liftRange + pinHeight * .83f - curl.y);
                 }, delta =>
                 {
-                    bool seated = game.ReleasePin(current, -delta.y / liftRange);
+                    float lift = -delta.y / liftRange;
+                    var feel = game.Feel(current, lift, out _);
+                    bool seated = game.ReleasePin(current, lift);
                     DrawPin(current, !ReducedHorror);
                     MoveMinigamePiece(pick, 0, 0);
-                    if (!seated) return;
+                    if (!seated)
+                    {
+                        message.text = feel switch
+                        {
+                            LockPickFeel.Binding when !game.Tension => "Chốt cựa rồi tụt xuống. Cán đồng đang nhả.",
+                            LockPickFeel.Binding => "Chốt mắc trước vạch. Thử xem chốt khác nhúc nhích được không.",
+                            LockPickFeel.Overset => "Vành chốt vượt qua vạch, rồi bật trở xuống.",
+                            LockPickFeel.Rising => "Vành chốt chưa tới vạch nên lò xo đẩy nó về chỗ cũ.",
+                            _ => message.text
+                        };
+                        return;
+                    }
                     PlayChapterCue(data.seatCue);
-                    if (!game.Solved) return;
+                    if (!game.Solved)
+                    {
+                        message.text = "Nghe tách một tiếng. Vành chốt đã nằm yên ngang vạch.";
+                        return;
+                    }
                     PlayChapterCue(data.openCue);
                     lever.EnableInClassList("fd-lock-lever-release", !ReducedHorror);
                     RotateLever(0);
-                    feedback = "Tủ giấy vừa mở.";
-                    refreshHints("Tủ đã mở.");
+                    feedback = "Ổ đã nhả. Giờ mình xem được gáy những tập giấy trong tủ.";
+                    refreshHints("Cán đồng xoay hẳn sang một bên. Quay lại phòng để tìm tập giấy của bé.");
                     SaveMinigame(message);
                 }, () =>
                 {
@@ -97,7 +115,7 @@ namespace FabricatedDawn.CaseFile
             RotateLever(0);
 
             float Center(int index) => board.x + width * data.pins[index].lane;
-            float RestTop(int index) => seamY + data.pins[index].seat * liftRange - pinHeight * pinBand;
+            float RestTop(int index) => seamY + data.pins[index].seat * liftRange - pinHeight;
 
             void RotateLever(float pull)
             {

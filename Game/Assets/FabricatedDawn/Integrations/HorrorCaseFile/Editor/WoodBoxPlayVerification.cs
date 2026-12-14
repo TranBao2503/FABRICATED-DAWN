@@ -17,7 +17,7 @@ namespace FabricatedDawn.CaseFile.Editor
         {
             var session = ui.Session;
             var config = session.Content.woodBox;
-            Require(config != null && session.Objective == "Tìm cách mở chiếc hộp gỗ." &&
+            Require(config != null && session.Objective == "Tìm cách mở chiếc hộp sơn hoa trên tủ." &&
                 root.Q("M7_LOG") == null && !session.Interact("M7_LOG").succeeded,
                 "The notebook was available before the lock or the objective was stale.");
             string beforeBox = session.CaptureCheckpoint();
@@ -68,6 +68,7 @@ namespace FabricatedDawn.CaseFile.Editor
             Chapter07PlayVerification.Observe(root, config.sourceClue);
             Submit(root, "fd-observation-close");
             Submit(root, "M7_STUDY_EXIT");
+            Submit(root, "fd-turn-view");
             Submit(root, "M7_LANDING_CARE");
             Submit(root, Box);
             yield return null;
@@ -138,7 +139,7 @@ namespace FabricatedDawn.CaseFile.Editor
             Submit(root, "fd-observation-close");
             yield return null;
             Require(session.Horror.Has(Horror) && root.Q<Label>("fd-horror-caption")?.text.Contains("chân nhỏ") == true &&
-                session.Objective == "Đọc cuốn sổ vừa tìm thấy.", "Closing did not play the child's caption or update the objective.");
+                session.Objective == "Tìm xem trong cuốn sổ mẹ bé đã ghi gì.", "Closing did not play the child's caption or update the objective.");
             CapturePoint?.Invoke("10-after-reading", ui);
             Submit(root, Box);
             yield return null;

@@ -17,6 +17,8 @@ namespace FabricatedDawn
         public Sprite artwork;
         public Rect artworkBounds;
         public bool contactShadow;
+        public Rect artworkContact;
+        public Color artworkTint;
         public float artworkRotation;
         public float artworkDepth;
         public string artworkAfterClue;

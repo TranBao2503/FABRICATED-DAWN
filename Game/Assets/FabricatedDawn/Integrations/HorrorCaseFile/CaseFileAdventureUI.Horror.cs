@@ -13,6 +13,7 @@ namespace FabricatedDawn.CaseFile
         private AudioSource horrorCue, warningAudio;
         private int warningAudioBeat;
         private VisualElement horrorStage, horrorProps, horrorLight, horrorImage, horrorBlocker, horrorCutaway;
+        private VisualElement horrorImageWindow;
         private Label horrorCaption, warningCounter;
         private HorrorEvent playingHorror;
         private float horrorDelay, flashTime;
@@ -151,10 +152,22 @@ namespace FabricatedDawn.CaseFile
             }
             if (step.image == null) return;
             horrorImage?.RemoveFromHierarchy();
-            horrorImage = SceneSprite(step.image, step.bounds);
+            horrorImageWindow?.RemoveFromHierarchy();
+            horrorImageWindow = null;
+            var bounds = step.bounds;
+            if (step.depthWindow.width > 0 && step.depthWindow.height > 0)
+            {
+                var opening = step.depthWindow;
+                horrorImageWindow = SceneSprite(null, opening);
+                horrorImageWindow.style.overflow = Overflow.Hidden;
+                horrorStage.Add(horrorImageWindow);
+                bounds = new Rect((bounds.x - opening.x) / opening.width, (bounds.y - opening.y) / opening.height,
+                    bounds.width / opening.width, bounds.height / opening.height);
+            }
+            horrorImage = SceneSprite(step.image, bounds);
             horrorImage.name = "fd-horror-figure";
             horrorImage.AddToClassList("fd-horror-figure");
-            horrorStage.Add(horrorImage);
+            (horrorImageWindow ?? horrorStage).Add(horrorImage);
             if (step.withdraw && !ReducedHorror)
             {
                 var figure = horrorImage;
@@ -177,12 +190,14 @@ namespace FabricatedDawn.CaseFile
         {
             if (stopSound && horrorCue != null) horrorCue.Stop();
             horrorImage?.RemoveFromHierarchy();
+            horrorImageWindow?.RemoveFromHierarchy();
             horrorLight?.RemoveFromHierarchy();
             horrorCaption?.RemoveFromHierarchy();
             horrorBlocker?.RemoveFromHierarchy();
             horrorCutaway?.RemoveFromHierarchy();
             horrorCaption = null;
             horrorImage = null;
+            horrorImageWindow = null;
             horrorLight = null;
             horrorBlocker = null;
             horrorCutaway = null;
@@ -232,9 +247,11 @@ namespace FabricatedDawn.CaseFile
             horrorProps.Clear();
             foreach (var prop in content.horror.props)
             {
-                if (prop.sceneId != session.CurrentRoom.id || !string.IsNullOrEmpty(prop.after) && !session.Horror.Has(prop.after) ||
+                if (prop.sprite == null || prop.sceneId != session.CurrentRoom.id || !string.IsNullOrEmpty(prop.after) && !session.Horror.Has(prop.after) ||
                     !string.IsNullOrEmpty(prop.until) && session.Horror.Has(prop.until)) continue;
+                if (prop.contactShadow.width > 0) AddContactShadow(horrorProps, prop.sprite, prop.bounds, prop.contactShadow);
                 var sprite = SceneSprite(prop.sprite, prop.bounds);
+                sprite.name = prop.sprite.name;
                 horrorProps.Add(sprite);
                 sprite.style.rotate = new Rotate(new Angle(prop.rotation));
                 sprite.style.opacity = prop.opacity;
@@ -244,12 +261,14 @@ namespace FabricatedDawn.CaseFile
                     var picture = new VisualElement { pickingMode = PickingMode.Ignore };
                     picture.AddToClassList("fd-horror-sprite");
                     picture.style.backgroundImage = new StyleBackground(prop.sprite);
+                    if (prop.tint.a > 0) picture.style.unityBackgroundImageTintColor = prop.tint;
                     picture.style.width = Length.Percent(100 / prop.revealCrop.width);
                     picture.style.height = Length.Percent(100);
                     sprite.style.backgroundImage = StyleKeyword.None;
                     sprite.Add(picture);
                     sprite.style.width = Length.Percent(prop.bounds.width * prop.revealCrop.width * 100);
                 }
+                else if (prop.tint.a > 0) sprite.style.unityBackgroundImageTintColor = prop.tint;
             }
         }
 

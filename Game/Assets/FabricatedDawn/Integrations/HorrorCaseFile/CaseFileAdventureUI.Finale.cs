@@ -26,13 +26,13 @@ namespace FabricatedDawn.CaseFile
             if (!encounter.Active) return;
             string phase = encounter.Phase switch
             {
-                EncounterPhase.Investigate => "Lần theo tiếng động hoặc nơi vừa thấy Nam",
-                EncounterPhase.Warning => "Ru và dép kéo sát cửa. Nấp, lùi hoặc giơ dao",
-                EncounterPhase.Pursue => "Đã thấy Nam. Giơ dao hoặc lùi ngay",
-                EncounterPhase.Search => "Đang rà tìm",
-                EncounterPhase.Staggered => "Khoảng lặng. Có thể thao tác điểm neo",
-                EncounterPhase.Caught => "Bị phát hiện",
-                _ => "Đang đi dọc các phòng"
+                EncounterPhase.Investigate => "Cô ấy lần về chỗ có tiếng động",
+                EncounterPhase.Warning => "Tiếng ru và tiếng dép tới sát cửa. Nấp, lùi hoặc giơ dao",
+                EncounterPhase.Pursue => "Cô ấy thấy Nam rồi. Giơ dao hoặc lùi ngay",
+                EncounterPhase.Search => "Cô ấy còn lục tìm",
+                EncounterPhase.Staggered => "Cô ấy vừa lùi. Nam tranh thủ làm nốt việc đang dở",
+                EncounterPhase.Caught => "Cô ấy chặn đường Nam",
+                _ => "Cô ấy đang đi dọc các phòng"
             };
             string direction = encounter.MotherHere ? "Ngay ở lối vào" : content.Room(encounter.MotherRoom).title;
             Text(screen, phase + " · " + direction + (encounter.Hidden ? " · Nam đang nấp" : ""), "fd-encounter-status")

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using FabricatedDawn.Editor;
@@ -23,6 +24,17 @@ namespace FabricatedDawn.CaseFile.Editor
         private static bool integrated, partialProgressRetried;
         private static int phase;
         private static double deadline, next;
+        private static readonly List<string> shots = new List<string>();
+
+        private static void Shot(string name)
+        {
+            if (Application.isBatchMode) return;
+            var path = Path.Combine(directory, name + ".png");
+            ScreenCapture.CaptureScreenshot(path);
+            shots.Add(path);
+        }
+
+        private static bool ShotsReady() => shots.TrueForAll(File.Exists);
 
         static Chapter08PlayVerification() => EditorApplication.playModeStateChanged += OnPlay;
 
@@ -122,6 +134,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         break;
                     case 1:
                         if (ui.chapter.number != 8) return;
+                        Shot("m8-loop-a");
                         Require(session.CurrentRoom.id == "M8_LOOP_A" && !session.Completed && Has(session, Knife) &&
                             session.Story.CaptureCheckpoint() == transitionCheckpoint &&
                             Path.GetDirectoryName(ui.CheckpointPath) == directory, "M7 scene transfer lost state or checkpoint scope.");
@@ -160,6 +173,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         break;
                     case 2:
                         Require(session.CurrentRoom.id == "M8_LOOP_B", "The second hall was not reached.");
+                        Shot("m8-loop-b");
                         Require(session.Story.State.completedEvents.Contains("interaction:M8_HUSBAND"), "Husband did not appear.");
                         Click(root, "M8_LOOP_BACK");
                         Require(session.CurrentRoom.id == "M8_LOOP_A", "The false route did not loop.");
@@ -245,7 +259,7 @@ namespace FabricatedDawn.CaseFile.Editor
                             "The photo event was not staged after the warning.");
                         Chapter07PlayVerification.RequirePointerTarget(root, "M8_PHOTO_WARD");
                         Chapter07PlayVerification.RequirePointerTarget(root, "M8_PHOTO_NEXT");
-                        Require(root.Q<Label>("fd-encounter-status").text.Contains("Đã thấy Nam") &&
+                        Require(root.Q<Label>("fd-encounter-status").text.Contains("thấy Nam rồi") &&
                             root.Q(className: "fd-shadow-near")?.resolvedStyle.opacity > .45f,
                             "The pursuit warning or its advancing shadow did not render.");
                         if (!partialProgressRetried)
@@ -267,6 +281,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         VerifyOptionalEncounterStates(ui, session);
                         Click(root, "M8_PHOTO_NEXT");
                         Require(session.Encounter.Phase == EncounterPhase.Staggered, "Moving discarded the protected window.");
+                        Shot("m8-child-room");
                         Click(root, "M8_BOWL_MATCH");
                         Require(root.Q<Button>("fd-evidence-submit") == null, "The bowl board opened without an observation.");
                         Chapter07PlayVerification.Examine(root, "M8_LOOK_BOWL", "M8_BOWL_MARK");
@@ -300,6 +315,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Pass("The three anchors use evidence and valid objects during respite; the knife remains in inventory.");
                         break;
                     case 5:
+                        Shot("m8-release-dawn");
                         VerifyGoodEnding(ui, root);
                         next = EditorApplication.timeSinceStartup + 1.35;
                         break;
@@ -317,12 +333,14 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(root.Q<Label>("fd-good-beat").text.Contains("tỉnh dậy") &&
                             root.Q(className: "fd-good-art").style.backgroundImage.value.sprite == session.CurrentRoom.presentBackground,
                             "The waking beat does not show the real house.");
+                        Shot("m8-present-waking");
                         break;
                     case 9:
                         Click(root, "fd-good-next");
                         Require(root.Q<Label>("fd-good-beat").text.Contains("cơ quan có thẩm quyền"), "The epilogue did not appear.");
                         break;
                     case 10:
+                        if (!ShotsReady()) return;
                         Click(root, "fd-good-retry");
                         Require(session.Story.CaptureCheckpoint() == finaleCheckpoint && Has(session, Knife), "Finale retry lost the pre-choice save.");
                         Pass("Good plays the smoke and figures, collapse, waking and epilogue in order; Retry restores the pre-choice save.");
@@ -337,8 +355,13 @@ namespace FabricatedDawn.CaseFile.Editor
 
         private static void StartHallWarning(VisualElement root, AdventureSession session)
         {
+            var stool = root.Q("wooden-stool");
+            Require(stool?.style.backgroundImage.value.sprite != null, "The sound distraction has no visible stool.");
             Click(root, "M8_NOISE_HALL");
-            Require(session.Encounter.Phase == EncounterPhase.Investigate, "Noise did not redirect the mother.");
+            var shifted = root.Q("wooden-stool");
+            Require(session.Encounter.Phase == EncounterPhase.Investigate &&
+                shifted != null && shifted.style.left.value.value < stool.style.left.value.value,
+                "Moving the visible stool did not redirect the mother.");
             for (int step = 0; step < 3; step++) Click(root, "M8_HALL_WAIT");
             Require(session.Encounter.Phase == EncounterPhase.Warning && session.Encounter.Remaining >= 3,
                 "Detection did not open the warning.");
@@ -467,7 +490,8 @@ namespace FabricatedDawn.CaseFile.Editor
                 ending.inventory.Select(JsonUtility.ToJson).SequenceEqual(realInventory) && Has(session, "M8_RECORD") &&
                 ending.clues.SequenceEqual(candidate.clues) && ending.solvedPuzzles.SequenceEqual(candidate.solvedPuzzles),
                 "Good did not restore Present with the real inventory and evidence preserved.");
-            Require(root.Q<Label>("fd-good-beat").text.Contains("dắt tay") &&
+            Require(root.Q<Label>("fd-good-beat").text.Contains("nắm tay con gái") &&
+                root.Q<Label>("fd-good-beat").text.Contains("bước vào làn khói hương") &&
                 root.Q(className: "fd-good-pair")?.style.backgroundImage.value.sprite != null &&
                 root.Q(className: "fd-good-haze")?.style.backgroundImage.value.sprite != null &&
                 session.CurrentRoom.endingBeats[0].cue != null,

@@ -22,7 +22,7 @@ MonoBehaviour:
     subtitle: 
     chapter: 7
     ending: 0
-    description: "Tr\xEAn t\u1EE7 c\xF3 m\u1ED9t chi\u1EBFc h\u1ED9p g\u1ED7. N\u1EAFp s\u01A1n hoa \u0111\xE3 m\xF2n quanh ch\u1ED7 kh\xF3a."
+    description: "M\u1ED9t l\u1EDBp b\u1EE5i n\u1EB1m d\xE0y tr\xEAn n\xF3c t\u1EE7. Gi\u1EEFa l\u1EDBp b\u1EE5i v\u1EABn th\u1EA5y chi\u1EBFc h\u1ED9p s\u01A1n hoa."
     narration: 
     isTitleCard: 0
     pastOnly: 1
@@ -31,7 +31,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
     presentBackground: {fileID: 0}
-    pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    pastBackground: {fileID: 21300000, guid: 09c2c6900d7849c438c1e2de8d3bb31e, type: 3}
     changedPastBackground: {fileID: 0}
     pastBackgroundAfterPuzzle: 
     reverseBackground: {fileID: 0}
@@ -46,30 +46,37 @@ MonoBehaviour:
       kind: 10
       bounds:
         serializedVersion: 2
-        x: 0.461
-        y: 0.385
-        width: 0.131
-        height: 0.12
+        x: 0.327
+        y: 0.019
+        width: 0.094
+        height: 0.113
       visualClass: investigation-target
-      artwork: {fileID: 21300000, guid: 742d3756686e0054da41e2c7e379dd79, type: 3}
+      artwork: {fileID: 21300000, guid: a3f08824dceb58d44a92e2248b5c3200, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.461
-        y: 0.385
-        width: 0.131
-        height: 0.12
+        x: 0.3433594
+        y: 0.039019644
+        width: 0.06128123
+        height: 0.08698036
       contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.342
+        y: 0.111
+        width: 0.072
+        height: 0.022
+      artworkTint: {r: 0.9254902, g: 0.90588236, b: 0.84313726, a: 1}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
       artworkAfterPuzzle: P7_1_WOOD_BOX
-      alternateArtwork: {fileID: 21300000, guid: 4c3c06b6c77dcaf49a38793367f0acef, type: 3}
+      alternateArtwork: {fileID: 21300000, guid: 76ba028e5ddbcce43bdb531ec6ce0dac, type: 3}
       alternateArtworkBounds:
         serializedVersion: 2
-        x: 0.461
-        y: 0.35
-        width: 0.131
-        height: 0.155
+        x: 0.3433594
+        y: 0.009000003
+        width: 0.06128123
+        height: 0.117
       stickFigure: 0
       characterTag: 
       requiredClues: []
@@ -110,7 +117,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Chi\u1EBFc h\u1ED9p s\u01A1n hoa tr\xEAn t\u1EE7."
+      response: "B\u1EE5i b\xE1m d\xE0y quanh m\xE9p n\u1EAFp. Ch\u1ED7 t\u1EA5m kh\xF3a \u0111\u1ED3ng l\u1EA1i m\xF2n nh\u1EB5n."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -128,21 +135,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.494
-        y: 0.454
-        width: 0.059
-        height: 0.036
+        x: 0.682
+        y: 0.697
+        width: 0.057
+        height: 0.046
       visualClass: investigation-target wood-box-notebook
       artwork: {fileID: 21300000, guid: 4565e3dabffb40139cfff2e4bde0c985, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.497
-        y: 0.449
-        width: 0.049
-        height: 0.034
-      contactShadow: 0
+        x: 0.685
+        y: 0.6612657
+        width: 0.046
+        height: 0.08173432
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.687
+        y: 0.729
+        width: 0.047
+        height: 0.013
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
       artworkRotation: -8
-      artworkDepth: 0.58
+      artworkDepth: 0.49
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -184,7 +198,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "C\xF3 hai trang g\u1EA5p g\xF3c. Trang \u0111\u1EA7u ghi l\u1EA1i t\u1EEBng l\u1EA7n \u0111o s\u1ED1t."
+        introduction: "Hai trang g\u1EA5p g\xF3c. Ng\u01B0\u1EDDi vi\u1EBFt ghi c\u1EA3 gi\u1EDD \u0111o l\u1EABn nh\u1EEFng l\xFAc b\xE9 tr\u1EDF m\xECnh."
         surfaces:
         - label: "Trong s\u1ED5"
           artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
@@ -218,7 +232,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Cu\u1ED1n s\u1ED5 c\u1EE7a b\xE9."
+      response: "C\xF3 trang ng\u01B0\u1EDDi vi\u1EBFt \u1EA5n b\xFAt \u0111\u1EBFn h\u1EB1n sang m\u1EB7t kia."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -232,25 +246,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_PENCIL
-      label: "B\xFAt ch\xEC"
+      label: "Ch\u1ED1t g\u1ED7 \u0111\u1ED3 ch\u01A1i"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.329
-        y: 0.466
-        width: 0.039
-        height: 0.047
+        x: 0.735
+        y: 0.71
+        width: 0.04
+        height: 0.036
       visualClass: investigation-target
-      artwork: {fileID: 21300000, guid: 6ec978d6b3674f28a59bf80f4363c980, type: 3}
+      artwork: {fileID: 21300000, guid: 811a4b8f8aef21f4694f0c4b8181d4da, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.329
-        y: 0.466
-        width: 0.039
-        height: 0.047
+        x: 0.73700005
+        y: 0.7188304
+        width: 0.032
+        height: 0.023169573
       contactShadow: 1
-      artworkRotation: 31
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.742
+        y: 0.729
+        width: 0.028
+        height: 0.014
+      artworkTint: {r: 0.92156863, g: 0.8666667, b: 0.7490196, a: 1}
+      artworkRotation: 8
+      artworkDepth: 0.77
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -300,7 +321,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "M\xECnh c\u1EA5t c\xE1i b\xFAt n\xE0y \u0111\xE3."
+      response: "M\u1ED9t c\xE1i ch\u1ED1t r\u1EDDi t\u1EEB \u0111\u1ED3 ch\u01A1i. Hai \u0111\u1EA7u \u0111\u1EC1u c\xF3 s\xE1u c\u1EA1nh."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -318,10 +339,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.87
-        y: 0.08
-        width: 0.12
-        height: 0.73
+        x: 0.517
+        y: 0.109
+        width: 0.134
+        height: 0.635
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -395,6 +416,266 @@ MonoBehaviour:
       afterApparition: 
       encounterAction: 0
       opensDestination: 1
+    - id: M7_CARE_DRAWING
+      label: "H\xECnh v\u1EBD d\u01B0\u1EDBi l\u1EDBp s\u01A1n"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.71
+        y: 0.293
+        width: 0.216
+        height: 0.304
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "H\xECnh v\u1EBD c\u1EE7a m\u1ED9t \u0111\u1EE9a b\xE9... l\u1ED9 ra d\u01B0\u1EDBi l\u1EDBp s\u01A1n bong."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CARE_BOWL
+      label: "B\xE1t men \xFAp s\u1EA5p"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.487
+        y: 0.824
+        width: 0.065
+        height: 0.076
+      visualClass: 
+      artwork: {fileID: 21300000, guid: 355766f7c6d7f5c4787f905ce96e1e56, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.4935
+        y: 0.82812184
+        width: 0.051
+        height: 0.061878137
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.494
+        y: 0.875
+        width: 0.053
+        height: 0.024
+      artworkTint: {r: 0.85882354, g: 0.85490197, b: 0.76862746, a: 1}
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Chi\u1EBFc b\xE1t \xFAp tr\xEAn n\u1EC1n. V\xE0nh men xanh m\u1EBB m\u1EA5t m\u1ED9t mi\u1EBFng."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CARE_RABBIT
+      label: "Th\u1ECF b\xF4ng tr\xEAn gi\u01B0\u1EDDng"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.161
+        y: 0.714
+        width: 0.068
+        height: 0.104
+      visualClass: 
+      artwork: {fileID: 21300000, guid: 2c1188c621ab4b108b4b05567172214f, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.16549999
+        y: 0.7121668
+        width: 0.059
+        height: 0.104833156
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.174
+        y: 0.795
+        width: 0.044
+        height: 0.024
+      artworkTint: {r: 0.8666667, g: 0.8392157, b: 0.75686276, a: 1}
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1ED9t tai th\u1ECF b\u1ECB \xE9p qu\u0103n. Ch\u1ED7 l\xF4ng d\u01B0\u1EDBi c\u1EB1m \u0111\xE3 s\u1EDDn."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
     endingBeats: []
     encounterBounds:
       serializedVersion: 2
@@ -415,11 +696,11 @@ MonoBehaviour:
     nightScene: 0
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
-    presentBackground: {fileID: 21300000, guid: 060c3d707548e2d47bcb9fe18188c811, type: 3}
-    pastBackground: {fileID: 21300000, guid: 060c3d707548e2d47bcb9fe18188c811, type: 3}
+    presentBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
     changedPastBackground: {fileID: 0}
     pastBackgroundAfterPuzzle: 
-    reverseBackground: {fileID: 0}
+    reverseBackground: {fileID: 21300000, guid: 060c3d707548e2d47bcb9fe18188c811, type: 3}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
     backgroundStates: []
@@ -431,10 +712,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.244
-        y: 0.1
-        width: 0.151
-        height: 0.68
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -495,7 +776,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "V\xE0o gian b\xE0n gi\u1EA5y."
+      response: "C\u1EEDa n\xE2u m\u1EDF v\xE0o c\u0103n ph\xF2ng c\xF3 b\xE0n gi\u1EA5y."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -509,7 +790,7 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 1
     - id: M7_LANDING_CARE
-      label: "V\u1EC1 g\xF3c ch\u0103m b\xE9"
+      label: "V\xE0o ph\xF2ng b\xE9"
       kind: 5
       bounds:
         serializedVersion: 2
@@ -577,11 +858,11 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "V\u1EC1 g\xF3c ch\u0103m b\xE9."
+      response: "C\xE1i gi\u01B0\u1EDDng th\u1EA5p qu\xE1. M\xE0n v\u1EABn m\u1EAFc \u1EDF \u0111\u1EA7u gi\u01B0\u1EDDng."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
-      reverseView: 0
+      reverseView: 1
       apparitionSeconds: 0
       apparitionApproaches: 0
       apparitionRecedes: 0
@@ -591,7 +872,7 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 1
     - id: M7_TO_MEMORY
-      label: "V\xE0o ph\xF2ng v\u1EEBa \u0111\u1ED5i"
+      label: "Tr\u1EDF l\u1EA1i c\u0103n ph\xF2ng nh\u1ECF"
       kind: 5
       bounds:
         serializedVersion: 2
@@ -659,11 +940,11 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "V\xE0o ph\xF2ng v\u1EEBa \u0111\u1ED5i."
+      response: "V\u1EABn l\xE0 c\u0103n ph\xF2ng \u1EA5y, nh\u01B0ng d\u01B0\u1EDBi b\xE0n c\xF3 th\xEAm gi\u1EA5y r\u01A1i."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
-      reverseView: 0
+      reverseView: 1
       apparitionSeconds: 0
       apparitionApproaches: 0
       apparitionRecedes: 0
@@ -677,10 +958,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.005
-        y: 0.43
-        width: 0.13
-        height: 0.45
+        x: 0.735
+        y: 0.56
+        width: 0.25
+        height: 0.3
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -790,21 +1071,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.378
-        y: 0.747
-        width: 0.054
-        height: 0.066
+        x: 0.38578126
+        y: 0.76824003
+        width: 0.047437504
+        height: 0.04476
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 4565e3dabffb40139cfff2e4bde0c985, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.378
-        y: 0.747
-        width: 0.054
-        height: 0.066
+        x: 0.382
+        y: 0.744
+        width: 0.055
+        height: 0.063
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39284438
+        y: 0.79700005
+        width: 0.03331125
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -8
+      artworkDepth: 0.52
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -846,7 +1134,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "Nam ch\xE9p l\u1EA1i \u0111\xFAng nh\u1EEFng c\xE2u \u0111\xE3 nghe t\u1EEB b\xE0."
+        introduction: "Nam ghi l\u1EA1i c\xE2u b\xE0 n\xF3i v\u1EC1 bu\u1ED5i s\xE1ng m\u01B0\u1EDDi t\xE1m, gi\u1EEF nguy\xEAn c\xE1ch b\xE0 k\u1EC3."
         surfaces:
         - label: "L\u1EDDi b\xE0"
           artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
@@ -867,7 +1155,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra s\u1ED5 ch\xE9p l\u1EDDi k\u1EC3."
+      response: "M\xECnh ch\xE9p nguy\xEAn l\u1EDDi b\xE0, k\u1EC3 c\u1EA3 ch\u1ED7 b\xE0 ng\u1EADp ng\u1EEBng."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -885,21 +1173,28 @@ MonoBehaviour:
       kind: 6
       bounds:
         serializedVersion: 2
-        x: 0.542
-        y: 0.758
-        width: 0.052
-        height: 0.053
+        x: 0.53939307
+        y: 0.774
+        width: 0.052213892
+        height: 0.042999998
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.542
-        y: 0.758
-        width: 0.052
-        height: 0.053
+        x: 0.544
+        y: 0.749
+        width: 0.043
+        height: 0.062
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.5465995
+        y: 0.801
+        width: 0.037801057
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: 4
+      artworkDepth: 0.5
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -936,23 +1231,23 @@ MonoBehaviour:
       clueId: M7_FEVER_CONCLUSION
       dialogueId: 
       evidencePuzzle:
-        prompt: "C\xE1c ngu\u1ED3n n\xF3i g\xEC v\u1EC1 s\xE1ng m\u01B0\u1EDDi t\xE1m?"
+        prompt: "S\xE1ng m\u01B0\u1EDDi t\xE1m c\xF3 di\u1EC5n ra nh\u01B0 b\xE0 k\u1EC3 kh\xF4ng? So l\u1EDDi b\xE0 v\u1EDBi gi\u1EA5y ph\xF2ng kh\xE1m v\xE0 v\u1EC9 thu\u1ED1c."
         hint: 
         hints:
-        - "T\xECm ngu\u1ED3n l\u1EDDi n\xF3i v\xE0 ngu\u1ED3n \u0111\u01B0\u1EE3c ghi l\u1EA1i c\xF9ng ng\xE0y."
-        - "Ph\xE2n bi\u1EC7t gi\u1EA5y h\u1EB9n v\u1EDBi gi\u1EA5y x\xE1c nh\u1EADn \u0111\xE3 \u0111\u1EBFn."
-        - "\u0110\u1EB7t l\u1EDDi b\xE0, trang ti\u1EBFp nh\u1EADn v\xE0 m\u1EB7t b\u1EA1c c\u1EE7a v\u1EC9 c\u1EA1nh nhau."
-        incorrectResponse: "L\u1EDDi k\u1EC3 v\xE0 c\xE1c gi\u1EA5y trong t\u1EADp c\xF3 n\xF3i c\xF9ng m\u1ED9t vi\u1EC7c kh\xF4ng?"
+        - "T\xECm l\u1EDDi k\u1EC3 nh\u1EAFc \u0111\u1EBFn s\xE1ng m\u01B0\u1EDDi t\xE1m."
+        - "\u0110\u1ECDc ri\xEAng t\u1EDD h\u1EB9n v\xE0 trang ghi nh\u1EEFng ng\u01B0\u1EDDi \u0111\xE3 t\u1EDBi."
+        - "So nguy\xEAn l\u1EDDi b\xE0, d\xF2ng ti\u1EBFp nh\u1EADn v\xE0 ph\u1EA7n ch\u1EEF c\xF2n l\u1EA1i tr\xEAn v\u1EC9."
+        incorrectResponse: "C\xF3 l\u1ECBch h\u1EB9n ch\u01B0a \u0111\u1EE7 ch\u1EE9ng minh b\xE9 \u0111\xE3 \u0111\u1EBFn. Xem ph\xF2ng kh\xE1m ghi g\xEC v\u1EC1 l\u01B0\u1EE3t \u0111\xF3."
         artwork: {fileID: 0}
         options:
         - id: as_told
-          label: "L\u1EA7n kh\xE1m di\u1EC5n ra nh\u01B0 l\u1EDDi b\xE0, v\xE0 v\u1EC9 l\xE0 ph\u1EA7n thu\u1ED1c \u0111\u01B0\u1EE3c c\u1EA5p."
+          label: "B\xE9 \u0111\xE3 \u0111\u01B0\u1EE3c kh\xE1m nh\u01B0 l\u1EDDi b\xE0 k\u1EC3. V\u1EC9 thu\u1ED1c l\xE0 ph\u1EA7n ph\xF2ng kh\xE1m c\u1EA5p."
           incorrectResponse: "T\u1EADp h\u1ED3 s\u01A1 c\xF3 c\u1EA3 m\u1EE5c l\u1EA5y h\u1EB9n v\xE0 m\u1EE5c ti\u1EBFp nh\u1EADn. Hai m\u1EE5c n\xE0y ghi c\xF9ng m\u1ED9t vi\u1EC7c hay hai vi\u1EC7c kh\xE1c nhau?"
         - id: elsewhere
-          label: "B\xE9 \u0111\u01B0\u1EE3c kh\xE1m \u1EDF n\u01A1i kh\xE1c, n\xEAn kh\xF4ng c\xF3 t\xEAn trong s\u1ED5 n\xE0y."
+          label: "B\xE9 \u0111\u01B0\u1EE3c \u0111\u01B0a t\u1EDBi ch\u1ED7 kh\xE1c, n\xEAn t\u1EADp n\xE0y kh\xF4ng ghi l\u1EA7n kh\xE1m."
           incorrectResponse: "Gi\u1EA3 thuy\u1EBFt n\xE0y c\u1EA7n d\u1EA5u c\u1EE7a n\u01A1i kh\xE1m kh\xE1c. \u0110\u1ECDc l\u1EA1i ph\u1EA7n b\u1ECB c\u1EAFt v\xE0 ph\u1EA7n c\xF2n in \u0111\u01B0\u1EE3c tr\xEAn v\u1EC9."
         - id: conflict
-          label: "C\xF3 l\u1ECBch h\u1EB9n nh\u01B0ng l\u1EA7n kh\xE1m \u0111\u01B0\u1EE3c k\u1EC3 kh\xF4ng kh\u1EDBp d\xF2ng ti\u1EBFp nh\u1EADn, v\u1EC9 c\u0169ng kh\xF4ng x\xE1c nh\u1EADn ngu\u1ED3n thu\u1ED1c."
+          label: "C\xF3 gi\u1EA5y h\u1EB9n, nh\u01B0ng s\u1ED5 ti\u1EBFp nh\u1EADn kh\xF4ng x\xE1c nh\u1EADn l\u1EA7n kh\xE1m b\xE0 k\u1EC3. V\u1EC9 c\u0169ng kh\xF4ng cho bi\u1EBFt thu\u1ED1c t\u1EEB \u0111\xE2u."
           incorrectResponse: 
         answer:
         - conflict
@@ -963,21 +1258,21 @@ MonoBehaviour:
           - M7_HOSPITAL_ACCOUNT
           - M7_FILING_TAG
           answerClue: M7_HOSPITAL_ACCOUNT
-          incorrectResponse: "D\xF2ng c\u01A1n s\u1ED1t v\xE0 m\xE3 k\u1EB9p kh\xF4ng ph\u1EA3i l\u1EDDi \u0111\xE3 \u0111\u01B0\u1EE3c n\xF3i."
+          incorrectResponse: "D\xF2ng ghi c\u01A1n s\u1ED1t v\xE0 s\u1ED1 t\u1EADp kh\xF4ng ghi l\u1EA1i l\u1EDDi b\xE0 v\u1EC1 l\u1EA7n \u0111i kh\xE1m."
         - question: "Chi ti\u1EBFt n\xE0o ki\u1EC3m tra \u0111\u01B0\u1EE3c vi\u1EC7c \u0111\xE3 \u0111\u1EBFn kh\xE1m?"
           candidates:
           - M7_MEDICINE
           - M7_VISIT_RECORD
           - M7_FILING_TAG
           answerClue: M7_VISIT_RECORD
-          incorrectResponse: "C\u1EA7n m\u1ED9t ngu\u1ED3n ghi \u0111\u1EBFn hay v\u1EAFng, thay v\xEC ch\u1EC9 ghi s\u1ED1 t\u1EADp."
+          incorrectResponse: "Ch\u1ED7 ghi s\u1ED1 t\u1EADp ch\u01B0a cho bi\u1EBFt b\xE9 \u0111\xE3 t\u1EDBi. H\xE3y t\xECm d\xF2ng ti\u1EBFp nh\u1EADn."
         - question: "V\u1EADt n\xE0o cho bi\u1EBFt gi\u1EDBi h\u1EA1n khi x\xE1c \u0111\u1ECBnh ngu\u1ED3n thu\u1ED1c?"
           candidates:
           - M7_FEVER_LOG
           - M7_MEDICINE
           - M7_HOSPITAL_ACCOUNT
           answerClue: M7_MEDICINE
-          incorrectResponse: "Ngu\u1ED3n n\xE0y c\u1EA7n l\xE0 d\u1EA5u nh\xECn tr\u1EF1c ti\u1EBFp tr\xEAn v\u1EADt \u0111\u1EF1ng thu\u1ED1c."
+          incorrectResponse: "T\xECm ph\u1EA7n ch\u1EEF Nam \u0111\u1ECDc ngay tr\xEAn g\xF3i thu\u1ED1c."
       examination:
         introduction: 
         surfaces: []
@@ -987,8 +1282,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "D\xF2ng b\xE0 k\u1EC3 kh\xE1c d\xF2ng \u1EDF ph\xF2ng kh\xE1m. H\xECnh nh\u01B0 tr\xEAn g\xE1c c\xF3 ti\u1EBFng \u0111\u1ED9ng."
-      lockedResponse: "M\xECnh ch\u01B0a c\xF3 \u0111\u1EE7 ghi ch\xE9p v\u1EC1 l\u1EA7n \u0111i kh\xE1m."
+      response: "L\u1EDDi b\xE0 v\xE0 d\xF2ng ti\u1EBFp nh\u1EADn n\xF3i kh\xE1c nhau. Tr\xEAn g\xE1c v\u1EEBa \u0111\u1ED9ng m\u1ED9t ti\u1EBFng."
+      lockedResponse: "M\xECnh c\u1EA7n ghi l\u1EA1i l\u1EDDi b\xE0 v\xE0 nh\u1EEFng g\xEC c\xF2n \u0111\u1ECDc \u0111\u01B0\u1EE3c tr\xEAn gi\u1EA5y t\u1EDD, v\u1EC9 thu\u1ED1c."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -1001,25 +1296,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_DIVORCE_OPEN
-      label: "Ghi ch\xE9p k\u1EB9p d\u01B0\u1EDBi khay \u1EDF t\u1EE7"
+      label: "T\u1EDD gi\u1EA5y d\u01B0\u1EDBi khay g\u1ED7"
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.473
-        y: 0.495
-        width: 0.043
-        height: 0.033
+        x: 0.463386
+        y: 0.49995
+        width: 0.033227984
+        height: 0.034050003
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.473
-        y: 0.495
-        width: 0.043
-        height: 0.033
+        x: 0.457
+        y: 0.483
+        width: 0.046
+        height: 0.045
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.47002283
+        y: 0.518
+        width: 0.019954305
+        height: 0.01125
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 10
+      artworkDepth: 0.49
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1061,7 +1363,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "L\u1EDDi ghi \u1EDF m\xE9p th\u01B0 d\u1EABn v\u1EC1 khay tr\xEAn t\u1EE7 ph\xF2ng kh\xE1ch. D\u01B0\u1EDBi khay c\xF3 m\u1ED9t t\u1EDD g\u1EA5p ri\xEAng."
+        introduction: "T\u1EDD gi\u1EA5y g\u1EA5p ri\xEAng n\u1EB1m d\u01B0\u1EDBi khay g\u1ED7. C\xF3 n\xE9t b\xFAt \u0111\xE8 l\xEAn ch\u1ED7 g\u1EA1ch x\xF3a."
         surfaces:
         - label: "M\u1EB7t c\xF3 ch\u1EEF"
           artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
@@ -1082,7 +1384,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra ghi ch\xE9p k\u1EB9p d\u01B0\u1EDBi khay \u1EDF t\u1EE7."
+      response: "T\u1EDD gi\u1EA5y \u0111\u01B0\u1EE3c g\u1EA5p g\u1ECDn, nh\xE9t ri\xEAng d\u01B0\u1EDBi khay."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -1100,21 +1402,28 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1164,7 +1473,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "C\xE1i m\xE1y n\xE0y ch\u01B0a c\xF3 b\u0103ng."
+      response: "Khay \u0111ang tr\u1ED1ng. M\u1EA5y n\xFAt tr\xEAn m\xE1y v\u1EABn b\u1EA5m xu\u1ED1ng \u0111\u01B0\u1EE3c."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -1178,25 +1487,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_TAPE_REPAIR
-      label: "Tua l\u1EA1i cu\u1ED9n b\u0103ng"
+      label: "Qu\u1EA5n l\u1EA1i \u0111o\u1EA1n b\u0103ng ch\xF9ng"
       kind: 2
       bounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1246,7 +1562,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110o\u1EA1n b\u0103ng th\u1EEBa v\xE0o l\u1EA1i trong l\xF5i r\u1ED3i."
+      response: "\u0110o\u1EA1n b\u0103ng ch\xF9ng \u0111\xE3 n\u1EB1m g\u1ECDn trong l\xF5i."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -1260,25 +1576,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_TAPE_LOAD
-      label: "B\u0103ng cassette (k\xFD \u1EE9c)"
+      label: "\u0110\u1EB7t b\u0103ng v\xE0o m\xE1y"
       kind: 2
       bounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1328,7 +1651,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "B\u0103ng v\xE0o khay r\u1ED3i."
+      response: "Cu\u1ED9n b\u0103ng n\u1EB1m v\u1EEBa khay. N\u1EAFp \u0111\xE3 kh\xE9p."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -1342,25 +1665,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_TAPE_PLAY
-      label: "Ph\xE1t b\u0103ng cassette"
+      label: "B\u1EADt m\xE1y cassette"
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.4452441
+        y: 0.69944996
+        width: 0.080511786
+        height: 0.096549995
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 6f09e3ed0b232dd49b1f9729e544f0f4, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.443
-        y: 0.686
-        width: 0.086
-        height: 0.11
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45329946
+        y: 0.78
+        width: 0.064401075
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1410,7 +1740,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "M\xE1y ch\u1EA1y r\u1ED3i."
+      response: "Cu\u1ED9n b\u0103ng b\u1EAFt \u0111\u1EA7u quay. C\xF3 ti\u1EBFng ng\u01B0\u1EDDi trong ti\u1EBFng r\xE8."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -1705,30 +2035,37 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.323
-        y: 0.446
-        width: 0.069
-        height: 0.09
+        x: 0.327
+        y: 0.444
+        width: 0.065
+        height: 0.082
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: c36feed32387cfc4495731152de0abd8, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.334
-        y: 0.464
-        width: 0.055
-        height: 0.064
+        x: 0.339
+        y: 0.451
+        width: 0.045
+        height: 0.073
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.342
+        y: 0.507
+        width: 0.04
+        height: 0.012
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: 4
+      artworkDepth: 0.82
       artworkAfterClue: M7_MED_KEY_SPOT
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 21300000, guid: af92eeb1106e3124791b60b58ba9d8eb, type: 3}
       alternateArtworkBounds:
         serializedVersion: 2
-        x: 0.335
-        y: 0.436
-        width: 0.052
-        height: 0.091
+        x: 0.336
+        y: 0.42
+        width: 0.054
+        height: 0.101
       stickFigure: 0
       characterTag: 
       requiredClues: []
@@ -1761,7 +2098,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "N\u1EAFp h\u1ED9p l\u1EC7ch m\u1ED9t b\xEAn. Gi\u1EA5y d\u01B0\u1EDBi \u0111\xE1y h\u01A1i c\u1ED9m."
+        introduction: "N\u1EAFp thi\u1EBFc kh\xE9p l\u1EC7ch. L\u1EADt m\u1EB7t v\u1EC9 r\u1ED3i xem b\xEAn d\u01B0\u1EDBi l\u1EDBp gi\u1EA5y l\xF3t c\xF3 g\xEC."
         surfaces:
         - label: "M\u1EB7t b\u1EA1c"
           artwork: {fileID: 21300000, guid: ac6c2a1230e16a24f853fad339227637, type: 3}
@@ -1795,7 +2132,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra h\u1ED9p thi\u1EBFc s\xE1t ch\u1ED7 r\u1EEDa."
+      response: "C\xE1i n\u1EAFp kh\xF4ng kh\xEDt. D\u01B0\u1EDBi l\u1EDBp l\xF3t c\u1ED9m l\xEAn m\u1ED9t g\xF3c."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -1813,21 +2150,28 @@ MonoBehaviour:
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.392
-        y: 0.452
-        width: 0.047
-        height: 0.06
+        x: 0.38500002
+        y: 0.47324216
+        width: 0.048
+        height: 0.028
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 242f68c636b705f45915920d27fa88ae, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.392
-        y: 0.467
-        width: 0.039
-        height: 0.024
+        x: 0.391
+        y: 0.466
+        width: 0.036
+        height: 0.04
       contactShadow: 1
-      artworkRotation: 32
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39208
+        y: 0.4852422
+        width: 0.033839997
+        height: 0.002828125
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -13
+      artworkDepth: 0.75
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -1877,7 +2221,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "K\u1EB9p t\xF3c b\u1EB1ng th\xE9p, m\u1EAFc d\u01B0\u1EDBi l\u1EDBp gi\u1EA5y."
+      response: "C\xE1i k\u1EB9p d\xEDnh \u1EDF g\xF3c gi\u1EA5y. M\u1ED9t \u0111\u1EA7u \u0111\xE3 tr\xF3c s\u01A1n."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -1984,7 +2328,7 @@ MonoBehaviour:
     subtitle: 
     chapter: 7
     ending: 0
-    description: "C\xE1nh t\u1EE7 g\xE0i b\u1EB1ng m\u1ED9t \u1ED5 kh\xF3a nh\u1ECF."
+    description: "M\u1EA5y t\u1EADp gi\u1EA5y n\u1EB1m trong t\u1EE7 g\u1ED7. C\xE1nh t\u1EE7 c\xF3 m\u1ED9t \u1ED5 kh\xF3a nh\u1ECF."
     narration: 
     isTitleCard: 0
     pastOnly: 1
@@ -1992,10 +2336,10 @@ MonoBehaviour:
     nightScene: 0
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
-    presentBackground: {fileID: 21300000, guid: 3e8e19fae00f57b45a02eeecc9a41824, type: 3}
-    pastBackground: {fileID: 21300000, guid: 3e8e19fae00f57b45a02eeecc9a41824, type: 3}
-    changedPastBackground: {fileID: 21300000, guid: f578d0bd9abdd08479ea9735d1660e8d, type: 3}
-    pastBackgroundAfterPuzzle: M7_ARCHIVE_UNLOCKED
+    presentBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -2008,21 +2352,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.628
-        y: 0.719
-        width: 0.071
-        height: 0.062
+        x: 0.21873495
+        y: 0.4706
+        width: 0.036530115
+        height: 0.0354
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.628
-        y: 0.719
-        width: 0.071
-        height: 0.062
+        x: 0.212
+        y: 0.448
+        width: 0.05
+        height: 0.052
       contactShadow: 1
-      artworkRotation: -10
-      artworkDepth: 0.31
+      artworkContact:
+        serializedVersion: 2
+        x: 0.22547086
+        y: 0.49
+        width: 0.023058306
+        height: 0.013
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -11
+      artworkDepth: 0.45
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2064,7 +2415,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "M\u1ED9t m\u1EA9u gi\u1EA5y g\u1EA5p t\u01B0. D\xF2ng \u0111\u1EA7u nh\u1EAFc t\u1EDBi c\xE1i h\u1ED9p hoa."
+        introduction: "M\u1EA3nh gi\u1EA5y \u0111\u01B0\u1EE3c g\u1EA5p l\xE0m t\u01B0. D\xF2ng \u0111\u1EA7u nh\u1EAFc \u0111\u1EBFn chi\u1EBFc h\u1ED9p s\u01A1n hoa."
         surfaces:
         - label: "N\xE9t b\xFAt ch\xEC"
           artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
@@ -2085,7 +2436,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "M\u1EA3nh gi\u1EA5y g\u1EA5p \u1EDF b\xE0n."
+      response: "M\u1EA3nh gi\u1EA5y g\u1EA5p t\u01B0, ch\u1EEF b\xFAt ch\xEC \u0111\xE3 nh\xF2e \u1EDF n\u1EBFp g\u1EA5p."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2103,10 +2454,10 @@ MonoBehaviour:
       kind: 11
       bounds:
         serializedVersion: 2
-        x: 0.284
-        y: 0.278
-        width: 0.203
-        height: 0.442
+        x: 0.493
+        y: 0.578
+        width: 0.058
+        height: 0.077
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -2168,8 +2519,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "T\u1EE7 gi\u1EA5y v\u1EEBa m\u1EDF."
-      lockedResponse: "Khe h\u1EB9p qu\xE1. Ph\u1EA3i t\xECm m\u1ED9t mi\u1EBFng th\xE9p m\u1EA3nh."
+      response: "\u1ED4 \u0111\xE3 nh\u1EA3. M\xECnh nh\xECn \u0111\u01B0\u1EE3c c\xE1c t\u1EADp gi\u1EA5y b\xEAn trong."
+      lockedResponse: "Khe \u1ED5 nh\u1ECF qu\xE1. Xem trong \u0111\u1ED3 m\xECnh nh\u1EB7t c\xF3 th\u1EE9 g\xEC v\u1EEBa kh\xF4ng."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -2182,25 +2533,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_ARCHIVE_INDEX
-      label: "G\xE1y c\xE1c t\u1EADp trong t\u1EE7"
+      label: "G\xE1y c\xE1c t\u1EADp gi\u1EA5y"
       kind: 6
       bounds:
         serializedVersion: 2
-        x: 0.362
-        y: 0.287
-        width: 0.094
-        height: 0.359
+        x: 0.49559718
+        y: 0.47864
+        width: 0.04580559
+        height: 0.04236
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 0f16a1440067fa748ba255c8ea5cd327, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.381
-        y: 0.574
-        width: 0.059
-        height: 0.068
+        x: 0.486
+        y: 0.449
+        width: 0.065
+        height: 0.066
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.50261134
+        y: 0.505
+        width: 0.031777255
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -7
+      artworkDepth: 0.46
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2234,13 +2592,13 @@ MonoBehaviour:
       clueId: 
       dialogueId: 
       evidencePuzzle:
-        prompt: "Nam c\u1EA7n l\u1EA5y t\u1EADp n\xE0o?"
+        prompt: "C\xE1c t\u1EADp ch\u1EC9 c\xF3 s\u1ED1 tr\xEAn g\xE1y. D\u1EF1a v\xE0o \u0111\xE2u \u0111\u1EC3 nh\u1EADn ra t\u1EADp c\u1EE7a b\xE9?"
         hint: 
         hints:
-        - "S\u1ED1 b\xE9 c\u1EA7n n\u1EB1m \u1EDF m\u1ED9t m\u1EA9u gi\u1EA5y nh\u1ECF."
-        - "C\xF3 t\u1EDD gi\u1EA5y \u0111\u01B0\u1EE3c gi\u1EEF ri\xEAng trong b\xECa s\u1ED5."
-        - "M\u1EDF b\xECa sau v\xE0 \u0111\u1ECDc s\u1ED1 \u0111\u1EE9ng c\u1EA1nh ch\u1EEF \u201CT\u1EADp\u201D."
-        incorrectResponse: "C\xE1c s\u1ED1 tr\xEAn g\xE1y ch\u1EC9 \u0111\u1EC3 ph\xE2n t\u1EADp."
+        - "C\xF3 m\u1ED9t m\u1EA9u gi\u1EA5y kh\xF4ng n\u1EB1m trong t\u1EADp h\u1ED3 s\u01A1."
+        - "Th\u1EED xem nh\u1EEFng g\xEC \u0111\u01B0\u1EE3c gi\u1EEF ri\xEAng trong b\xECa s\u1ED5 s\u1ED1t."
+        - "\u1EDE b\xECa sau, \u0111\u1ECDc s\u1ED1 n\u1EB1m ngay c\u1EA1nh ch\u1EEF \u201CT\u1EADp\u201D."
+        incorrectResponse: "Con s\u1ED1 tr\xEAn g\xE1y ch\u1EC9 \u0111\u1EC3 ph\xE2n t\u1EADp. M\xECnh c\u1EA7n xem l\u1EA1i ch\u1ED7 ng\u01B0\u1EDDi nh\xE0 \u0111\xE3 ghi s\u1ED1."
         artwork: {fileID: 21300000, guid: 86ba12e923c14113b98c378b95191126, type: 3}
         options:
         - id: file42
@@ -2264,8 +2622,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110\xE2y r\u1ED3i, t\u1EADp c\xF3 t\xEAn b\xE9."
-      lockedResponse: "Ch\u1EC9 th\u1EA5y s\u1ED1 \u1EDF g\xE1y. M\xECnh ch\u01B0a bi\u1EBFt t\u1EADp n\xE0o."
+      response: "T\u1EADp n\xE0y c\xF3 t\xEAn b\xE9. M\xECnh \u0111\u1EC3 n\xF3 ri\xEAng ra cho d\u1EC5 xem."
+      lockedResponse: "M\u1EA5y t\u1EADp gi\u1ED1ng h\u1EC7t nhau. Ph\u1EA3i c\xF3 m\u1ED9t ch\u1ED7 ghi s\u1ED1 t\u1EADp c\u1EE7a b\xE9."
       checkpointAfter: 0
       sceneHotspot: 1
       reverseView: 0
@@ -2282,21 +2640,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.362
-        y: 0.287
-        width: 0.094
-        height: 0.359
+        x: 0.4880976
+        y: 0.47348
+        width: 0.0618048
+        height: 0.051519997
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: ac437d29285b23049bc3cf92db1ba7fd, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.379
-        y: 0.574
-        width: 0.065
-        height: 0.069
+        x: 0.486
+        y: 0.443
+        width: 0.066
+        height: 0.076
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.78
+      artworkContact:
+        serializedVersion: 2
+        x: 0.49559173
+        y: 0.509
+        width: 0.046816513
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -7
+      artworkDepth: 0.52
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2338,7 +2703,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "Trong t\u1EADp gi\u1EA5y c\xF3 phi\u1EBFu h\u1EB9n v\xE0 m\u1ED9t trang \u0111\xF3ng ghim."
+        introduction: "T\u1EDD h\u1EB9n n\u1EB1m \u1EDF b\xECa. M\u1ED9t trang kh\xE1c \u0111\u01B0\u1EE3c ghim v\xE0o b\xEAn trong t\u1EADp."
         surfaces:
         - label: "Phi\u1EBFu h\u1EB9n"
           artwork: {fileID: 21300000, guid: ac437d29285b23049bc3cf92db1ba7fd, type: 3}
@@ -2372,7 +2737,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra t\u1EADp s\u1ED1 24."
+      response: "M\u1ED9t t\u1EDD h\u1EB9n, m\u1ED9t trang ghim ri\xEAng. M\xECnh xem l\u1EA7n l\u01B0\u1EE3t."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2390,21 +2755,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.626
-        y: 0.678
-        width: 0.058
-        height: 0.069
+        x: 0.26759866
+        y: 0.45764002
+        width: 0.056802705
+        height: 0.047360003
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 451adcbc8d2556c49a3e764f5cfd34fe, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.626
-        y: 0.678
-        width: 0.058
-        height: 0.069
+        x: 0.269
+        y: 0.447
+        width: 0.054
+        height: 0.052
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.63
+      artworkContact:
+        serializedVersion: 2
+        x: 0.27494273
+        y: 0.48900002
+        width: 0.042114545
+        height: 0.013
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -9
+      artworkDepth: 0.68
       artworkAfterClue: M7_TAPE_SLACK
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
@@ -2446,7 +2818,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "Cu\u1ED9n b\u0103ng l\u1ECFng kh\u1ECFi l\xF5i. M\u1EB7t kia c\xF2n nh\xE3n."
+        introduction: "M\u1ED9t \u0111o\u1EA1n b\u0103ng tr\u1EC5 kh\u1ECFi l\xF5i. L\u1EADt sang m\u1EB7t c\xF2n nh\xE3n \u0111\u1EC3 xem k\u1EF9."
         surfaces:
         - label: "Khe n\u1EAFp"
           artwork: {fileID: 21300000, guid: 451adcbc8d2556c49a3e764f5cfd34fe, type: 3}
@@ -2471,7 +2843,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra v\u1ECF b\u0103ng sau t\u1EADp gi\u1EA5y."
+      response: "B\u0103ng l\xF2i kh\u1ECFi v\u1ECF. M\u1EB7t kia v\u1EABn c\xF2n nh\xE3n gi\u1EA5y."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2485,25 +2857,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_CASSETTE
-      label: "B\u0103ng cassette (k\xFD \u1EE9c)"
+      label: "Cu\u1ED9n b\u0103ng cassette"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.626
-        y: 0.678
-        width: 0.058
-        height: 0.069
+        x: 0.2671676
+        y: 0.46323997
+        width: 0.05666481
+        height: 0.04476
       visualClass: investigation-target
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.626
-        y: 0.678
-        width: 0.058
-        height: 0.069
-      contactShadow: 0
-      artworkRotation: 0
-      artworkDepth: 0
+        x: 0.272
+        y: 0.45
+        width: 0.047
+        height: 0.052
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.27450755
+        y: 0.49199998
+        width: 0.04198492
+        height: 0.013
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -9
+      artworkDepth: 0.63
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2553,7 +2932,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "V\u1EABn c\xF2n nguy\xEAn hai l\xF5i."
+      response: "Hai l\xF5i v\u1EABn nguy\xEAn. M\xECnh mang cu\u1ED9n b\u0103ng xu\u1ED1ng xem c\xE1i m\xE1y."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2571,21 +2950,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.675
-        y: 0.724
-        width: 0.064
-        height: 0.053
+        x: 0.34485623
+        y: 0.46597
+        width: 0.039287563
+        height: 0.03503
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 0ed2b7e1a7d1fce4fbef33867e6759ca, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.675
-        y: 0.724
-        width: 0.064
-        height: 0.053
+        x: 0.337
+        y: 0.446
+        width: 0.055
+        height: 0.049
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.35167485
+        y: 0.485
+        width: 0.02565031
+        height: 0.01225
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 7
+      artworkDepth: 0.47
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2627,7 +3013,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "Trong phong b\xEC c\xF3 hai t\u1EDD, ch\u1EEF vi\u1EBFt kh\xE1c nhau."
+        introduction: "C\xF3 hai t\u1EDD trong c\xF9ng phong b\xEC. M\u1ED9t t\u1EDD vi\u1EBFt k\xEDn, t\u1EDD kia c\xF2n ch\u1ED7 g\u1EA1ch \u0111i."
         surfaces:
         - label: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng"
           artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
@@ -2674,7 +3060,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra phong b\xEC ch\u01B0a g\u1EEDi."
+      response: "N\xE9t ch\u1EEF hai t\u1EDD kh\xE1c nhau. Kh\xF4ng c\xF3 tem tr\xEAn phong b\xEC."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2692,21 +3078,28 @@ MonoBehaviour:
       kind: 6
       bounds:
         serializedVersion: 2
-        x: 0.77
-        y: 0.817
-        width: 0.081
-        height: 0.061
+        x: 0.3058118
+        y: 0.47468
+        width: 0.046376392
+        height: 0.03532
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.77
-        y: 0.817
-        width: 0.081
-        height: 0.061
+        x: 0.31
+        y: 0.451
+        width: 0.038
+        height: 0.053
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.31284308
+        y: 0.49400002
+        width: 0.032313805
+        height: 0.01325
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: -10
+      artworkDepth: 0.44
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -2742,13 +3135,13 @@ MonoBehaviour:
       clueId: M7_COMPLICITY_CONCLUSION
       dialogueId: 
       evidencePuzzle:
-        prompt: "Ng\u01B0\u1EDDi ch\u1ED3ng \u0111\xE3 l\xE0m g\xEC v\u1EDBi chuy\u1EC7n \u0111i kh\xE1m?"
+        prompt: "Tr\u01B0\u1EDBc khi n\xF3i chuy\u1EC7n v\u1EDBi v\u1EE3, ng\u01B0\u1EDDi ch\u1ED3ng \u0111\xE3 bi\u1EBFt g\xEC v\u1EC1 bu\u1ED5i \u0111i kh\xE1m?"
         hint: 
         hints:
-        - "T\xECm c\xE2u n\xF3i c\u1EE7a ch\xEDnh \xF4ng \u1EA5y."
-        - "B\u1EA3n ghi v\xE0 l\xE1 th\u01B0 nh\u1EAFc c\xF9ng m\u1ED9t t\u1EDD gi\u1EA5y."
-        - "So l\u1EDDi \xF4ng n\xF3i v\u1EDBi m\u1EB9 trong b\u0103ng v\xE0 \u0111i\u1EC1u \xF4ng gi\u1EEF l\u1EA1i trong th\u01B0."
-        incorrectResponse: "Chuy\u1EC7n ly h\xF4n kh\xF4ng cho bi\u1EBFt \xF4ng \u1EA5y \u0111\xE3 n\xF3i g\xEC v\u1EDBi v\u1EE3."
+        - "T\xECm l\u1EDDi do ch\xEDnh ng\u01B0\u1EDDi ch\u1ED3ng n\xF3i."
+        - "T\u1EDD h\u1EB9n \u0111\u01B0\u1EE3c nh\u1EAFc t\u1EDBi c\u1EA3 trong b\u0103ng l\u1EABn trong th\u01B0."
+        - "So c\xE2u \xF4ng n\xF3i v\u1EDBi m\u1EB9 trong b\u0103ng v\xE0 c\xE2u \xF4ng vi\u1EBFt v\u1EC1 l\u1EA7n v\u1EE3 h\u1ECFi."
+        incorrectResponse: "Chuy\u1EC7n ly h\xF4n ch\u01B0a tr\u1EA3 l\u1EDDi \u0111\u01B0\u1EE3c \xF4ng \u0111\xE3 n\xF3i g\xEC v\u1EDBi v\u1EE3. Xem \u0111o\u1EA1n c\xF3 nh\u1EAFc \u0111\u1EBFn t\u1EDD h\u1EB9n."
         artwork: {fileID: 0}
         options:
         - id: ignorance
@@ -2769,14 +3162,14 @@ MonoBehaviour:
           - M7_TAPE_EVIDENCE
           - M7_DIVORCE_NOTE
           answerClue: M7_TAPE_EVIDENCE
-          incorrectResponse: "Ngu\u1ED3n n\xE0y c\u1EA7n ghi l\u1EA1i l\u1EDDi n\xF3i v\u1EC1 phi\u1EBFu h\u1EB9n."
+          incorrectResponse: "T\xECm c\xE2u ng\u01B0\u1EDDi ch\u1ED3ng n\xF3i v\u1EC1 t\u1EDD h\u1EB9n trong l\xFAc m\xE1y \u0111ang ch\u1EA1y."
         - question: "Chi ti\u1EBFt n\xE0o cho th\u1EA5y \xF4ng gi\u1EEF k\xEDn v\u1EDBi v\u1EE3?"
           candidates:
           - M7_DIVORCE_NOTE
           - M7_LETTER
           - M7_HOSPITAL_ACCOUNT
           answerClue: M7_LETTER
-          incorrectResponse: "T\xECm c\xE2u v\u1EC1 vi\u1EC7c ai \u0111\u01B0\u1EE3c bi\u1EBFt l\u1EDDi k\u1EC3, ch\u1EE9 kh\xF4ng ch\u1EC9 chuy\u1EC7n ly h\xF4n."
+          incorrectResponse: "T\xECm ch\u1ED7 \xF4ng vi\u1EBFt m\xECnh \u0111\xE3 n\xF3i g\xEC v\u1EDBi v\u1EE3, ngo\xE0i chuy\u1EC7n ly h\xF4n."
       examination:
         introduction: 
         surfaces: []
@@ -2786,8 +3179,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "C\xF3 ti\u1EBFng c\u1EEDa k\xEAu ngo\xE0i chi\u1EBFu ngh\u1EC9."
-      lockedResponse: "M\xECnh c\xF2n thi\u1EBFu ph\u1EA7n ghi ch\xE9p c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng."
+      response: "M\xECnh v\u1EEBa \u0111\u1ECDc t\u1EDBi \u0111o\u1EA1n \u1EA5y th\xEC ngo\xE0i chi\u1EBFu ngh\u1EC9 c\xF3 ti\u1EBFng c\u1EEDa."
+      lockedResponse: "C\xF2n thi\u1EBFu l\u1EDDi ng\u01B0\u1EDDi ch\u1ED3ng. Ph\u1EA3i t\xECm xem \xF4ng \u0111\xE3 n\xF3i g\xEC v\u1EC1 t\u1EDD h\u1EB9n."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -2804,10 +3197,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.517
-        y: 0.109
-        width: 0.134
-        height: 0.635
+        x: 0.87
+        y: 0.08
+        width: 0.12
+        height: 0.73
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -2886,10 +3279,10 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.364
-        y: 0.697
-        width: 0.088
-        height: 0.073
+        x: 0.448
+        y: 0.516
+        width: 0.145
+        height: 0.062
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -2950,7 +3343,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "V\u1ECF b\u0103ng k\u1EB9t trong khe. M\xECnh \u0111\u1EB7t l\xEAn b\xE0n r\u1ED3i."
+      response: "V\u1ECF b\u0103ng m\u1EAFc trong khe ng\u0103n. M\xECnh \u0111\u1EB7t n\xF3 l\xEAn b\xE0n."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2971,7 +3364,7 @@ MonoBehaviour:
       width: 0
       height: 0
   - id: M7_MEMORY
-    title: "D\u1EA5u v\u1EBFt trong ph\xF2ng k\xFD \u1EE9c"
+    title: "C\u0103n ph\xF2ng nh\u1ECF"
     subtitle: 
     chapter: 7
     ending: 0
@@ -2999,21 +3392,28 @@ MonoBehaviour:
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.249
-        y: 0.784
-        width: 0.079
-        height: 0.064
+        x: 0.2573257
+        y: 0.80323005
+        width: 0.059348613
+        height: 0.04777
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
       artworkBounds:
         serializedVersion: 2
         x: 0.249
-        y: 0.784
-        width: 0.079
-        height: 0.064
+        y: 0.772
+        width: 0.076
+        height: 0.073
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.26474616
+        y: 0.83500004
+        width: 0.044507693
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: -4
+      artworkDepth: 0.49
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -3055,7 +3455,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "M\u1EA5y t\u1EDD gi\u1EA5y n\u1EB1m r\u1EDDi ra tr\xEAn g\u1EA1ch."
+        introduction: "M\u1EA5y t\u1EDD r\u1EDDi n\u1EB1m \xFAp ng\u1EEDa tr\xEAn g\u1EA1ch. Ch\xFAng ghi nh\u1EEFng g\xEC Nam v\u1EEBa nh\xECn th\u1EA5y trong ph\xF2ng."
         surfaces:
         - label: "Th\u01B0 v\xE0 gh\u1EBF"
           artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
@@ -3089,7 +3489,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra d\u1EA5u v\u1EBFt d\u01B0\u1EDBi b\xE0n."
+      response: "C\xF3 t\u1EDD n\u1EB1m ngay d\u01B0\u1EDBi ch\xE2n b\xE0n, \xFAp xu\u1ED1ng n\u1EC1n g\u1EA1ch."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -3107,21 +3507,28 @@ MonoBehaviour:
       kind: 6
       bounds:
         serializedVersion: 2
-        x: 0.375
-        y: 0.735
-        width: 0.07
-        height: 0.058
+        x: 0.38781974
+        y: 0.75299996
+        width: 0.03936051
+        height: 0.041
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.375
-        y: 0.735
-        width: 0.07
+        x: 0.376
+        y: 0.73
+        width: 0.063
         height: 0.058
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39464056
+        y: 0.778
+        width: 0.025718879
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: 8
+      artworkDepth: 0.5
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -3157,13 +3564,13 @@ MonoBehaviour:
       clueId: M7_TIMELINE_CONCLUSION
       dialogueId: 
       evidencePuzzle:
-        prompt: "Chuy\u1EC7n trong ph\xF2ng x\u1EA3y ra theo th\u1EE9 t\u1EF1 n\xE0o?"
+        prompt: "T\u1EEB l\xFAc ng\u01B0\u1EDDi m\u1EB9 c\u1EA7m l\xE1 th\u01B0 \u0111\u1EBFn khi c\u0103n ph\xF2ng im b\u1EB7t, c\xE1c vi\u1EC7c di\u1EC5n ra th\u1EBF n\xE0o?"
         hint: 
         hints:
-        - "Nh\xECn nh\u1EEFng m\xF3n \u0111\u1ED3 xu\u1EA5t hi\u1EC7n \u1EDF nhi\u1EC1u c\u1EA3nh."
-        - "C\xE1i gh\u1EBF \u0111\u1EE9ng r\u1ED3i m\u1EDBi \u0111\u1ED5. Hai c\u1EA3nh sau c\xF3 chung d\u1EA5u \u1EDF c\xE1n."
-        - "G\u1EAFn trang c\xF3 l\xE1 th\u01B0 v\xE0 trang c\xF3 con dao r\u1ED3i x\u1EBFp l\u1EA1i b\u1ED1n c\u1EA3nh."
-        incorrectResponse: "H\xE3y xem ch\xE2n gh\u1EBF thay \u0111\u1ED5i gi\u1EEFa nh\u1EEFng l\u1EA7n Nam nh\xECn th\u1EA5y."
+        - "T\xECm m\xF3n \u0111\u1ED3 xu\u1EA5t hi\u1EC7n l\u1EA1i \u1EDF nhi\u1EC1u c\u1EA3nh."
+        - "C\xE1i gh\u1EBF c\xF3 l\xFAc c\xF2n \u0111\u1EE9ng, c\xF3 l\xFAc \u0111\xE3 \u0111\u1ED5. Hai c\u1EA3nh sau c\xF9ng c\xF3 m\u1ED9t d\u1EA5u \u1EDF c\xE1n dao."
+        - "G\u1EAFn nh\u1EEFng trang n\xF3i v\u1EC1 l\xE1 th\u01B0 v\xE0 con dao r\u1ED3i x\u1EBFp b\u1ED1n c\u1EA3nh t\u1EEB tr\u01B0\u1EDBc \u0111\u1EBFn sau."
+        incorrectResponse: "Nh\xECn l\u1EA1i v\u1ECB tr\xED chi\u1EBFc gh\u1EBF \u1EDF t\u1EEBng c\u1EA3nh. N\xF3 kh\xF4ng n\u1EB1m nguy\xEAn m\u1ED9t ch\u1ED7."
         artwork: {fileID: 0}
         options:
         - id: wife_death
@@ -3207,8 +3614,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Th\u01B0 r\u01A1i r\u1ED3i gh\u1EBF m\u1EDBi \u0111\u1ED5."
-      lockedResponse: "M\xECnh ch\u01B0a xem h\u1EBFt nh\u1EEFng d\u1EA5u c\xF2n trong ph\xF2ng."
+      response: "L\xFAc th\u01B0 c\xF2n trong tay c\xF4 \u1EA5y, c\xE1i gh\u1EBF v\u1EABn \u0111\u1EE9ng."
+      lockedResponse: "M\xECnh ch\u01B0a \u0111\u1ECDc h\u1EBFt nh\u1EEFng t\u1EDD r\u01A1i trong ph\xF2ng."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -3289,7 +3696,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "B\u1EAFt \u0111\u1EA7u xem l\u1EA1i \u0111o\u1EA1n ghi."
+      response: "C\u0103n ph\xF2ng v\u1EEBa hi\u1EC7n l\u1EA1i. C\xE1i gh\u1EBF \u1EDF ngay c\u1EA1nh b\xE0n."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -3363,7 +3770,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "C\xE1i l\u1EABy \u0111\u1ED3ng m\u1EAFc v\xE0o r\xE3nh. M\xE9p tr\xE1i nh\u1EB5n h\u01A1n."
+        introduction: "Mi\u1EBFng \u0111\u1ED3ng n\u1EB1m l\u1ECDt d\u01B0\u1EDBi m\xE9p t\u1EE7. M\u1ED9t \u0111\u1EA7u r\xE3nh b\xF3ng h\u01A1n \u0111\u1EA7u c\xF2n l\u1EA1i."
         surfaces:
         - label: "M\xE9p d\u01B0\u1EDBi m\u1EB7t t\u1EE7"
           artwork: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
@@ -3384,7 +3791,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "M\u1ED9t khe m\u1ECFng ngay d\u01B0\u1EDBi m\u1EB7t t\u1EE7."
+      response: "Ngay d\u01B0\u1EDBi m\u1EB7t t\u1EE7 c\xF3 m\u1ED9t khe m\u1ECFng v\xE0 m\u1ED9t mi\u1EBFng \u0111\u1ED3ng."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -3398,7 +3805,7 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_CACHE_BOARD
-      label: "L\u1EABy \u0111\u1ED3ng c\u1EE7a ng\u0103n k\xEDn"
+      label: "Mi\u1EBFng \u0111\u1ED3ng d\u01B0\u1EDBi m\u1EB7t t\u1EE7"
       kind: 6
       bounds:
         serializedVersion: 2
@@ -3451,13 +3858,13 @@ MonoBehaviour:
       clueId: 
       dialogueId: 
       evidencePuzzle:
-        prompt: "C\xE1i l\u1EABy n\xE0y m\u1EDF th\u1EBF n\xE0o?"
+        prompt: "Th\u1EED m\u1EDF ng\u0103n k\xEDn d\u1EF1a v\xE0o d\u1EA5u c\u1ECD tr\xEAn mi\u1EBFng \u0111\u1ED3ng v\xE0 l\u1EDDi ghi b\xEAn m\xE9p th\u01B0."
         hint: 
         hints:
-        - "V\u1EBFt c\u1ECD tr\xEAn kh\xF3a cho bi\u1EBFt n\xF3 th\u01B0\u1EDDng d\u1ECBch v\u1EC1 \u0111\xE2u."
-        - "D\xF2ng b\xFAt ch\xEC n\xF3i m\u1ED9t vi\u1EC7c ph\u1EA3i l\xE0m tr\u01B0\u1EDBc."
-        - "So \u0111\u1EA7u r\xE3nh c\xF2n tr\u1ED1ng v\u1EDBi c\xE1ch m\u1EDF ghi \u1EDF m\xE9p th\u01B0."
-        incorrectResponse: "Kh\xF3a v\u1EABn k\u1EB9t. M\xECnh th\u1EED nh\xECn l\u1EA1i hai \u0111\u1EA7u r\xE3nh."
+        - "Nh\xECn ch\u1ED7 kim lo\u1EA1i m\xF2n v\xEC c\u1ECD v\xE0o g\u1ED7."
+        - "D\xF2ng b\xFAt ch\xEC n\xF3i t\u1EDBi m\u1ED9t vi\u1EC7c ph\u1EA3i l\xE0m tr\u01B0\u1EDBc khi nh\u1EA5c l\u1EABy."
+        - "So h\u01B0\u1EDBng khe c\xF2n h\u1EDF v\u1EDBi l\u1EDDi ghi \u1EDF m\xE9p th\u01B0, r\u1ED3i m\u1EDBi nh\u1EA5c mi\u1EBFng \u0111\u1ED3ng."
+        incorrectResponse: "Ng\u0103n v\u1EABn m\u1EAFc. So l\u1EA1i hai \u0111\u1EA7u khe v\u1EDBi th\u1EE9 t\u1EF1 ng\u01B0\u1EDDi vi\u1EBFt \u0111\xE3 d\u1EB7n."
         artwork: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
         options:
         - id: lift
@@ -3485,8 +3892,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Ng\u0103n g\u1ED7 v\u1EEBa nh\xF4 ra."
-      lockedResponse: "M\xECnh ch\u01B0a nh\xECn k\u1EF9 c\xE1i l\u1EABy."
+      response: "Ng\u0103n g\u1ED7 nh\xF4 ra m\u1ED9t \u0111o\u1EA1n. C\xF3 th\u1EE9 n\u1EB1m s\xE1t v\xE1ch trong."
+      lockedResponse: "C\xE1i l\u1EABy c\xF2n m\u1EAFc. M\xECnh ch\u01B0a nh\xECn k\u1EF9 hai \u0111\u1EA7u khe."
       checkpointAfter: 0
       sceneHotspot: 1
       reverseView: 0
@@ -3499,25 +3906,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_KNIFE
-      label: "Con dao g\xE2y \xE1n (k\xFD \u1EE9c)"
+      label: "Con dao c\xE1n s\u1EABm"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.491
-        y: 0.518
-        width: 0.069
-        height: 0.037
+        x: 0.5135
+        y: 0.52599996
+        width: 0.028
+        height: 0.033
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.499
-        y: 0.522
-        width: 0.048
-        height: 0.024
+        x: 0.506
+        y: 0.525
+        width: 0.043
+        height: 0.028
       contactShadow: 1
-      artworkRotation: 8
-      artworkDepth: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0.52015096
+        y: 0.543
+        width: 0.0146979755
+        height: 0.007
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: 3
+      artworkDepth: 0.75
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -3567,7 +3981,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "C\xE1n dao c\xF3 v\u1EBFt s\u1EABm."
+      response: "C\xE1n c\xF3 m\u1ED9t v\u1EBFt s\u1EABm. Ch\xEDnh v\u1EBFt \u1EA5y m\xECnh v\u1EEBa nh\xECn th\u1EA5y."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -3649,7 +4063,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: M7_CHASE
-      response: "\xD4ng \u1EA5y l\xF9i r\u1ED3i. M\xECnh th\u1EA5y l\u1ED1i ra."
+      response: "\xD4ng \u1EA5y l\xF9i r\u1ED3i. M\xECnh nh\xECn r\xF5 c\u1EEDa h\u01A1n."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -3731,7 +4145,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110\u1ECDc ti\u1EBFp \u0111\u1EC3 xem h\u1EBFt n\u1ED9i dung."
+      response: "C\u1EA1nh gi\u01B0\u1EDDng c\xF3 b\xF3ng \u0111\u1ED5. V\u1EBFt tr\xEAn c\xE1n dao v\u1EABn \u1EDF \u0111\xF3."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -3895,8 +4309,8 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Ngo\xE0i c\u1EEDa c\xF3 b\xF3ng ng\u01B0\u1EDDi."
-      lockedResponse: "M\xECnh ch\u01B0a nh\xECn h\u1EBFt c\u0103n ph\xF2ng n\xE0y."
+      response: "C\xF3 b\xF3ng ng\u01B0\u1EDDi ngo\xE0i c\u1EEDa."
+      lockedResponse: "C\xF2n chuy\u1EC7n b\xEAn gi\u01B0\u1EDDng m\xECnh ch\u01B0a hi\u1EC3u."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -3909,25 +4323,32 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_FAMILY_REVIEW
-      label: "Trang r\xE0 l\u1EA1i h\u1ED3 s\u01A1"
+      label: "Trang s\u1ED5 Nam \u0111\xE1nh d\u1EA5u"
       kind: 8
       bounds:
         serializedVersion: 2
-        x: 0.316
-        y: 0.452
-        width: 0.055
-        height: 0.048
+        x: 0.30316454
+        y: 0.45628002
+        width: 0.058670953
+        height: 0.046719998
       visualClass: investigation-target
       artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.316
-        y: 0.452
-        width: 0.055
-        height: 0.048
+        x: 0.298
+        y: 0.435
+        width: 0.069
+        height: 0.062
       contactShadow: 1
-      artworkRotation: 0
-      artworkDepth: 0.54
+      artworkContact:
+        serializedVersion: 2
+        x: 0.31056467
+        y: 0.48700002
+        width: 0.0438707
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 3
+      artworkDepth: 0.56
       artworkAfterClue: 
       artworkAfterPuzzle: 
       alternateArtwork: {fileID: 0}
@@ -3969,7 +4390,7 @@ MonoBehaviour:
         answer: []
         links: []
       examination:
-        introduction: "Nam \u0111\xE1nh d\u1EA5u nh\u1EEFng trang c\u1EA7n gi\u1EEF l\u1EA1i \u0111\u1EC3 t\xECm ngu\u1ED3n g\u1ED1c khi tr\u1EDF v\u1EC1."
+        introduction: "Nam \u0111\xE1nh d\u1EA5u nh\u1EEFng trang c\xF3 th\u1EC3 t\xECm l\u1EA1i ngu\u1ED3n n\u1EBFu c\u1EA3 nh\xF3m ra kh\u1ECFi nh\xE0."
         surfaces:
         - label: Trang Nam ghi
           artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
@@ -3990,7 +4411,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "\u0110ang ki\u1EC3m tra trang r\xE0 l\u1EA1i h\u1ED3 s\u01A1."
+      response: "M\xECnh \u0111\u1EC3 ri\xEAng l\u1EDDi k\u1EC3, gi\u1EA5y ph\xF2ng kh\xE1m v\xE0 nh\u1EEFng g\xEC th\u1EA5y trong nh\xE0."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -4103,7 +4524,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: M7_MILESTONE
-      response: "B\xE0 \u1EA5y l\xF9i kh\u1ECFi c\u1EEDa r\u1ED3i."
+      response: "B\xF3ng v\u1EEBa r\u1EDDi kh\u1ECFi c\xE1nh c\u1EEDa. M\xECnh c\xF2n k\u1ECBp qua."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 0
@@ -4185,7 +4606,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "S\xE1t qu\xE1. M\xECnh ph\u1EA3i l\xF9i."
+      response: "C\xF4 \u1EA5y \u0111\u1EE9ng s\xE1t c\u1EEDa qu\xE1. L\xF9i l\u1EA1i \u0111\xE3."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 0
@@ -4267,7 +4688,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Qua \u0111\u01B0\u1EE3c r\u1ED3i. Dao v\u1EABn trong t\xFAi."
+      response: "M\xECnh qua c\u1EEDa r\u1ED3i. Con dao v\u1EABn \u1EDF trong t\xFAi."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 0
@@ -4312,7 +4733,7 @@ MonoBehaviour:
     startReversed: 0
     hotspots:
     - id: M7_TRY_AGAIN
-      label: "Tr\u1EDF l\u1EA1i ng\u01B0\u1EE1ng"
+      label: "Quay l\u1EA1i c\u1EEDa n\xE2u"
       kind: 5
       bounds:
         serializedVersion: 2
@@ -4380,7 +4801,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Nam tr\u1EDF l\u1EA1i tr\u01B0\u1EDBc b\xF3ng \u0111ang ch\u1EAFn l\u1ED1i."
+      response: "Nam tr\u1EDF l\u1EA1i g\u1EA7n c\u1EEDa. B\xF3ng v\u1EABn ch\u1EB7n \u1EDF \u0111\xF3."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 0
@@ -4462,7 +4883,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "B\xE0 \u0111i ngang qua r\u1ED3i. H\xECnh nh\u01B0 b\xE0 kh\xF4ng th\u1EA5y m\xECnh."
+      response: "Ti\u1EBFng d\xE9p \u0111\xE3 \u0111i qua. H\xECnh nh\u01B0 c\xF4 \u1EA5y kh\xF4ng th\u1EA5y m\xECnh."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 0
@@ -4483,12 +4904,12 @@ MonoBehaviour:
       width: 0
       height: 0
   - id: M7_MILESTONE
-    title: "\u0110i\u1EC3m d\u1EEBng M\xE0n 7"
+    title: "Sau c\u1EEDa n\xE2u"
     subtitle: 
     chapter: 7
     ending: 0
     description: 
-    narration: "T\u01B0\u1EDFng ra \u0111\u01B0\u1EE3c ngo\xE0i r\u1ED3i. C\u1EA7u thang v\u1EABn \u1EDF \u0111\xE2y."
+    narration: "T\u01B0\u1EDFng \u0111\xE3 qua \u0111\u01B0\u1EE3c c\u1EEDa. C\u1EA7u thang v\u1EABn \u1EDF ngay tr\u01B0\u1EDBc m\u1EB7t Nam."
     isTitleCard: 0
     pastOnly: 1
     presentOnly: 0
@@ -4507,7 +4928,7 @@ MonoBehaviour:
     startReversed: 0
     hotspots:
     - id: M7_TO_M8
-      label: "Ti\u1EBFp t\u1EE5c sang M\xE0n 8"
+      label: "\u0110i ti\u1EBFp d\u1ECDc h\xE0nh lang"
       kind: 5
       bounds:
         serializedVersion: 2
@@ -4575,7 +4996,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "L\u1EA1i l\xE0 h\xE0nh lang n\xE0y."
+      response: "V\u1EABn c\xE1i h\xE0nh lang \u1EA5y. M\xECnh \u0111\xE3 \u0111i qua \u0111\xE2y r\u1ED3i m\xE0."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 0
@@ -4601,13 +5022,13 @@ MonoBehaviour:
     body: "Nam \u0111\xE3 t\xE1ch l\u1EDDi b\xE0, t\u1EADp 24 v\xE0 nh\u1EEFng g\xEC th\u1EA5y trong nh\xE0 th\xE0nh ba ph\u1EA7n."
   - id: M7_FEVER_LOG
     title: "S\u1ED5 b\u1EC7nh \xB7 20 gi\u1EDD 40"
-    body: "Ng\xE0y 18/9, l\xFAc 20 gi\u1EDD 40, nhi\u1EC7t k\u1EBF ghi 40\xB0C. Ch\u1ED7 ghi l\u1EA7n \u0111i kh\xE1m c\xF2n tr\u1ED1ng. S\u1ED1 18 b\u1ECB \u0111\u1ED3 l\u1EA1i."
+    body: "18/9, 20 gi\u1EDD 40. M\u1EB9 b\xE9 ghi con s\u1ED1 40\xB0C. M\u1EE5c \u0111i kh\xE1m \u0111\u1EC3 tr\u1ED1ng, n\xE9t b\xFAt ch\u1ED7 s\u1ED1 18 \u0111\u1EADm h\u01A1n c\xE1c s\u1ED1 quanh \u0111\xF3."
   - id: M7_FILING_TAG
     title: "B\xECa s\u1ED5 \xB7 m\u1EA9u gi\u1EA5y h\u1EB9n"
     body: "\u201CGi\u1EA5y h\u1EB9n c\u1EE7a con \xB7 T\u1EACP 24.\u201D S\u1ED1 24 n\u1EB1m b\xEAn ch\u1EEF T\u1EACP."
   - id: M7_MEDICINE
     title: "V\u1EC9 thu\u1ED1c \xB7 m\xE9p b\u1ECB c\u1EAFt"
-    body: "Ng\xE0y 18/9/04 vi\u1EBFt ch\xEC \u0111\xE8 l\xEAn v\u1EC7t keo. Ph\u1EA7n ghi n\u01A1i c\u1EA5p v\xE0 l\u01B0\u1EE3ng m\u1ED7i l\u1EA7n \u0111\xE3 b\u1ECB c\u1EAFt."
+    body: "M\u1EB7t b\u1EA1c c\xF3 ng\xE0y 18/9/04 vi\u1EBFt ch\xEC \u0111\xE8 l\xEAn v\u1EC7t keo. V\u1EC9 b\u1ECB c\u1EAFt m\u1EA5t ch\u1ED7 ghi n\u01A1i c\u1EA5p v\xE0 l\u01B0\u1EE3ng d\xF9ng m\u1ED7i l\u1EA7n."
   - id: M7_MED_KEY_SPOT
     title: "H\u1ED9p thi\u1EBFc \xB7 d\u01B0\u1EDBi l\u1EDBp l\xF3t"
     body: "D\u01B0\u1EDBi g\xF3c gi\u1EA5y l\xF3t c\xF3 k\u1EB9p t\xF3c th\xE9p. M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n, \u0111\u1EA7u kia tr\xF3c s\u01A1n."
@@ -4619,13 +5040,13 @@ MonoBehaviour:
     body: "Phi\u1EBFu c\u1EE7a b\xE9 Mai ghi 09 gi\u1EDD 30, ng\xE0y 18/9. \xD4 x\xE1c nh\u1EADn \u0111\u1EBFn kh\xE1m kh\xF4ng c\xF3 d\u1EA5u."
   - id: M7_VISIT_RECORD
     title: "T\u1EADp 24 \xB7 s\u1ED5 ti\u1EBFp nh\u1EADn"
-    body: "Ng\xE0y 18/9, l\u01B0\u1EE3t ti\u1EBFp nh\u1EADn t\u1EADp 24 ghi \u201CV\u1EAENG M\u1EB6T\u201D. \xD4 \u0111\u01A1n thu\u1ED1c v\xE0 ch\u1EEF k\xFD b\xE1c s\u0129 b\u1ECF tr\u1ED1ng."
+    body: "S\u1ED5 ti\u1EBFp nh\u1EADn ng\xE0y 18/9 ghi t\u1EADp 24 l\xE0 \u201CV\u1EAENG M\u1EB6T\u201D. \xD4 \u0111\u01A1n thu\u1ED1c v\xE0 ch\u1ED7 d\xE0nh cho ch\u1EEF k\xFD b\xE1c s\u0129 \u0111\u1EC1u b\u1ECF tr\u1ED1ng."
   - id: M7_FEVER_CONCLUSION
     title: "Hai ngu\u1ED3n v\u1EC1 s\xE1ng m\u01B0\u1EDDi t\xE1m"
     body: "Nam \u0111\u1EB7t c\xE2u \u201Ct\xF4i \u0111\u01B0a ch\xE1u v\xE0o vi\u1EC7n r\u1ED3i\u201D b\xEAn c\u1EA1nh d\xF2ng \u201CV\u1EAENG M\u1EB6T\u201D c\xF9ng ng\xE0y."
   - id: M7_TAPE_SLACK
     title: "B\u0103ng \xB7 \u0111o\u1EA1n b\u1ECB ch\xF9ng"
-    body: "M\u1ED9t v\xF2ng b\u0103ng tr\u1EC5 ra \u1EDF m\xE9p v\u1ECF. Gi\u1EEFa l\xF5i c\xF3 l\u1ED7 nh\u1ECF, c\u1EA1nh l\u1EE5c gi\xE1c."
+    body: "M\u1ED9t v\xF2ng b\u0103ng tr\u1EC5 ra ngo\xE0i v\u1ECF. \u1EDE gi\u1EEFa l\xF5i c\xF3 m\u1ED9t l\u1ED7 s\xE1u c\u1EA1nh."
   - id: M7_LETTER
     title: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng \xB7 t\u1EDD h\u1EB9n"
     body: "\u201CEm h\u1ECFi l\u1EA7n n\u1EEFa anh v\u1EABn n\xF3i y nh\u01B0 m\u1EB9. T\u1EDD \u1EA5y anh ch\u01B0a \u0111\u01B0a em xem.\u201D"
@@ -4655,13 +5076,13 @@ MonoBehaviour:
     body: "\u0110\u1EA7u tr\xE1i h\u1EDF v\xE0 b\xF3ng v\xEC c\u1ECD nhi\u1EC1u. \u0110\u1EA7u ph\u1EA3i c\xF3 mi\u1EBFng \u0111\u1ED3ng ch\u1EB7n."
   - id: M7_WIFE_NOTE
     title: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi m\u1EB9 \xB7 s\u1ED5 y b\u1EA1"
-    body: "Ng\xE0y 21/9, ng\u01B0\u1EDDi m\u1EB9 vi\u1EBFt r\u1EB1ng trang b\xE1c s\u0129 v\u1EABn tr\u1EAFng v\xE0 h\u1ECFi ch\u1ED3ng c\xF2n gi\u1EEF t\u1EDD h\u1EB9n kh\xF4ng."
+    body: "Th\u01B0 ng\xE0y 21/9. Ng\u01B0\u1EDDi m\u1EB9 ghi trang b\xE1c s\u0129 v\u1EABn tr\u1EAFng r\u1ED3i h\u1ECFi ch\u1ED3ng c\xF2n gi\u1EEF t\u1EDD h\u1EB9n c\u1EE7a con kh\xF4ng."
   - id: M7_BOX_NOTE
     title: "M\u1EA9u gi\u1EA5y ghi c\xE1ch m\u1EDF h\u1ED9p"
     body: "D\xF2ng ng\xE0y 21/9 nh\u1EAFc t\u1EDBi c\xE1c thanh tr\u01B0\u1EE3t, d\u1EA5u kh\u1EAFc d\u01B0\u1EDBi \u0111\xE1y v\xE0 b\u1ED1n c\xE1nh hoa tr\xEAn n\u1EAFp."
   dialogues:
   - id: M7_TAPE_TRANSCRIPT
-    speaker: "B\u1EA3n ch\xE9p cassette"
+    speaker: "Cu\u1ED9n b\u0103ng trong m\xE1y"
     clueOnComplete: M7_TAPE_EVIDENCE
     puzzleOnComplete: 
     documentId: cassette-transcript
@@ -4677,8 +5098,8 @@ MonoBehaviour:
     puzzleOnComplete: 
     documentId: 
     lines:
-    - "C\xE1i gh\u1EBF v\u1EABn \u1EDF c\u1EA1nh b\xE0n."
-    - "B\xE0 k\u1EC3 n\xF3 \u0111\u1ED5 s\xE1t c\u1EEDa. L\u1EA1 th\u1EADt."
+    - "C\xE1i gh\u1EBF v\u1EABn k\xEA c\u1EA1nh b\xE0n."
+    - "L\u1EA1 th\u1EADt. Trong l\u1EDDi k\u1EC3, gh\u1EBF \u0111\u1ED5 s\xE1t c\u1EEDa c\u01A1 m\xE0."
     illustrations:
     - {fileID: 21300000, guid: 978da5661c164da68e22d0b2cbb9f3d6, type: 3}
     - {fileID: 21300000, guid: 51950da71b38484da59a3e3d844f2d2d, type: 3}
@@ -4688,8 +5109,8 @@ MonoBehaviour:
     puzzleOnComplete: 
     documentId: 
     lines:
-    - "L\u1EA1i c\xE1i v\u1EBFt \u1EDF c\xE1n dao."
-    - "V\u1EEBa n\xE3y th\u1EA5y dao, \xF4ng \u1EA5y l\xF9i h\u1EB3n ra c\u1EEDa."
+    - "C\xE1i v\u1EBFt s\u1EABm tr\xEAn c\xE1n... \u0111\xFAng l\xE0 con dao \u1EA5y."
+    - "L\xFAc m\xECnh gi\u01A1 n\xF3 l\xEAn, \xF4ng \u1EA5y l\xF9i h\u1EB3n kh\u1ECFi c\u1EEDa."
     illustrations:
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}

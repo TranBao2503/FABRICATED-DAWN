@@ -19,6 +19,7 @@ namespace FabricatedDawn
         public Sprite cutaway;
         public Sprite image;
         public Rect bounds;
+        public Rect depthWindow;
         public bool withdraw;
         [Range(0, .6f)] public float light;
         public bool flash;
@@ -58,6 +59,8 @@ namespace FabricatedDawn
         public float rotation;
         [Range(0, 1)] public float opacity = 1;
         public Rect revealCrop = new Rect(0, 0, 1, 1);
+        public Rect contactShadow;
+        public Color tint;
     }
 
     [Serializable]

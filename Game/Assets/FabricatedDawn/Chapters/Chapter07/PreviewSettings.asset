@@ -19,174 +19,174 @@ MonoBehaviour:
   journalPortrait: {fileID: 21300000, guid: 09cbacaf40e2fe049a0cc278109bb981, type: 3}
   initialItems: []
   initiallyUnlockedRooms: []
-  initialObjective: "T\xECm c\xE1ch m\u1EDF chi\u1EBFc h\u1ED9p g\u1ED7."
+  initialObjective: "T\xECm c\xE1ch m\u1EDF chi\u1EBFc h\u1ED9p s\u01A1n hoa tr\xEAn t\u1EE7."
   objectiveUpdates:
   - afterPuzzle: P7_1_WOOD_BOX
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "\u0110\u1ECDc cu\u1ED1n s\u1ED5 v\u1EEBa t\xECm th\u1EA5y."
+    text: "T\xECm xem trong cu\u1ED1n s\u1ED5 m\u1EB9 b\xE9 \u0111\xE3 ghi g\xEC."
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_FEVER_LOG
     roomId: 
-    text: "T\xECm hi\u1EC3u b\xE9 \u0111\xE3 \u0111\u01B0\u1EE3c ch\u0103m s\xF3c ra sao."
+    text: "L\u1EA7n theo ghi ch\xE9p v\u1EC1 nh\u1EEFng ng\xE0y b\xE9 s\u1ED1t."
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_FEVER_LOG
     roomId: M7_KITCHEN
-    text: "T\xECm d\u1EA5u v\u1EBFt v\u1EC1 nh\u1EEFng ng\xE0y b\xE9 \u1ED1m."
+    text: "T\xECm d\u1EA5u v\u1EBFt c\xF2n s\xF3t l\u1EA1i t\u1EEB nh\u1EEFng ng\xE0y b\xE9 s\u1ED1t."
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_FEVER_LOG
     roomId: M7_STUDY
-    text: "T\xECm gi\u1EA5y t\u1EDD v\u1EC1 l\u1EA7n b\xE9 \u0111i kh\xE1m."
+    text: "T\xECm gi\u1EA5y t\u1EDD \u0111\u1EC3 bi\u1EBFt b\xE9 c\xF3 \u0111\u01B0\u1EE3c \u0111\u01B0a \u0111i kh\xE1m."
   - afterPuzzle: M7_ARCHIVE_UNLOCKED
     afterEvent: 
     afterClue: 
     roomId: M7_STUDY
-    text: "T\xECm h\u1ED3 s\u01A1 c\u1EE7a b\xE9."
+    text: "T\xECm t\u1EADp gi\u1EA5y mang t\xEAn b\xE9 trong t\u1EE7 v\u1EEBa m\u1EDF."
   - afterPuzzle: M7_ARCHIVE_INDEXED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "Xem gi\u1EA5y t\u1EDD ghi g\xEC v\u1EC1 l\u1EA7n \u0111i kh\xE1m."
+    text: "Xem ph\xF2ng kh\xE1m ghi g\xEC v\u1EC1 bu\u1ED5i s\xE1ng h\xF4m \u1EA5y."
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_VISIT_RECORD
     roomId: 
-    text: "Ki\u1EC3m tra l\u1EDDi b\xE0 k\u1EC3 v\u1EC1 l\u1EA7n \u0111i kh\xE1m."
+    text: "Ki\u1EC3m tra l\u1EDDi b\xE0 k\u1EC3 v\u1EC1 l\u1EA7n \u0111\u01B0a b\xE9 \u0111i kh\xE1m."
   - afterPuzzle: M7_FEVER_RECONCILED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "T\xECm ng\u01B0\u1EDDi c\xF2n bi\u1EBFt chuy\u1EC7n l\u1EA7n \u0111i kh\xE1m."
+    text: "T\xECm xem trong nh\xE0 c\xF2n ai bi\u1EBFt chuy\u1EC7n h\xF4m \u1EA5y."
   - afterPuzzle: 
     afterEvent: pickup:ITEM_CASSETTE
     afterClue: 
     roomId: 
-    text: "T\xECm c\xE1ch nghe cu\u1ED9n b\u0103ng v\u1EEBa th\u1EA5y."
+    text: "T\xECm c\xE1ch nghe xem trong b\u0103ng c\xF3 gi\u1ECDng c\u1EE7a ai."
   - afterPuzzle: M7_TAPE_REPAIRED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "Nghe b\u1EA3n ghi."
+    text: "Nghe xem ng\u01B0\u1EDDi \u0111\u1EC3 l\u1EA1i cu\u1ED9n b\u0103ng mu\u1ED1n n\xF3i g\xEC."
   - afterPuzzle: 
     afterEvent: dialogue:M7_TAPE_TRANSCRIPT
     afterClue: 
     roomId: 
-    text: "T\xECm hi\u1EC3u ng\u01B0\u1EDDi ch\u1ED3ng bi\u1EBFt nh\u1EEFng g\xEC."
+    text: "T\xECm hi\u1EC3u ng\u01B0\u1EDDi ch\u1ED3ng bi\u1EBFt g\xEC v\u1EC1 bu\u1ED5i \u0111i kh\xE1m."
   - afterPuzzle: M7_COMPLICITY_RECONCILED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "T\xECm hi\u1EC3u chuy\u1EC7n g\xEC x\u1EA3y ra trong c\u0103n ph\xF2ng nh\u1ECF."
+    text: "T\xECm xem chuy\u1EC7n g\xEC \u0111\xE3 x\u1EA3y ra trong c\u0103n ph\xF2ng nh\u1ECF."
   - afterPuzzle: M7_THREE_DEATHS
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "T\xECm c\xE1ch m\u1EDF ng\u0103n k\xEDn trong t\u1EE7."
+    text: "T\xECm c\xE1ch m\u1EDF ng\u0103n k\xEDn d\u01B0\u1EDBi m\u1EB7t t\u1EE7."
   - afterPuzzle: M7_CACHE_OPEN
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "Xem trong ng\u0103n c\xF3 g\xEC."
+    text: "Xem ng\u01B0\u1EDDi nh\xE0 \u0111\u1EC3 l\u1EA1i th\u1EE9 g\xEC trong ng\u0103n."
   - afterPuzzle: 
     afterEvent: pickup:ITEM_MEMORY_KNIFE
     afterClue: 
     roomId: 
-    text: "T\xECm l\u1ED1i kh\u1ECFi c\u0103n ph\xF2ng."
+    text: "T\xECm \u0111\u01B0\u1EDDng ra khi b\xF3ng ng\u01B0\u1EDDi c\xF2n \u0111\u1EE9ng \u1EDF c\u1EEDa."
   - afterPuzzle: M7_KNIFE_LEARNED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "Xem chuy\u1EC7n g\xEC x\u1EA3y ra c\u1EA1nh gi\u01B0\u1EDDng."
+    text: "T\xECm hi\u1EC3u chuy\u1EC7n g\xEC \u0111\xE3 x\u1EA3y ra b\xEAn gi\u01B0\u1EDDng."
   - afterPuzzle: 
     afterEvent: dialogue:M7_KNIFE_LINK
     afterClue: 
     roomId: 
-    text: "R\u1EDDi c\u0103n ph\xF2ng."
+    text: "Ra chi\u1EBFu ngh\u1EC9 \u0111\u1EC3 t\xECm \u0111\u01B0\u1EDDng kh\u1ECFi c\u0103n ph\xF2ng."
   - afterPuzzle: M7_CHASE_STARTED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "T\xECm \u0111\u01B0\u1EDDng qua c\u1EEDa n\xE2u."
+    text: "T\xECm c\xE1ch tho\xE1t qua c\u1EEDa n\xE2u."
   - afterPuzzle: 
     afterEvent: interaction:M7_MOTHER
     afterClue: 
     roomId: 
-    text: "Tho\xE1t qua c\u1EEDa n\xE2u."
+    text: "T\xECm l\xFAc c\xF3 th\u1EC3 l\xE1ch qua c\u1EEDa n\xE2u."
   - afterPuzzle: M7_MOTHER_HELD
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "R\u1EDDi kh\u1ECFi chi\u1EBFu ngh\u1EC9."
+    text: "R\u1EDDi chi\u1EBFu ngh\u1EC9 tr\u01B0\u1EDBc khi b\xF3ng \u1EA5y quay l\u1EA1i."
   - afterPuzzle: 
     afterEvent: interaction:M7_TO_M8
     afterClue: 
     roomId: 
-    text: "T\xECm \u0111\u01B0\u1EDDng ra kh\u1ECFi h\xE0nh lang."
+    text: "T\xECm l\u1ED1i ra kh\u1ECFi \u0111o\u1EA1n h\xE0nh lang c\u1EE9 l\u1EB7p l\u1EA1i."
   - afterPuzzle: M8_PATH_MAPPED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "V\u01B0\u1EE3t qua b\xF3ng ng\u01B0\u1EDDi \u1EDF c\u1EEDa."
+    text: "T\xECm \u0111\u01B0\u1EDDng qua ch\u1ED7 b\xF3ng ng\u01B0\u1EDDi \u0111ang ch\u1EAFn."
   - afterPuzzle: M8_LOOP_CLEARED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "R\u1EDDi h\xE0nh lang."
+    text: "Qua l\u1ED1i v\u1EEBa l\u1ED9 \u0111\u1EC3 r\u1EDDi \u0111o\u1EA1n h\xE0nh lang l\u1EB7p."
   - afterPuzzle: 
     afterEvent: interaction:M8_ENTER_HALL
     afterClue: 
     roomId: 
-    text: "T\xECm nh\u1EEFng g\xEC c\xF2n l\u1EA1i c\u1EE7a hai m\u1EB9 con."
+    text: "T\xECm l\u1EA1i nh\u1EEFng g\xEC c\u0103n nh\xE0 c\xF2n gi\u1EEF c\u1EE7a hai m\u1EB9 con."
   - afterPuzzle: 
     afterEvent: 
     afterClue: 
     roomId: M8_PHOTO_ROOM
-    text: "T\xECm l\u1EA1i ph\u1EA7n c\xF2n thi\u1EBFu c\u1EE7a b\u1EE9c \u1EA3nh."
+    text: "T\xECm ph\u1EA7n \u1EA3nh c\xF2n thi\u1EBFu \u0111\u1EC3 tr\u1EA3 l\u1EA1i cho chi\u1EBFc khung."
   - afterPuzzle: 
     afterEvent: 
     afterClue: 
     roomId: M8_CHILD_ROOM
-    text: "T\xECm \u0111\u1ED3 c\u1EE7a b\xE9."
+    text: "T\xECm m\xF3n \u0111\u1ED3 b\xE9 t\u1EEBng \u0111\u1EC3 b\xEAn con th\u1ECF b\xF4ng."
   - afterPuzzle: 
     afterEvent: 
     afterClue: 
     roomId: M8_STUDY
-    text: "Chu\u1EA9n b\u1ECB nh\u1EEFng g\xEC c\xF3 th\u1EC3 k\u1EC3 l\u1EA1i."
+    text: "T\xECm xem nh\u1EEFng gi\u1EA5y t\u1EDD n\xE0o c\xF2n \u0111\u1ED1i chi\u1EBFu \u0111\u01B0\u1EE3c ngo\xE0i \u0111\u1EDDi."
   - afterPuzzle: M8_ANCHOR_PHOTO
     afterEvent: 
     afterClue: 
     roomId: M8_PHOTO_ROOM
-    text: "T\xECm nh\u1EEFng g\xEC c\xF2n thi\u1EBFu \u1EDF c\xE1c ph\xF2ng b\xEAn."
+    text: "T\xECm ti\u1EBFp nh\u1EEFng th\u1EE9 hai m\u1EB9 con \u0111\u1EC3 l\u1EA1i \u1EDF ph\xF2ng b\xEAn."
   - afterPuzzle: M8_ANCHOR_CHILD
     afterEvent: 
     afterClue: 
     roomId: M8_CHILD_ROOM
-    text: "T\xECm nh\u1EEFng g\xEC c\xF2n thi\u1EBFu \u1EDF c\xE1c ph\xF2ng b\xEAn."
+    text: "Qua ph\xF2ng b\xEAn \u0111\u1EC3 t\xECm nh\u1EEFng g\xEC c\xF2n thi\u1EBFu."
   - afterPuzzle: M8_ANCHOR_RECORD
     afterEvent: 
     afterClue: 
     roomId: M8_STUDY
-    text: "Tr\u1EDF v\u1EC1 chi\u1EBFu ngh\u1EC9."
+    text: "Tr\u1EDF l\u1EA1i chi\u1EBFu ngh\u1EC9, n\u01A1i c\xE1nh c\u1EEDa cu\u1ED1i v\u1EABn \u0111\xF3ng."
   - afterPuzzle: M8_ANCHOR_RECORD
     afterEvent: 
     afterClue: 
     roomId: M8_FOYER
-    text: "T\xECm l\u1ED1i v\xE0o c\u0103n ph\xF2ng cu\u1ED1i."
+    text: "Th\u1EED c\xE1nh c\u1EEDa cu\u1ED1i sau khi \u0111\xE3 s\u1EAFp l\u1EA1i gi\u1EA5y t\u1EDD."
   - afterPuzzle: M8_ALL_ANCHORS
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "V\xE0o c\u0103n ph\xF2ng cu\u1ED1i."
+    text: "Qua c\u1EEDa v\u1EEBa m\u1EDF \u0111\u1EC3 g\u1EB7p hai m\u1EB9 con."
   - afterPuzzle: 
     afterEvent: interaction:M8_RELEASE_PATH
     afterClue: 
     roomId: 
-    text: "\u0110\u1ED1i di\u1EC7n hai m\u1EB9 con."
-  completedObjective: "R\u1EDDi kh\u1ECFi chi\u1EBFu ngh\u1EC9."
+    text: "K\u1EC3 cho ng\u01B0\u1EDDi m\u1EB9 nghe nh\u1EEFng g\xEC Nam \u0111\xE3 t\xECm \u0111\u01B0\u1EE3c."
+  completedObjective: "\u0110i ti\u1EBFp \u0111\u1EC3 t\xECm \u0111\u01B0\u1EDDng kh\u1ECFi chi\u1EBFu ngh\u1EC9."
   completionPuzzleId: M7_COMPLETE
   completionChapter: 7
   encounter:

@@ -17,5 +17,5 @@ MonoBehaviour:
   origin: 1
   pastOnly: 1
   uses: 1
-  purpose: "M\xE9p tr\xE1i b\u1ECB x\xE9 v\xE1t, c\xF3 m\u1ED9t v\u1EBFt \xE9p ch\u1EA1y d\u1ECDc."
+  purpose: "T\u1EA5m \u1EA3nh x\xE9 l\u1EC7ch m\u1ED9t g\xF3c. M\u1EB7t sau c\xF2n v\u1EBFt \xE9p t\u1EEB k\u1EB9p c\u1EE7a chi\u1EBFc khung."
   icon: {fileID: 21300000, guid: fef833d4b3fac3e458bbd8fd8e36c2b3, type: 3}
