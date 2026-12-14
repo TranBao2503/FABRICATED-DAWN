@@ -17,5 +17,5 @@ MonoBehaviour:
   origin: 1
   pastOnly: 1
   uses: 1
-  purpose: "D\u1EEF li\u1EC7u kh\u1EDFi t\u1EA1o; nh\xF3m thi\u1EBFt k\u1EBF c\u1EA7n b\u1ED5 sung \u0111i\u1EC1u ki\u1EC7n nh\u1EADn v\xE0 s\u1EED d\u1EE5ng."
-  icon: {fileID: 0}
+  purpose: "Nh\xE3n m\xE0u kem c\xF3 hai v\u1EA1ch \u0111\u1ECF. Hai l\xF5i b\u0103ng c\xF2n nguy\xEAn."
+  icon: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}

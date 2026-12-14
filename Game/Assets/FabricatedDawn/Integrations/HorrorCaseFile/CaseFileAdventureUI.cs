@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using FabricatedDawn;
 using HorrorCaseFile.UI;
 using UnityEngine;
@@ -25,7 +26,7 @@ namespace FabricatedDawn.CaseFile
         private string viewedRoom;
         private bool reverseView;
         public bool IsReverseView => reverseView;
-        public bool ApparitionPlaying => apparitionPlaying;
+        public bool ApparitionPlaying => apparitionPlaying || playingHorror?.blocksInput == true;
         private bool apparitionPlaying;
         private int viewVersion;
         private VisualElement apparitionLayer;
@@ -40,6 +41,7 @@ namespace FabricatedDawn.CaseFile
         public void UseVerificationCheckpointDirectory(string directory)
         {
             saves = new CheckpointStore(Path.Combine(directory, Path.GetFileName(saves.FilePath)), content.contentId);
+            isolatedHorrorSettings ??= new System.Collections.Generic.Dictionary<string, float>();
         }
 #endif
 
@@ -48,8 +50,14 @@ namespace FabricatedDawn.CaseFile
             if (!Application.isPlaying) return;
             InitializeChapterContent();
             if (content == null) return;
+            documents = InvestigationDocuments.Read(content.investigationDocuments);
             session = new AdventureSession(content);
-            saves = new CheckpointStore(Path.Combine(Application.persistentDataPath, content.isStoryDemo ? Uri.EscapeDataString(content.contentId) + "-checkpoint.json" : "toolkit-checkpoint.json"), content.contentId);
+            var saveDirectory = Application.persistentDataPath;
+#if UNITY_EDITOR
+            if (standaloneChapterPreview)
+                saveDirectory = Path.Combine(saveDirectory, "ChapterPreviews", "Chapter" + chapter.number.ToString("00"));
+#endif
+            saves = new CheckpointStore(Path.Combine(saveDirectory, content.isStoryDemo ? Uri.EscapeDataString(content.contentId) + "-checkpoint.json" : "toolkit-checkpoint.json"), content.contentId);
             bodyFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             root = GetComponent<UIDocument>().rootVisualElement;
             root.Clear(); root.style.backgroundColor = new Color(.025f, .02f, .02f); root.focusable = true;
@@ -61,6 +69,10 @@ namespace FabricatedDawn.CaseFile
         private void OnDisable()
         {
             StopApparition();
+            ResetHorrorView();
+            if (horrorBeds != null) foreach (var bed in horrorBeds) bed.Stop();
+            horrorBeds = null;
+            if (typedFont != null && typedFont != bodyFont) Destroy(typedFont);
             SetPaused(false);
             root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
             root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
@@ -68,6 +80,7 @@ namespace FabricatedDawn.CaseFile
 
         public void Show(CaseFileScreen page)
         {
+            ClearHorrorPresentation();
             StopApparition();viewVersion++;
             if (session.Story.State.ending != StoryEnding.None && page != CaseFileScreen.MainMenu) page = CaseFileScreen.Ending;
             CloseOverlay(); SetPaused(page == CaseFileScreen.Pause || page == CaseFileScreen.Ending);
@@ -80,6 +93,7 @@ namespace FabricatedDawn.CaseFile
             screen = canvas.Q<VisualElement>("screen");
             if (screen == null) throw new InvalidOperationException("Case File template has no screen root.");
             screen.AddToClassList("fd-ui");
+            screen.EnableInClassList("fd-investigation-edition", documents != null);
             if (overrides != null) screen.styleSheets.Add(overrides);
             if (content.contentId.StartsWith("fabricated-dawn-rush-four")) screen.AddToClassList("fd-rush");
             // Film grain is a visual option, not part of the game state or clue system.
@@ -122,11 +136,12 @@ namespace FabricatedDawn.CaseFile
 
         private void OnKey(KeyDownEvent evt)
         {
-            if(apparitionPlaying&&evt.keyCode!=KeyCode.Escape){evt.StopPropagation();return;}
+            if(ApparitionPlaying&&evt.keyCode!=KeyCode.Escape){evt.StopPropagation();return;}
             if (CurrentScreen == CaseFileScreen.Ending) return;
             if (evt.keyCode == KeyCode.Escape)
             {
-                if (overlay != null && session.ActiveDialogue == null) CloseOverlay();
+                if (woodBoxOpen != null) CloseWoodBox();
+                else if (overlay != null && session.ActiveDialogue == null) CloseInvestigation();
                 else if (overlay == null && CurrentScreen != CaseFileScreen.MainMenu)
                     Show(CurrentScreen == CaseFileScreen.Hud ? CaseFileScreen.Pause : CaseFileScreen.Hud);
                 evt.StopPropagation(); root.focusController.IgnoreEvent(evt);
@@ -161,6 +176,20 @@ namespace FabricatedDawn.CaseFile
                 screen.Q<Button>("menu-item-02").AddToClassList("is-active");
             }
             Menu(2, "BẮT ĐẦU", BeginCurrentChapter);
+#if UNITY_EDITOR
+            if (standaloneChapterPreview)
+            {
+                SetClass("s01-version", $"MÀN {chapter.number} · BẢN CHƠI THỬ");
+                SetClass("s01-fig", chapter.title);
+                var keyArt = screen.Q<VisualElement>("key-art");
+                if (keyArt != null && content.Room(chapter.entryRoomId).pastBackground != null)
+                    keyArt.style.backgroundImage = new StyleBackground(content.Room(chapter.entryRoomId).pastBackground);
+                Menu(3, "CÁCH CHƠI", () => Message("Cách chơi", "Quan sát vật chứng, mở Sổ manh mối và đối chiếu tại các điểm được chỉ dẫn. Chọn vật trong túi rồi bấm nơi cần dùng.\n\nTab mở túi đồ. Esc tạm dừng."));
+                Menu(4, "VỀ BẢN THỬ", () => Message(chapter.title, "Chơi thử riêng trong Unity Editor. Checkpoint được lưu ở thư mục riêng. Các hồ sơ có đánh dấu cần nhóm duyệt là dữ liệu thử."));
+                Hide("menu-item-05");
+                return;
+            }
+#endif
             Menu(3, "HƯỚNG DẪN", () => Message("Cách chơi", content.isStoryDemo ? "Khám phá nhà, nhặt đồ và đọc manh mối. Học đường tới phòng thờ trước khi chơi Vỗ Vai Ma.\n\nTrong đoạn thoát thân, chọn sai đường dẫn tới BAD END. Tới phòng thờ là mốc hoàn thành Màn 2. Demo dự kiến đi hết tám màn, kết thúc thường ở Màn 8.\n\nTAB: túi đồ. ESC: tạm dừng. Có thể tải checkpoint để thử lại. Màn 1: quan sát đồ vật, chọn chìa trong túi để mở tủ. Các tiếng động có phụ đề; một số hình và âm thanh đang được bổ sung." : "Nhấn đồ vật để tương tác. Chọn vật phẩm trong túi rồi nhấn mục tiêu.\n\nTAB: túi đồ. ESC: tạm dừng. Checkpoint lưu toàn bộ tiến độ.\n\nĐây là cảnh thử toolkit, chưa phải Màn 1 chính thức."));
             Menu(4, "VỀ BẢN THỬ", () => Message("Fabricated Dawn", "Giao diện sử dụng Horror GUI Kit – Case File UI Toolkit.\n\nInventory, manh mối, tương tác và checkpoint được nối với hệ thống của Fabricated Dawn. Màn 1 được dựng theo mục 5.2 của tài liệu. Hội thoại triển khai và hình sinh bổ sung đang chờ nhóm duyệt."));
             if (content.contentId.StartsWith("fabricated-dawn-rush-four")) {
@@ -194,6 +223,7 @@ namespace FabricatedDawn.CaseFile
             if (background != null) stage.style.backgroundImage = new StyleBackground(background);
             AddArtworkCorrection(stage, background);
             var floor = new VisualElement(); floor.AddToClassList("fd-floor"); stage.Add(floor);
+            if (content.horror != null) BuildHorrorRoom(stage);
             if (!reverseView && (session.CurrentRoom.id == "M4_LOOP_A" || session.CurrentRoom.id == "M4_LOOP_B")) {
                 var plaque = Text(stage, session.CurrentRoom.id == "M4_LOOP_A" ? "203" : "302", "fd-door-plaque");
                 plaque.pickingMode = PickingMode.Ignore;
@@ -201,17 +231,43 @@ namespace FabricatedDawn.CaseFile
             foreach (var actor in session.CurrentRoom.hotspots)
             {
                 if (actor.apparitionSeconds > 0 || !InView(actor) || !session.IsVisible(actor) || (actor.artwork == null && !actor.stickFigure) || actor.artworkBounds.width <= 0) continue;
+                bool alternate = actor.alternateArtwork != null &&
+                    (session.Story.State.clues.Contains(actor.artworkAfterClue) ||
+                     session.Story.State.solvedPuzzles.Contains(actor.artworkAfterPuzzle));
+                var propSprite = alternate ? actor.alternateArtwork : actor.artwork;
+                var propBounds = alternate && actor.alternateArtworkBounds.width > 0 ? actor.alternateArtworkBounds : actor.artworkBounds;
+                if (actor.contactShadow && propSprite != null) AddContactShadow(stage, propSprite, propBounds);
                 VisualElement image = actor.stickFigure ? new StickFigureElement(actor.characterTag) : new VisualElement();
                 image.pickingMode = PickingMode.Ignore;
                 image.AddToClassList("fd-scene-image");
-                if (!actor.stickFigure) image.style.backgroundImage = new StyleBackground(actor.artwork);
-                image.style.left = Length.Percent(actor.artworkBounds.x * 100); image.style.top = Length.Percent(actor.artworkBounds.y * 100);
-                image.style.width = Length.Percent(actor.artworkBounds.width * 100); image.style.height = Length.Percent(actor.artworkBounds.height * 100);
+                if (!actor.stickFigure) image.style.backgroundImage = new StyleBackground(propSprite);
+                if (actor.artworkRotation != 0) image.style.rotate = new Rotate(new Angle(actor.artworkRotation));
+                if (actor.artworkDepth is > 0 and < 1)
+                {
+                    image.style.transformOrigin = new TransformOrigin(Length.Percent(50), Length.Percent(100), 0);
+                    image.style.scale = new Scale(new Vector2(1, actor.artworkDepth));
+                }
+                image.name = actor.id + "-art";
+                image.style.left = Length.Percent(propBounds.x * 100); image.style.top = Length.Percent(propBounds.y * 100);
+                image.style.width = Length.Percent(propBounds.width * 100); image.style.height = Length.Percent(propBounds.height * 100);
                 stage.Add(image);
             }
+            VisualElement encounterControls = null;
             foreach (var h in session.CurrentRoom.hotspots)
             {
                 if (h.apparitionSeconds > 0 || !InView(h) || !session.IsVisible(h)) continue;
+                if (session.Encounter.Active && h.encounterAction is EncounterAction.Wait or EncounterAction.Hide
+                    or EncounterAction.LeaveCover or EncounterAction.WardOff or EncounterAction.Talisman)
+                {
+                    if (encounterControls == null)
+                    {
+                        encounterControls = new VisualElement { pickingMode = PickingMode.Ignore };
+                        encounterControls.AddToClassList("fd-encounter-controls");
+                        screen.Add(encounterControls);
+                    }
+                    Button(encounterControls, h.label, () => Interact(h.id), "fd-encounter-button").name = h.id;
+                    continue;
+                }
                 if (h.visualClass == "action") {
                     var action = h;
                     var actionButton = Button(screen, h.label, () => Interact(action.id), "fd-turn-view");
@@ -256,6 +312,7 @@ namespace FabricatedDawn.CaseFile
                     AddArtwork(button, artwork, "fd-hotspot-image");
                     Text(button, h.label, "fd-hotspot-caption");
                 }
+                if (quietTarget && documents != null) BindItemHover(button, h.label);
                 Vietnamese(button); stage.Add(button);
             }
             AddSceneLighting(stage, background);
@@ -283,6 +340,7 @@ namespace FabricatedDawn.CaseFile
             var tray = new VisualElement { pickingMode = PickingMode.Ignore }; tray.AddToClassList("fd-quick-tray"); screen.Add(tray);
             var caption = Text(tray, session.SelectedItemId == null ? "VẬT PHẨM" : "ĐANG CHỌN: " + content.Item(session.SelectedItemId)?.displayName, "fd-caption");
             caption.pickingMode = PickingMode.Ignore;
+            if (documents != null && session.Story.State.inventory.Count == 0) tray.style.display = DisplayStyle.None;
             var quickScroll = new ScrollView(ScrollViewMode.Horizontal);
             quickScroll.AddToClassList("fd-quick-scroll");
             quickScroll.verticalScrollerVisibility = ScrollerVisibility.Hidden;
@@ -296,7 +354,8 @@ namespace FabricatedDawn.CaseFile
             quickScroll.horizontalScroller.Query<VisualElement>().ForEach(element => element.pickingMode = PickingMode.Position);
             tray.Add(quickScroll);
             var row = new VisualElement { pickingMode = PickingMode.Ignore }; row.AddToClassList("fd-row"); quickScroll.Add(row);
-            foreach (var entry in session.Story.State.inventory)
+            var knife = content.encounter?.knifeItem;
+            foreach (var entry in session.Story.State.inventory.OrderByDescending(item => item.id == knife))
             {
                 var local = entry; var definition = content.Item(entry.id);
                 var button = Button(row, definition.displayName, () => { session.SelectItem(local.id); Show(CaseFileScreen.Hud); }, "fd-quick");
@@ -307,9 +366,13 @@ namespace FabricatedDawn.CaseFile
                     AddArtwork(button, definition.icon, "fd-quick-image");
                     Text(button, definition.displayName, "fd-quick-name");
                 }
+                BindItemHover(button, definition.displayName);
                 button.EnableInClassList("is-selected", session.SelectedItemId == entry.id);
             }
-            Text(screen, feedback, "fd-feedback");
+            var hudFeedback = Text(screen, feedback, "fd-feedback");
+            hudFeedback.name = "fd-gameplay-feedback";
+            if (documents != null && string.IsNullOrWhiteSpace(feedback)) hudFeedback.style.display = DisplayStyle.None;
+            BuildEncounter(stage);
         }
 
         private string ObjectiveForView()
@@ -377,15 +440,48 @@ namespace FabricatedDawn.CaseFile
 
         public void TurnView()
         {
-            if (apparitionPlaying || CurrentScreen != CaseFileScreen.Hud || overlay != null || session.CurrentRoom.reverseBackground == null) return;
+            if (ApparitionPlaying || CurrentScreen != CaseFileScreen.Hud || overlay != null || session.CurrentRoom.reverseBackground == null) return;
             reverseView = !reverseView;
             Show(CaseFileScreen.Hud);
         }
 
         public void Interact(string id)
         {
-            if (apparitionPlaying || overlay != null || CurrentScreen != CaseFileScreen.Hud) return;
-            var result = session.Interact(id); feedback = result.message;
+            if (ApparitionPlaying || overlay != null || CurrentScreen != CaseFileScreen.Hud) return;
+            var result = session.Interact(id);
+            if (result.confirmSacrifice)
+            {
+                var confirm = Card("Đánh đổi");
+                Text(confirm, "Nếu bước qua ngưỡng một mình, có thể có người bị giữ lại trong nhà.", "fd-dialogue-body");
+                Button(confirm, "Quay lại", CloseOverlay, "fd-nav-button");
+                Button(confirm, "Chấp nhận đánh đổi", () => ApplyInteraction(id, session.ConfirmSacrifice(id)), "fd-nav-button")
+                    .name = "fd-horror-confirm-bad";
+                return;
+            }
+            if (result.examination != null)
+            {
+                PlayChapterCue(result.cue);
+                ShowExamination(id, result.message, result.examination);
+                return;
+            }
+            if (result.evidencePuzzle != null)
+            {
+                ShowEvidencePuzzle(id, result.message, result.evidencePuzzle);
+                return;
+            }
+            if (result.woodBox != null)
+            {
+                ShowWoodBox(result.woodBox, result.message);
+                return;
+            }
+            ApplyInteraction(id, result);
+        }
+
+        private void ApplyInteraction(string id, InteractionResult result)
+        {
+            feedback = result.message;
+            PlayChapterCue(result.cue);
+            PlayChapterCue(result.encounterCue);
             Show(CaseFileScreen.Hud);
             if (result.checkpoint) Save(false);
             if (session.ActiveDialogue != null) Dialogue();
@@ -400,32 +496,57 @@ namespace FabricatedDawn.CaseFile
             {
                 var clue = content.Clue(result.clueId); Message(clue.title, clue.body, result.examinedArtwork);
             }
+            else if (content.horror != null) StartHorror();
         }
 
         private void TryPlayApparition()
         {
+            if (content.horror != null)
+            {
+                StartHorror();
+                return;
+            }
             if(CurrentScreen!=CaseFileScreen.Hud||overlay!=null||apparitionPlaying||session.ActiveDialogue!=null)return;
             var target=Array.Find(session.CurrentRoom.hotspots,h=>h.apparitionSeconds>0&&InView(h)&&session.IsVisible(h));
             if(target==null)return;
-            // Consume the event through the shared session so saves/revisits cannot replay it.
-            var result=session.Interact(target.id);if(!result.succeeded)return;
-            feedback=result.message;Show(CaseFileScreen.Hud);
+            bool staged = target.apparitionLeadIn > 0;
+            if (!staged && !CompleteApparition(target)) return;
+            PlayChapterCue(target.cue);
             apparitionPlaying=true;int version=viewVersion;
             apparitionLayer=new VisualElement{name="fd-apparition-blocker"};
             apparitionLayer.style.position=Position.Absolute;apparitionLayer.style.left=0;apparitionLayer.style.top=0;
             apparitionLayer.style.right=0;apparitionLayer.style.bottom=0;screen.Add(apparitionLayer);
+            VisualElement shade = null;
+            if (staged)
+            {
+                screen.AddToClassList("fd-apparition-staged");
+                Set("fd-gameplay-feedback", target.apparitionWarning);
+                shade = new VisualElement { pickingMode = PickingMode.Ignore };
+                shade.AddToClassList("fd-apparition-shade");
+                shade.style.opacity = 0;
+                apparitionLayer.Add(shade);
+            }
             var clip=new VisualElement{name="fd-apparition-"+target.id,pickingMode=PickingMode.Ignore};
             clip.style.position=Position.Absolute;clip.style.overflow=Overflow.Hidden;
             var area=target.artworkBounds;
             clip.style.left=Length.Percent(area.x*100);clip.style.top=Length.Percent(area.y*100);
             clip.style.width=Length.Percent(area.width*100);clip.style.height=Length.Percent(area.height*100);
             apparitionLayer.Add(clip);
-            var shadow=new ShadowFigureElement();shadow.style.position=Position.Absolute;clip.Add(shadow);
+            VisualElement shadow = target.artwork == null ? new ShadowFigureElement() :
+                new VisualElement { pickingMode = PickingMode.Ignore };
+            if (target.artwork != null)
+            {
+                shadow.AddToClassList("fd-apparition-art");
+                shadow.style.backgroundImage = new StyleBackground(target.artwork);
+            }
+            shadow.style.position = Position.Absolute;
+            clip.Add(shadow);
             float started=Time.realtimeSinceStartup;
             Action<float> pose=t=>{
-                shadow.style.opacity=Mathf.Clamp01(Mathf.Min(t/.12f,(1-t)/.18f));
-                if(target.apparitionApproaches){
-                    float width=Mathf.Lerp(28,100,t),height=Mathf.Lerp(50,100,t);
+                shadow.style.opacity=Mathf.Clamp01(Mathf.Min(t/.12f,(1-t)/.18f)) * (staged ? .67f : 1);
+                if(target.apparitionApproaches || target.apparitionRecedes){
+                    float depth = target.apparitionRecedes ? 1 - t : t;
+                    float width=Mathf.Lerp(28,100,depth),height=Mathf.Lerp(50,100,depth);
                     shadow.style.width=Length.Percent(width);shadow.style.height=Length.Percent(height);
                     shadow.style.left=Length.Percent((100-width)*.5f);shadow.style.top=Length.Percent(100-height);
                 }else{
@@ -436,18 +557,36 @@ namespace FabricatedDawn.CaseFile
             pose(0);
             apparitionAnimation=root.schedule.Execute(()=>{
                 if(version!=viewVersion){StopApparition();return;}
-                float t=(Time.realtimeSinceStartup-started)/target.apparitionSeconds;
+                float elapsed = Time.realtimeSinceStartup - started;
+                float t=(elapsed-target.apparitionLeadIn)/target.apparitionSeconds;
+                if (shade != null)
+                    shade.style.opacity = Mathf.Min(Mathf.Clamp01(elapsed / target.apparitionLeadIn),
+                        Mathf.Clamp01((1 - t) / .28f));
+                if (t < 0) return;
                 if(t>=1){
                     StopApparition();
+                    // Staged cues are read before committing the one-shot event. A pause can interrupt and replay the cue.
+                    if (staged && !CompleteApparition(target)) return;
                     if(!string.IsNullOrEmpty(target.afterApparition))Interact(target.afterApparition);
                 }else pose(t);
             }).Every(16);
+        }
+
+        private bool CompleteApparition(AdventureHotspot target)
+        {
+            var result = session.Interact(target.id);
+            if (!result.succeeded) return false;
+            feedback = result.message;
+            Show(CaseFileScreen.Hud);
+            if (result.checkpoint) Save(false);
+            return true;
         }
 
         private void StopApparition()
         {
             apparitionAnimation?.Pause();apparitionAnimation=null;
             apparitionLayer?.RemoveFromHierarchy();apparitionLayer=null;apparitionPlaying=false;
+            screen?.RemoveFromClassList("fd-apparition-staged");
         }
 
         private void BuildInventory()
@@ -467,12 +606,17 @@ namespace FabricatedDawn.CaseFile
                 if (item.icon != null) image.style.backgroundImage = new StyleBackground(item.icon);
                 else if (item.id == "ITEM_SANDBOX_KEY" && keyIcon != null) image.style.backgroundImage = new StyleBackground(keyIcon);
                 button.Add(image); Text(button, item.displayName, "fd-item-name"); cells.Add(button);
+                BindItemHover(button, item.displayName);
             }
             if (session.Story.State.inventory.Count == 0) Text(cells, "Túi đang trống.\nVật phẩm nhặt được sẽ xuất hiện ở đây.", "fd-empty");
             if (!session.Story.State.inventory.Exists(x => x.id == inspectedItem))
                 inspectedItem = session.Story.State.inventory.Count > 0 ? session.Story.State.inventory[0].id : null;
             BindButton("btn-equip", "CHỌN DÙNG", () => { if (inspectedItem != null) session.SelectItem(inspectedItem); Show(CaseFileScreen.Hud); });
-            BindButton("btn-examine", "XEM KỸ", () => { var item = content.Item(inspectedItem); if (item != null) Message(item.displayName, item.purpose); });
+            BindButton("btn-examine", "XEM KỸ", () =>
+            {
+                var item = content.Item(inspectedItem);
+                if (item != null) InspectCarriedItem(item);
+            });
             Navigation(true); UpdateInventoryDetail();
         }
 
@@ -506,7 +650,18 @@ namespace FabricatedDawn.CaseFile
             Hide("hints"); HideClass("s13-page__meta"); HideClass("s13-page__sign"); HideClass("s13-page__stamp");
             Set("page-form", "FABRICATED DAWN / GHI CHÉP"); Hide("page-title-2");
             var list = screen.Q<VisualElement>("doc-list"); list.Clear();
-            var scroll = new ScrollView(ScrollViewMode.Vertical); scroll.style.height = 600; list.Add(scroll);
+            if (content.journalPortrait != null)
+            {
+                var owner = new VisualElement();
+                owner.AddToClassList("fd-journal-owner");
+                AddArtwork(owner, content.journalPortrait, "fd-journal-owner-image");
+                Text(owner, "Ghi chép của Nam", "fd-journal-owner-name");
+                list.Add(owner);
+            }
+            var scroll = new ScrollView(ScrollViewMode.Vertical);
+            scroll.style.height = content.journalPortrait == null ? 600 : 516;
+            list.Add(scroll);
+            AddInvestigationTasks(scroll);
             foreach (var id in visibleClues)
             {
                 var clue = content.Clue(id); if (clue == null) continue;
@@ -518,6 +673,7 @@ namespace FabricatedDawn.CaseFile
                 Set("page-title-1", "Chưa có ghi chép"); screen.Q<ScrollView>("page-scroll").Clear();
             }
             else JournalPage(content.Clue(visibleClues[0]));
+            BuildJournalMargin(scroll);
             Navigation(true);
         }
 
@@ -531,7 +687,18 @@ namespace FabricatedDawn.CaseFile
 
         private void BuildEnding()
         {
+            if (session.Story.State.ending == StoryEnding.Good && session.CurrentRoom.endingBeats?.Length > 0)
+            {
+                BuildGoodEnding(session.CurrentRoom.endingBeats);
+                return;
+            }
             screen.Clear();
+            if (content.horror != null && session.CurrentRoom.endingBeats?.Length > 0)
+            {
+                var beat = session.CurrentRoom.endingBeats[0];
+                AddArtwork(screen, beat.background, "fd-room");
+                PlayChapterCue(beat.cue);
+            }
             var card = new VisualElement(); card.AddToClassList("fd-ending-card"); screen.Add(card);
             bool failed = session.Story.State.ending == StoryEnding.Bad;
             Text(card, failed ? "BAD END" : "KẾT THÚC THƯỜNG", "fd-ending-title");
@@ -577,6 +744,9 @@ namespace FabricatedDawn.CaseFile
             Menu(4, "SỔ MANH MỐI", () => Show(CaseFileScreen.Journal));
             Menu(5, "VỀ MENU CHÍNH", () => Show(CaseFileScreen.MainMenu));
             Navigation(true);
+            if (content.horror != null)
+                Button(screen.Q<VisualElement>(className: "fd-nav"), "Âm thanh và hình ảnh", HorrorOptions, "fd-nav-button")
+                    .name = "fd-horror-settings";
             Button(screen.Q<VisualElement>(className: "fd-nav"), "Tải bản dự phòng", () =>
             {
                 try { saves.LoadBackup(session); chapterPreview = false; feedback = "Đã phục hồi checkpoint dự phòng."; Show(CaseFileScreen.Hud); }
@@ -592,7 +762,8 @@ namespace FabricatedDawn.CaseFile
             else
             {
                 Button(nav, "Túi đồ", () => Show(CaseFileScreen.Inventory), "fd-nav-button");
-                Button(nav, "Sổ manh mối", () => Show(CaseFileScreen.Journal), "fd-nav-button");
+                Button(nav, "Sổ manh mối", () => Show(CaseFileScreen.Journal), "fd-nav-button")
+                    .SetEnabled(session.Encounter.Phase is not (EncounterPhase.Warning or EncounterPhase.Pursue or EncounterPhase.Caught));
                 Button(nav, "Tạm dừng", () => Show(CaseFileScreen.Pause), "fd-nav-button");
             }
         }
@@ -600,12 +771,31 @@ namespace FabricatedDawn.CaseFile
         private void Dialogue()
         {
             var dialogue = session.ActiveDialogue;
-            var card = Card(dialogue.speaker);
+            var transcript = documents?.Page(dialogue.documentId);
+            var card = transcript == null ? Card(dialogue.speaker) : InvestigationCard(dialogue.speaker);
             overlay.AddToClassList("fd-talk-overlay"); card.AddToClassList("fd-talk-card");
             Text(card, (session.DialogueLine + 1) + " / " + dialogue.lines.Length, "fd-talk-progress");
-            Text(card, dialogue.lines[session.DialogueLine], "fd-dialogue-body");
+            if (transcript != null) AddTranscript(card, transcript, session.DialogueLine);
+            else
+            {
+                if (dialogue.illustrations != null && session.DialogueLine < dialogue.illustrations.Length &&
+                    dialogue.illustrations[session.DialogueLine] != null)
+                    AddArtwork(card, dialogue.illustrations[session.DialogueLine], "fd-investigation-memory-art");
+                Text(card, dialogue.lines[session.DialogueLine], "fd-dialogue-body");
+            }
             Button(card, session.DialogueLine + 1 == dialogue.lines.Length ? "Khép lại câu chuyện" : "Nói tiếp ›", () =>
-            { session.AdvanceDialogue(); CloseOverlay(); if (session.ActiveDialogue != null) Dialogue(); else { feedback = session.CurrentRoom.id == "M1_READY" ? "Cả nhóm đã thống nhất. Chọn Chơi Vỗ Vai Ma để bắt đầu." : "Cuộc chuyện trò đã khép lại."; Show(CaseFileScreen.Hud); Save(false); } }, "fd-nav-button");
+            {
+                session.AdvanceDialogue();
+                CloseOverlay();
+                if (session.ActiveDialogue != null) Dialogue();
+                else
+                {
+                    feedback = session.CurrentRoom.id == "M1_READY" ? "Cả nhóm đã thống nhất. Chọn Chơi Vỗ Vai Ma để bắt đầu." : "Cuộc chuyện trò đã khép lại.";
+                    Show(CaseFileScreen.Hud);
+                    Save(false);
+                    if (content.horror != null) StartHorror();
+                }
+            }, "fd-nav-button");
         }
 
         private void Message(string title, string body, Sprite artwork = null)
@@ -616,22 +806,46 @@ namespace FabricatedDawn.CaseFile
 
         private VisualElement Card(string title)
         {
+            ClearHorrorPresentation();
             CloseOverlay(); overlay = new VisualElement(); overlay.AddToClassList("fd-overlay"); screen.Add(overlay);
             var card = new VisualElement(); card.AddToClassList("fd-card"); overlay.Add(card);
             Text(card, title, "fd-dialogue-title"); return card;
         }
 
-        private void CloseOverlay() { overlay?.RemoveFromHierarchy(); overlay = null; }
-
-        private void Save(bool notify)
+        private void CloseOverlay()
         {
-            try { saves.Save(session); if (notify) Message("Checkpoint", "Đã lưu toàn bộ tiến độ."); }
+            bool closed = overlay != null;
+            overlay?.RemoveFromHierarchy();
+            overlay = null;
+            woodBoxOpen = null;
+            woodBoxChanged = false;
+            refreshAfterObservation = false;
+            if (closed && content.horror != null)
+                root.schedule.Execute(StartHorror);
+        }
+
+        private bool Save(bool notify, bool showError = true)
+        {
+            if (notify && session.Encounter.Active)
+            {
+                Message("Checkpoint", "Điểm lưu mới nằm ngoài đoạn truy đuổi. Có thể tải lại điểm lưu trước khi vào đây.");
+                return false;
+            }
+            try
+            {
+                saves.Save(session);
+                if (notify) Message("Checkpoint", "Đã lưu toàn bộ tiến độ.");
+                return true;
+            }
             catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
-            { Message("Chưa lưu được", ex.Message); }
+            {
+                if (showError) Message("Chưa lưu được", ex.Message);
+                return false;
+            }
         }
         private bool Load()
         {
-            try { saves.Load(session); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true; }
+            try { saves.Load(session); ResetHorrorView(); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true; }
             catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
             { Message("Chưa tải được", ex.Message); return false; }
         }

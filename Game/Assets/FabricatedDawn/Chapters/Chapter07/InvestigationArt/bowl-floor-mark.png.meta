@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: 91c2d8ac57852fe46bbb80ac2aad06fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2953246273431241504
+    second: bowl-floor-mark_0
+  - first:
+      213: -3885149135058228119
+    second: bowl-floor-mark_1
+  - first:
+      213: -3487582173523250312
+    second: bowl-floor-mark_2
+  - first:
+      213: 866065830169655990
+    second: bowl-floor-mark_3
+  - first:
+      213: 6290121610376116180
+    second: bowl-floor-mark_4
+  - first:
+      213: 4611790160136512474
+    second: bowl-floor-mark_5
+  - first:
+      213: 6096636229912701789
+    second: bowl-floor-mark_6
+  - first:
+      213: 1837776279441582927
+    second: bowl-floor-mark_7
+  - first:
+      213: -4977579234021714322
+    second: bowl-floor-mark_8
+  - first:
+      213: 2601076393287768886
+    second: bowl-floor-mark_9
+  - first:
+      213: 1479095498432087054
+    second: bowl-floor-mark_10
+  - first:
+      213: 3875586067776560235
+    second: bowl-floor-mark_11
+  - first:
+      213: 4858177491085671857
+    second: bowl-floor-mark_12
+  - first:
+      213: 7991265901367558661
+    second: bowl-floor-mark_13
+  - first:
+      213: -2362983675637500891
+    second: bowl-floor-mark_14
+  - first:
+      213: -8186213129581715222
+    second: bowl-floor-mark_15
+  - first:
+      213: -1933283094527799942
+    second: bowl-floor-mark_16
+  - first:
+      213: 1701260621488062129
+    second: bowl-floor-mark_17
+  - first:
+      213: -4079698350231036218
+    second: bowl-floor-mark_18
+  - first:
+      213: 1194318448032855868
+    second: bowl-floor-mark_19
+  - first:
+      213: 4154099289300368439
+    second: bowl-floor-mark_20
+  - first:
+      213: 3625477943686261493
+    second: bowl-floor-mark_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bowl-floor-mark_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 22
+        width: 1731
+        height: 785
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0238d16b6d90cf820800000000000000
+      internalID: 2953246273431241504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_1
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 753
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c2071327d251ac0800000000000000
+      internalID: -3885149135058228119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_2
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 743
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873792ebd7e999fc0800000000000000
+      internalID: -3487582173523250312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_3
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 737
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6babd5fa842e40c00800000000000000
+      internalID: 866065830169655990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_4
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 703
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7f97437400b4750800000000000000
+      internalID: 6290121610376116180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_5
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 728
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3249167be500040800000000000000
+      internalID: 4611790160136512474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_6
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 722
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b29b8895a9b9450800000000000000
+      internalID: 6096636229912701789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 554
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b21c80ac7118910800000000000000
+      internalID: 1837776279441582927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_8
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 569
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6656ca1f061ceab0800000000000000
+      internalID: -4977579234021714322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_9
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 504
+        width: 78
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b5297d231e81420800000000000000
+      internalID: 2601076393287768886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 553
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e048cece48dc68410800000000000000
+      internalID: 1479095498432087054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_11
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 376
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c5642bef8d8c530800000000000000
+      internalID: 3875586067776560235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 340
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdb5fb30b6bb6340800000000000000
+      internalID: 4858177491085671857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_13
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 338
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50284bc6ffda6ee60800000000000000
+      internalID: 7991265901367558661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_14
+      rect:
+        serializedVersion: 2
+        x: 1759
+        y: 311
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524749bdddef43fd0800000000000000
+      internalID: -2362983675637500891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_15
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 291
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0a4a3f78ab46e80800000000000000
+      internalID: -8186213129581715222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_16
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 299
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d076cb4499b25e0800000000000000
+      internalID: -1933283094527799942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_17
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 281
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bef72685871c9710800000000000000
+      internalID: 1701260621488062129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_18
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 265
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce5bb337fff167c0800000000000000
+      internalID: -4079698350231036218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_19
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 258
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37b1bbfc42139010800000000000000
+      internalID: 1194318448032855868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_20
+      rect:
+        serializedVersion: 2
+        x: 1745
+        y: 256
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c73745b4356a930800000000000000
+      internalID: 4154099289300368439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bowl-floor-mark_21
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 71
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faee6e2bf8405230800000000000000
+      internalID: 3625477943686261493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bowl-floor-mark_0: 2953246273431241504
+      bowl-floor-mark_1: -3885149135058228119
+      bowl-floor-mark_10: 1479095498432087054
+      bowl-floor-mark_11: 3875586067776560235
+      bowl-floor-mark_12: 4858177491085671857
+      bowl-floor-mark_13: 7991265901367558661
+      bowl-floor-mark_14: -2362983675637500891
+      bowl-floor-mark_15: -8186213129581715222
+      bowl-floor-mark_16: -1933283094527799942
+      bowl-floor-mark_17: 1701260621488062129
+      bowl-floor-mark_18: -4079698350231036218
+      bowl-floor-mark_19: 1194318448032855868
+      bowl-floor-mark_2: -3487582173523250312
+      bowl-floor-mark_20: 4154099289300368439
+      bowl-floor-mark_21: 3625477943686261493
+      bowl-floor-mark_3: 866065830169655990
+      bowl-floor-mark_4: 6290121610376116180
+      bowl-floor-mark_5: 4611790160136512474
+      bowl-floor-mark_6: 6096636229912701789
+      bowl-floor-mark_7: 1837776279441582927
+      bowl-floor-mark_8: -4977579234021714322
+      bowl-floor-mark_9: 2601076393287768886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

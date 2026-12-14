@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5ecf328d27a35c41bdf6629e42c8f2c, type: 3}
+  m_Name: M8_RECORD
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.ItemDefinition
+  id: M8_RECORD
+  displayName: "H\u1ED3 s\u01A1 Nam \u0111\xE3 ghi"
+  origin: 0
+  pastOnly: 0
+  uses: 1
+  purpose: "M\u1EA5y t\u1EDD Nam v\u1EEBa x\u1EBFp, bu\u1ED9c b\u1EB1ng m\u1ED9t s\u1EE3i d\xE2y m\u1EA3nh."
+  icon: {fileID: 21300000, guid: 0f16a1440067fa748ba255c8ea5cd327, type: 3}

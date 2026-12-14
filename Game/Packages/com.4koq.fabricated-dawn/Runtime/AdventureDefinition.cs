@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace FabricatedDawn
 {
-    public enum InteractionKind { Inspect, Pickup, UseItem, ReadClue, Talk, Travel }
+    public enum InteractionKind { Inspect, Pickup, UseItem, ReadClue, Talk, Travel, EvidencePuzzle, GoodEnding, Examine, BadEnding, WoodBox }
 
     [Serializable]
     public sealed class AdventureHotspot
@@ -16,6 +16,13 @@ namespace FabricatedDawn
         public string visualClass;
         public Sprite artwork;
         public Rect artworkBounds;
+        public bool contactShadow;
+        public float artworkRotation;
+        public float artworkDepth;
+        public string artworkAfterClue;
+        public string artworkAfterPuzzle;
+        public Sprite alternateArtwork;
+        public Rect alternateArtworkBounds;
         public bool stickFigure;
         public string characterTag;
         public string[] requiredClues = Array.Empty<string>();
@@ -28,6 +35,9 @@ namespace FabricatedDawn
         public string[] requiredEvents = Array.Empty<string>();
         public string visibleAfterPuzzle;
         public string visibleAfterEvent;
+        public string visibleAfterClue;
+        public bool visibleWhenReady;
+        public bool requiresUnharmedChild;
         public string[] visibleAfterPuzzles = Array.Empty<string>();
         public string hiddenAfterPuzzle;
         public string hiddenAfterEvent;
@@ -35,6 +45,9 @@ namespace FabricatedDawn
         public bool consumeItem;
         public string clueId;
         public string dialogueId;
+        public AdventureEvidencePuzzle evidencePuzzle;
+        public AdventureExamination examination;
+        public AudioClip cue;
         public string destinationRoom;
         public string solvesPuzzle;
         // Optional reversible household action; its state is saved with events.
@@ -48,7 +61,68 @@ namespace FabricatedDawn
         public bool reverseView;
         public float apparitionSeconds;
         public bool apparitionApproaches;
+        public bool apparitionRecedes;
+        public float apparitionLeadIn;
+        [TextArea] public string apparitionWarning;
         public string afterApparition;
+        public EncounterAction encounterAction;
+        public bool opensDestination;
+    }
+
+    [Serializable]
+    public sealed class AdventureEvidencePuzzle
+    {
+        [TextArea] public string prompt;
+        [TextArea] public string hint;
+        [TextArea] public string[] hints = Array.Empty<string>();
+        [TextArea] public string incorrectResponse;
+        public Sprite artwork;
+        public AdventureEvidenceOption[] options = Array.Empty<AdventureEvidenceOption>();
+        [Tooltip("Option IDs in the expected order. A single ID is a single-choice question.")]
+        public string[] answer = Array.Empty<string>();
+        public AdventureEvidenceLink[] links = Array.Empty<AdventureEvidenceLink>();
+    }
+
+    [Serializable]
+    public sealed class AdventureEvidenceOption
+    {
+        public string id;
+        [TextArea] public string label;
+        [TextArea] public string incorrectResponse;
+    }
+
+    [Serializable]
+    public sealed class AdventureEvidenceLink
+    {
+        public string question;
+        public string[] candidates = Array.Empty<string>();
+        public string answerClue;
+        [TextArea] public string incorrectResponse;
+    }
+
+    [Serializable]
+    public sealed class AdventureExamination
+    {
+        [TextArea] public string introduction;
+        public AdventureEvidenceSurface[] surfaces = Array.Empty<AdventureEvidenceSurface>();
+    }
+
+    [Serializable]
+    public sealed class AdventureEvidenceSurface
+    {
+        public string label;
+        public Sprite artwork;
+        public string documentId;
+        public AdventureObservation[] observations = Array.Empty<AdventureObservation>();
+    }
+
+    [Serializable]
+    public sealed class AdventureObservation
+    {
+        public string label;
+        public string clueId;
+        public Rect target;
+        public AudioClip cue;
     }
 
     [Serializable]
@@ -76,6 +150,8 @@ namespace FabricatedDawn
         public Color placeholderColor = new Color(.22f, .28f, .24f);
         public Sprite presentBackground;
         public Sprite pastBackground;
+        public Sprite changedPastBackground;
+        public string pastBackgroundAfterPuzzle;
         public Sprite reverseBackground;
         public string backgroundAfterPuzzle;
         public Sprite changedBackground;
@@ -84,6 +160,20 @@ namespace FabricatedDawn
         public string lightsOffEvent;
         public bool startReversed;
         public AdventureHotspot[] hotspots = Array.Empty<AdventureHotspot>();
+        public AdventureEndingBeat[] endingBeats = Array.Empty<AdventureEndingBeat>();
+        public Rect encounterBounds;
+    }
+
+    [Serializable]
+    public sealed class AdventureEndingBeat
+    {
+        [TextArea] public string text;
+        public Sprite background;
+        public Sprite smokeArtwork;
+        public Sprite figuresArtwork;
+        public bool collapse;
+        public AudioClip cue;
+        [Min(0)] public float seconds = 3;
     }
 
     [Serializable]
@@ -101,7 +191,9 @@ namespace FabricatedDawn
         public string speaker;
         public string clueOnComplete;
         public string puzzleOnComplete;
+        public string documentId;
         [TextArea(2, 5)] public string[] lines = Array.Empty<string>();
+        public Sprite[] illustrations = Array.Empty<Sprite>();
     }
 
     [CreateAssetMenu(menuName = "Fabricated Dawn/Adventure")]
@@ -111,12 +203,19 @@ namespace FabricatedDawn
         public string startRoomId = "ROOM_01";
         public bool isStoryDemo;
         public int plannedChapterCount = 8;
+        public Sprite journalPortrait;
         public ItemDefinition[] initialItems = Array.Empty<ItemDefinition>();
         public string[] initiallyUnlockedRooms = Array.Empty<string>();
         [TextArea] public string initialObjective;
         public AdventureObjective[] objectiveUpdates = Array.Empty<AdventureObjective>();
         [TextArea] public string completedObjective = "Hoàn tất cảnh thử. Bạn có thể quay lại hoặc tải checkpoint.";
         public string completionPuzzleId;
+        public int completionChapter;
+        public AdventureEncounterDefinition encounter;
+        public AdventureHorrorProfile horror;
+        public WoodBoxDefinition woodBox;
+        public TextAsset investigationDocuments;
+        public Font investigationHandwriting;
         public ItemDefinition[] items = Array.Empty<ItemDefinition>();
         public AdventureRoom[] rooms = Array.Empty<AdventureRoom>();
         public ClueDefinition[] clues = Array.Empty<ClueDefinition>();
@@ -132,6 +231,9 @@ namespace FabricatedDawn
     public sealed class AdventureObjective
     {
         public string afterPuzzle;
+        public string afterEvent;
+        public string afterClue;
+        public string roomId;
         [TextArea] public string text;
     }
 }

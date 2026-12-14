@@ -39,6 +39,11 @@ namespace FabricatedDawn
         public List<string> completedEvents = new List<string>();
         public List<string> unlockedRooms = new List<string> { "ROOM_01" };
         public List<string> choices = new List<string>();
+        public int dread;
+        public long lastExplorationHorror;
+        public List<string> pendingHorrorEvents = new List<string>();
+        public EncounterCheckpoint encounterCheckpoint;
+        public WoodBoxCheckpoint woodBox;
     }
 
     public static class CheckpointCodec
@@ -73,6 +78,9 @@ namespace FabricatedDawn
                 throw new ArgumentException("Unsupported or invalid checkpoint state.");
             ValidateIds(state.clues); ValidateIds(state.solvedPuzzles);
             ValidateIds(state.completedEvents); ValidateIds(state.unlockedRooms); ValidateIds(state.choices);
+            if (state.pendingHorrorEvents != null) ValidateIds(state.pendingHorrorEvents);
+            if (state.dread < 0 || state.dread > 10 || state.lastExplorationHorror < 0)
+                throw new ArgumentException("Invalid horror checkpoint.");
             if (state.inventory == null) throw new ArgumentException("Missing inventory.");
             var seen = new HashSet<string>(StringComparer.Ordinal);
             foreach (var item in state.inventory)
@@ -157,12 +165,37 @@ namespace FabricatedDawn
             return true;
         }
 
-        public bool TryTravel(string roomId, bool leadsOutside)
+        public bool TryTravel(string roomId, bool leadsOutside, bool openDestination = false)
         {
             if (State.ending != StoryEnding.None || string.IsNullOrWhiteSpace(roomId) ||
                 (leadsOutside && State.world == WorldPhase.PastEnclosed) ||
-                !State.unlockedRooms.Contains(roomId)) return false;
+                (!openDestination && !State.unlockedRooms.Contains(roomId))) return false;
+            if (openDestination) AddUnique(State.unlockedRooms, roomId);
             State.roomId = roomId;
+            return true;
+        }
+
+        internal bool FinishGoodEnding(AdventureRoom destination)
+        {
+            if (State.chapter != 8 || State.world != WorldPhase.PastEnclosed || State.ending != StoryEnding.None || State.childHarmed ||
+                destination == null || destination.ending != StoryEnding.Good || !destination.presentOnly || destination.chapter != 8)
+                return false;
+            AddUnique(State.unlockedRooms, destination.id);
+            State.roomId = destination.id;
+            State.world = WorldPhase.Present;
+            State.ending = StoryEnding.Good;
+            State.inventory.RemoveAll(item => item.pastOnly);
+            return true;
+        }
+
+        internal bool FinishBadEnding(AdventureRoom destination)
+        {
+            if (State.chapter != 8 || State.world != WorldPhase.PastEnclosed || State.ending != StoryEnding.None ||
+                destination == null || destination.ending != StoryEnding.Bad || !destination.pastOnly || destination.chapter != 8)
+                return false;
+            AddUnique(State.unlockedRooms, destination.id);
+            State.roomId = destination.id;
+            State.ending = StoryEnding.Bad;
             return true;
         }
 
