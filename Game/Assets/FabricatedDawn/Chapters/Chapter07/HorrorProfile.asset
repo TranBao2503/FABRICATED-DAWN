@@ -141,13 +141,13 @@ MonoBehaviour:
   - sceneId: M7_MEMORY
     after: puzzle:M7_CACHE_OPEN
     until: 
-    sprite: {fileID: 21300000, guid: 4c3c06b6c77dcaf49a38793367f0acef, type: 3}
+    sprite: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.461
-      y: 0.356
-      width: 0.127
-      height: 0.153
+      x: 0.443
+      y: 0.518
+      width: 0.16
+      height: 0.05
     rotation: 0
     opacity: 1
     revealCrop:
@@ -211,6 +211,39 @@ MonoBehaviour:
       width: 1
       height: 1
   events:
+  - eventId: H7_WOOD_BOX_OPEN
+    spirit: 3
+    sceneId: M7_CARE_CORNER
+    trigger: 3
+    key: P7_1_WOOD_BOX
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 5
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 1b857655915333c49b87bfe27d911503, type: 3}
+      volume: 0.36
+      pitch: 1
+      caption: "Hai ti\u1EBFng ch\xE2n nh\u1ECF ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
   - eventId: H7_FEVER_CHILD
     spirit: 3
     sceneId: M7_CARE_CORNER

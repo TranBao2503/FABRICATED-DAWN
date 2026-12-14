@@ -19,8 +19,13 @@ MonoBehaviour:
   journalPortrait: {fileID: 21300000, guid: 09cbacaf40e2fe049a0cc278109bb981, type: 3}
   initialItems: []
   initiallyUnlockedRooms: []
-  initialObjective: "T\xECm hi\u1EC3u chuy\u1EC7n g\xEC \u0111\xE3 x\u1EA3y ra v\u1EDBi \u0111\u1EE9a b\xE9."
+  initialObjective: "T\xECm c\xE1ch m\u1EDF chi\u1EBFc h\u1ED9p g\u1ED7."
   objectiveUpdates:
+  - afterPuzzle: P7_1_WOOD_BOX
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\u1ECDc cu\u1ED1n s\u1ED5 v\u1EEBa t\xECm th\u1EA5y."
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_FEVER_LOG
@@ -28,12 +33,12 @@ MonoBehaviour:
     text: "T\xECm hi\u1EC3u b\xE9 \u0111\xE3 \u0111\u01B0\u1EE3c ch\u0103m s\xF3c ra sao."
   - afterPuzzle: 
     afterEvent: 
-    afterClue: 
+    afterClue: M7_FEVER_LOG
     roomId: M7_KITCHEN
     text: "T\xECm d\u1EA5u v\u1EBFt v\u1EC1 nh\u1EEFng ng\xE0y b\xE9 \u1ED1m."
   - afterPuzzle: 
     afterEvent: 
-    afterClue: 
+    afterClue: M7_FEVER_LOG
     roomId: M7_STUDY
     text: "T\xECm gi\u1EA5y t\u1EDD v\u1EC1 l\u1EA7n b\xE9 \u0111i kh\xE1m."
   - afterPuzzle: M7_ARCHIVE_UNLOCKED
@@ -80,12 +85,12 @@ MonoBehaviour:
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "T\xECm c\xE1ch m\u1EDF chi\u1EBFc h\u1ED9p g\u1ED7."
+    text: "T\xECm c\xE1ch m\u1EDF ng\u0103n k\xEDn trong t\u1EE7."
   - afterPuzzle: M7_CACHE_OPEN
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "Xem trong h\u1ED9p c\xF3 g\xEC."
+    text: "Xem trong ng\u0103n c\xF3 g\xEC."
   - afterPuzzle: 
     afterEvent: pickup:ITEM_MEMORY_KNIFE
     afterClue: 
@@ -209,6 +214,7 @@ MonoBehaviour:
     caughtCue: {fileID: 8300000, guid: c2205a794f7db7248b6f701ec65c661b, type: 3}
     knifeCue: {fileID: 8300000, guid: 8fee750aba4944140bf8d4d4c1718e30, type: 3}
   horror: {fileID: 11400000, guid: fa194634dc0e5514e96ee133bff49a0e, type: 2}
+  woodBox: {fileID: 11400000, guid: 8635bfeb1d6dbfc428579ced274de99a, type: 2}
   investigationDocuments: {fileID: 4900000, guid: 1132b504afd1dee438bf7cd4ffce4c75, type: 3}
   investigationHandwriting: {fileID: 12800000, guid: c4f7c795f3b1cc5419cb02c4f0c13416, type: 3}
   items:

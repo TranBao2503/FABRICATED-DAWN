@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d0db4cfc7ec5bf40a8a272af9399186, type: 3}
+  m_Name: P7.1_WoodBox
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.WoodBoxDefinition
+  puzzleId: P7_1_WOOD_BOX
+  roomId: M7_CARE_CORNER
+  hotspotId: M7_WOOD_BOX
+  sourceClue: M7_BOX_NOTE
+  rewardHotspot: M7_LOG
+  legacyRewardClues:
+  - M7_FEVER_LOG
+  - M7_FILING_TAG
+  views:
+  - {fileID: 21300000, guid: 742d3756686e0054da41e2c7e379dd79, type: 3}
+  - {fileID: 21300000, guid: 6d06381e3f57cc94fb5f6d0deff6c1ba, type: 3}
+  - {fileID: 21300000, guid: 66e69d4d17041b74aa015e5f7396ec04, type: 3}
+  latchHit:
+    serializedVersion: 2
+    x: 0.445
+    y: 0.444
+    width: 0.34
+    height: 0.258
+  markHit:
+    serializedVersion: 2
+    x: 0.31
+    y: 0.355
+    width: 0.383
+    height: 0.254
+  frame: {fileID: 21300000, guid: 12af9cfd2c2eb154c8eb61d1c43d7d9e, type: 3}
+  lid: {fileID: 21300000, guid: c4e1ee86addd6b54a82706fea6dbf8ac, type: 3}
+  lidGrip:
+    serializedVersion: 2
+    x: 0.425
+    y: 0.872
+    width: 0.15
+    height: 0.125
+  petal: {fileID: 21300000, guid: 8b84b8af27c7bbe44a2300566e632c53, type: 3}
+  opened: {fileID: 21300000, guid: 4c3c06b6c77dcaf49a38793367f0acef, type: 3}
+  reward: {fileID: 21300000, guid: 4565e3dabffb40139cfff2e4bde0c985, type: 3}
+  rewardHit:
+    serializedVersion: 2
+    x: 0.285
+    y: 0.474
+    width: 0.46
+    height: 0.196
+  columns: 5
+  rows: 4
+  mainRail: 0
+  exitsLeft: 1
+  rails:
+  - horizontal: 1
+    line: 1
+    start: 3
+    length: 2
+    sprite: {fileID: 21300000, guid: 917581a27e1432b48a3ac3d80464fad6, type: 3}
+  - horizontal: 1
+    line: 3
+    start: 2
+    length: 2
+    sprite: {fileID: 21300000, guid: 324b9bc4f97685a48acfd37ee8c51a72, type: 3}
+  - horizontal: 0
+    line: 2
+    start: 0
+    length: 2
+    sprite: {fileID: 21300000, guid: 21529b132301e814f90508df7702bdfa, type: 3}
+  - horizontal: 0
+    line: 1
+    start: 1
+    length: 2
+    sprite: {fileID: 21300000, guid: dc968d37e2cffbb4fbed13830e5dd7c4, type: 3}
+  petalOrder: 00000000030000000100000002000000i
+  inspectHints:
+  - "Nh\xECn k\u1EF9 nh\u1EEFng m\u1EB7t c\u1EE7a h\u1ED9p m\xE0 l\xFAc \u0111\u1EB7t tr\xEAn t\u1EE7 m\xECnh kh\xF4ng th\u1EA5y."
+  - "D\u01B0\u1EDBi \u0111\xE1y c\xF3 v\u1EBFt kh\u1EAFc. Th\u1EED t\xECm gi\u1EA5y ghi v\u1EC1 c\xE1i h\u1ED9p \u1EDF ph\xF2ng b\xE0n gi\u1EA5y."
+  - "Ghi l\u1EA1i l\u1EDDi d\u1EB7n \u1EDF b\xE0n, xem d\u1EA5u kh\u1EAFc d\u01B0\u1EDBi \u0111\xE1y r\u1ED3i tr\u1EDF l\u1EA1i t\u1EA5m \u0111\u1ED3ng."
+  slidingHints:
+  - "Nh\xECn kho\u1EA3ng g\u1ED7 c\xF2n tr\u1ED1ng d\u01B0\u1EDBi hai thanh \u0111\u1EE9ng."
+  - "M\u1EA3nh gi\u1EA5y n\xF3i thanh g\u1ED7 n\u1EB1m ngang d\u01B0\u1EDBi c\xF9ng \u0111i v\u1EC1 ph\xEDa c\xF2n tr\u1ED1ng."
+  - "\u0110\u1EA9y thanh d\u01B0\u1EDBi sang ph\u1EA3i, h\u1EA1 hai thanh \u0111\u1EE9ng, r\u1ED3i r\xFAt thanh \u0111\u1ED3ng sang tr\xE1i."
+  petalHints:
+  - "M\u1EA5y c\xE1nh hoa n\u1ED5i l\xEAn kh\u1ECFi m\u1EB7t g\u1ED7."
+  - "Ph\u1EA7n cu\u1ED1i m\u1EA3nh gi\u1EA5y nh\u1EAFc t\u1EDBi b\u1EA3n l\u1EC1 v\xE0 ch\u1ED7 kh\xF3a."
+  - "\u1EA4n tr\xEAn, tr\xE1i, ph\u1EA3i, d\u01B0\u1EDBi. Sau \u0111\xF3 nh\u1EA5c m\xE9p n\u1EAFp d\u01B0\u1EDBi c\xF9ng."
+  turnCue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
+  metalCue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}
+  caughtCue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
+  petalCue: {fileID: 8300000, guid: 443033009a63d2f438ad1e8553247ba9, type: 3}
+  lidCue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
