@@ -53,3 +53,11 @@ Bản sao trước khi tổ chức, manifest hash và báo cáo đối chiếu n
 `Game/Assets/FabricatedDawn/Chapters/` chứa `Game.asset`, `Opening/`, `Chapter01/`, `Chapter02/`, `Chapter03/`, `Chapter04/` và `Shared/`. Mỗi thư mục màn có scene `.unity` và nội dung `.asset` riêng. Xem [hướng dẫn chapter](CHAPTERS.md).
 
 `Assets/FabricatedDawn/Scenes` cũ đã chuyển nguyên GUID sang `Assets/FabricatedDawn/Development/LegacyScenes`. Các scene đó được giữ để regression, tắt trong build; Opening là scene đầu tiên trong build hiện tại. Art và ID/save không đổi.
+
+## Thư viện âm thanh
+
+`Game/Assets/FabricatedDawn/Audio/` chứa Ambience, Spirits, UI, Items, Story và Unassigned. Các nhóm giữ phiên bản Original/New; Spirits/Bundle chứa 22 clip khác từ ZIP nguồn. Tổng 240 clip riêng biệt; sound bank ở `Audio/Settings/CaseFileSounds.asset` đã nối vào Mở đầu và Màn 1–4. Xem [SOUND.md](SOUND.md) để tra cue và điểm phát. Tra nguồn, hash và alias file trùng bằng `Audio/sound-manifest.json`; danh sách dễ xem ở `Audio/sound-catalog.csv`. Xem `Audio/README.md` trước khi gán sự kiện.
+
+## Nhân vật và POV
+
+`Game/Assets/FabricatedDawn/Art/Characters` chứa Bia/Bang/Bao (mỗi người 7 pose), Spirits/smiling-ghost.png và CharacterLibrary.asset dùng chung. `import-manifest.json` ghi nguồn/hash. Không copy asset theo từng chapter; Nam vẫn là POV. Bộ chuẩn bị đầy đủ và bản gốc giữ ở `references/characters/2026-12-06`. Runtime resolver ở `CaseFileAdventureUI.Characters.cs`; POV Vỗ Vai Ma ở `.Ritual.cs`, chỉ dịch/phóng UI 2D.

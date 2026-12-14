@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09cd52ad2660a6142b3364b3e5d955bb, type: 3}
+  m_Name: CharacterLibrary
+  m_EditorClassIdentifier: FabricatedDawn.CaseFile::FabricatedDawn.CaseFile.CaseFileCharacterLibrary
+  characters:
+  - tag: Bia
+    neutral: {fileID: 21300000, guid: 0b1415a4aa7dd26498ca1a05fc8311bc, type: 3}
+    talk: {fileID: 21300000, guid: ce8d2f6698ef6ee4680a07f02f5b492f, type: 3}
+    uneasy: {fileID: 21300000, guid: 93a335634ed623c46baca9b8ce51ca1d, type: 3}
+    startled: {fileID: 21300000, guid: 1ab3178138d3ad940bfdd922df79f2cb, type: 3}
+    ritualBack: {fileID: 21300000, guid: a736431f4b6e724468557f52b257861a, type: 3}
+    flee: {fileID: 21300000, guid: e46ef553d04d9f34998df4d4178fc9bd, type: 3}
+    seatedMeal: {fileID: 21300000, guid: 5525eb69553ce064dacbf2f660a8e6e4, type: 3}
+  - tag: "B\u0103ng"
+    neutral: {fileID: 21300000, guid: 1c02eda5f5865ba4b83719187d4024e0, type: 3}
+    talk: {fileID: 21300000, guid: faa582e3ebb4c5446a16e2b9dd48b77c, type: 3}
+    uneasy: {fileID: 21300000, guid: 7513975cbded2c94984654da7c894948, type: 3}
+    startled: {fileID: 21300000, guid: bd0a2c49476cab549befd79750182de1, type: 3}
+    ritualBack: {fileID: 21300000, guid: f9ab0e23413760941831771a861506c8, type: 3}
+    flee: {fileID: 21300000, guid: f26d4ec73c7762b479493b8bf7329288, type: 3}
+    seatedMeal: {fileID: 21300000, guid: ce50ff510c853814885dc616dd1fb56e, type: 3}
+  - tag: "B\u1EA3o"
+    neutral: {fileID: 21300000, guid: 2f66c118b1264e741abb9f0e9d8b0264, type: 3}
+    talk: {fileID: 21300000, guid: 357b1861e06c00a4f811e92555087496, type: 3}
+    uneasy: {fileID: 21300000, guid: f00777c9e334c6946b714b7b0dd14bbe, type: 3}
+    startled: {fileID: 21300000, guid: 7ba1c38ffa5287a43a2d042e798ec93f, type: 3}
+    ritualBack: {fileID: 21300000, guid: 02acebc92ceb00643a1faa6dd0cbfe24, type: 3}
+    flee: {fileID: 21300000, guid: e1d17ef2493e10c4ba856a103f85c68c, type: 3}
+    seatedMeal: {fileID: 21300000, guid: cd6c6a3f26edb494682226de9042dde4, type: 3}
+  smilingGhost: {fileID: 21300000, guid: cc1230a98811b134984d069da2b8dd9c, type: 3}
+  smilingGhostBack: {fileID: 21300000, guid: 3878c9de89a61a64d80f915cf9047034, type: 3}

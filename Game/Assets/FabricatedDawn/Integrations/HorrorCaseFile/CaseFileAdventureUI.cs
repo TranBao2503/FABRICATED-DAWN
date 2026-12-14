@@ -55,6 +55,7 @@ namespace FabricatedDawn.CaseFile
             root.Clear(); root.style.backgroundColor = new Color(.025f, .02f, .02f); root.focusable = true;
             root.RegisterCallback<GeometryChangedEvent>(OnGeometry);
             root.RegisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
+            InitializeAudio();
             Show(ResumeChapterTransfer() ? CaseFileScreen.Hud : CaseFileScreen.MainMenu);
         }
 
@@ -62,12 +63,15 @@ namespace FabricatedDawn.CaseFile
         {
             StopApparition();
             SetPaused(false);
+            audioPlayer?.StopAll();
+            ResetRitualPov();
             root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
             root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
         }
 
         public void Show(CaseFileScreen page)
         {
+            var previousScreen=CurrentScreen;
             StopApparition();viewVersion++;
             if (session.Story.State.ending != StoryEnding.None && page != CaseFileScreen.MainMenu) page = CaseFileScreen.Ending;
             CloseOverlay(); SetPaused(page == CaseFileScreen.Pause || page == CaseFileScreen.Ending);
@@ -94,6 +98,7 @@ namespace FabricatedDawn.CaseFile
                 case CaseFileScreen.Ending: BuildEnding(); break;
             }
             HcfScreenInteractions.Wire(screen);
+            SoundScreen(previousScreen);
             Fit();int version=viewVersion;
             root.schedule.Execute(() => { if(version==viewVersion){root.Focus();TryPlayApparition();} });
         }
@@ -124,9 +129,10 @@ namespace FabricatedDawn.CaseFile
         {
             if(apparitionPlaying&&evt.keyCode!=KeyCode.Escape){evt.StopPropagation();return;}
             if (CurrentScreen == CaseFileScreen.Ending) return;
+            if(HasRitualPov&&CurrentScreen==CaseFileScreen.Hud&&evt.keyCode==KeyCode.Tab){evt.StopPropagation();return;}
             if (evt.keyCode == KeyCode.Escape)
             {
-                if (overlay != null && session.ActiveDialogue == null) CloseOverlay();
+                if (overlay != null && session.ActiveDialogue == null) { Sound("examine-close"); CloseOverlay(); }
                 else if (overlay == null && CurrentScreen != CaseFileScreen.MainMenu)
                     Show(CurrentScreen == CaseFileScreen.Hud ? CaseFileScreen.Pause : CaseFileScreen.Hud);
                 evt.StopPropagation(); root.focusController.IgnoreEvent(evt);
@@ -164,14 +170,14 @@ namespace FabricatedDawn.CaseFile
             Menu(3, "HƯỚNG DẪN", () => Message("Cách chơi", content.isStoryDemo ? "Khám phá nhà, nhặt đồ và đọc manh mối. Học đường tới phòng thờ trước khi chơi Vỗ Vai Ma.\n\nTrong đoạn thoát thân, chọn sai đường dẫn tới BAD END. Tới phòng thờ là mốc hoàn thành Màn 2. Demo dự kiến đi hết tám màn, kết thúc thường ở Màn 8.\n\nTAB: túi đồ. ESC: tạm dừng. Có thể tải checkpoint để thử lại. Màn 1: quan sát đồ vật, chọn chìa trong túi để mở tủ. Các tiếng động có phụ đề; một số hình và âm thanh đang được bổ sung." : "Nhấn đồ vật để tương tác. Chọn vật phẩm trong túi rồi nhấn mục tiêu.\n\nTAB: túi đồ. ESC: tạm dừng. Checkpoint lưu toàn bộ tiến độ.\n\nĐây là cảnh thử toolkit, chưa phải Màn 1 chính thức."));
             Menu(4, "VỀ BẢN THỬ", () => Message("Fabricated Dawn", "Giao diện sử dụng Horror GUI Kit – Case File UI Toolkit.\n\nInventory, manh mối, tương tác và checkpoint được nối với hệ thống của Fabricated Dawn. Màn 1 được dựng theo mục 5.2 của tài liệu. Hội thoại triển khai và hình sinh bổ sung đang chờ nhóm duyệt."));
             if (content.contentId.StartsWith("fabricated-dawn-rush-four")) {
-                SetClass("s01-version", "BẢN CHƠI MÀN 1–4 · NHÂN VẬT TẠM · KHÔNG ÂM THANH");
+                SetClass("s01-version", "BẢN CHƠI MÀN 1–4 · NHÂN VẬT TẠM");
                 Menu(4, "VỀ BẢN THỬ", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nBản chơi hiện tại kết thúc ở cuối Màn 4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
                 Menu(3, "CÁCH CHƠI", () => Message("Cách chơi", "Nhấn đồ vật và nhân vật để quan sát hoặc nói chuyện. Chọn vật trong túi rồi nhấn nơi cần dùng.\n\nSổ giữ các lời kể và dấu vết. Khi đối chiếu, chọn những điều đã có chứng cứ. Màn 4: tìm dấu mốc không đổi, đừng chỉ tin số phòng.\n\nTab: túi đồ. Esc: tạm dừng. Bản này chơi liên tục đến hết Màn 4; phần sau tiếp tục được phát triển."));
             }
             if (campaign != null) {
                 SetClass("s01-header__date", "Hà Nội, 2004");
-                SetClass("s01-version", (chapter.number == 0 ? "MỞ ĐẦU" : "CHAPTER " + chapter.number) + " · ĐANG PHÁT TRIỂN");
-                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nHiện đã có phần mở đầu và Chapter 1–4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
+                SetClass("s01-version", (chapter.number == 0 ? "MỞ ĐẦU" : "MÀN " + chapter.number) + " · ĐANG PHÁT TRIỂN");
+                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nHiện đã có phần mở đầu và Màn 1–4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
             }
             Hide("menu-item-05");
         }
@@ -191,6 +197,7 @@ namespace FabricatedDawn.CaseFile
             stage.style.backgroundImage = StyleKeyword.None;
             stage.style.backgroundColor = session.CurrentRoom.placeholderColor;
             var background = SceneBackground();
+            if(BuildRitualPov(stage,background))return;
             if (background != null) stage.style.backgroundImage = new StyleBackground(background);
             AddArtworkCorrection(stage, background);
             var floor = new VisualElement(); floor.AddToClassList("fd-floor"); stage.Add(floor);
@@ -200,14 +207,17 @@ namespace FabricatedDawn.CaseFile
             }
             foreach (var actor in session.CurrentRoom.hotspots)
             {
-                if (actor.apparitionSeconds > 0 || !InView(actor) || !session.IsVisible(actor) || (actor.artwork == null && !actor.stickFigure) || actor.artworkBounds.width <= 0) continue;
-                VisualElement image = actor.stickFigure ? new StickFigureElement(actor.characterTag) : new VisualElement();
+                var artwork = CharacterArtwork(actor);
+                if (actor.apparitionSeconds > 0 || !InView(actor) || !session.IsVisible(actor) || (artwork == null && !actor.stickFigure) || actor.artworkBounds.width <= 0) continue;
+                VisualElement image = artwork == null ? new StickFigureElement(actor.characterTag) : new VisualElement();
+                if (characterLibrary != null && characterLibrary.Find(actor.characterTag) != null) image.name = "fd-character-" + actor.characterTag;
                 image.pickingMode = PickingMode.Ignore;
                 image.AddToClassList("fd-scene-image");
-                if (!actor.stickFigure) image.style.backgroundImage = new StyleBackground(actor.artwork);
-                image.style.left = Length.Percent(actor.artworkBounds.x * 100); image.style.top = Length.Percent(actor.artworkBounds.y * 100);
-                image.style.width = Length.Percent(actor.artworkBounds.width * 100); image.style.height = Length.Percent(actor.artworkBounds.height * 100);
-                stage.Add(image);
+                if (artwork != null) image.style.backgroundImage = new StyleBackground(artwork);
+                var actorBounds=CharacterSceneBounds(actor);
+                image.style.left = Length.Percent(actorBounds.x * 100); image.style.top = Length.Percent(actorBounds.y * 100);
+                image.style.width = Length.Percent(actorBounds.width * 100); image.style.height = Length.Percent(actorBounds.height * 100);
+                stage.Add(image);AddCharacterMotion(image,actor.characterTag);
             }
             foreach (var h in session.CurrentRoom.hotspots)
             {
@@ -222,8 +232,9 @@ namespace FabricatedDawn.CaseFile
                 var local = h; var button = new Button(() => Interact(local.id)) { name = h.id, text = quietTarget ? "" : h.label };
                 if (quietTarget) button.AddToClassList("fd-quiet-hotspot");
                 button.AddToClassList("fd-hotspot"); button.AddToClassList("fd-" + h.visualClass);
-                button.style.left = Length.Percent(h.bounds.x * 100); button.style.top = Length.Percent(h.bounds.y * 100);
-                button.style.width = Length.Percent(h.bounds.width * 100); button.style.height = Length.Percent(h.bounds.height * 100);
+                var hitBounds=CharacterHitBounds(h);
+                button.style.left = Length.Percent(hitBounds.x * 100); button.style.top = Length.Percent(hitBounds.y * 100);
+                button.style.width = Length.Percent(hitBounds.width * 100); button.style.height = Length.Percent(hitBounds.height * 100);
                 var artwork = h.artwork;
                 if (artwork == null && h.kind == InteractionKind.Pickup && h.item != null) artwork = h.item.icon;
                 if (h.artworkBounds.width > 0)
@@ -299,7 +310,7 @@ namespace FabricatedDawn.CaseFile
             foreach (var entry in session.Story.State.inventory)
             {
                 var local = entry; var definition = content.Item(entry.id);
-                var button = Button(row, definition.displayName, () => { session.SelectItem(local.id); Show(CaseFileScreen.Hud); }, "fd-quick");
+                var button = Button(row, definition.displayName, () => { if(session.SelectItem(local.id))Sound("item-select"); Show(CaseFileScreen.Hud); }, "fd-quick");
                 if (definition.icon != null)
                 {
                     button.text = "";
@@ -384,9 +395,12 @@ namespace FabricatedDawn.CaseFile
 
         public void Interact(string id)
         {
-            if (apparitionPlaying || overlay != null || CurrentScreen != CaseFileScreen.Hud) return;
+            if (apparitionPlaying || overlay != null || CurrentScreen != CaseFileScreen.Hud || BlockRitualInput(id)) return;
+            var target=Array.Find(session.CurrentRoom.hotspots,h=>h.id==id);
+            bool alreadyDone=session.Story.State.completedEvents.Contains("interaction:"+id);
             var result = session.Interact(id); feedback = result.message;
             Show(CaseFileScreen.Hud);
+            SoundInteraction(target,result,alreadyDone);
             if (result.checkpoint) Save(false);
             if (session.ActiveDialogue != null) Dialogue();
             else if (result.succeeded && id == "M4_OPEN_DOOR")
@@ -404,12 +418,13 @@ namespace FabricatedDawn.CaseFile
 
         private void TryPlayApparition()
         {
-            if(CurrentScreen!=CaseFileScreen.Hud||overlay!=null||apparitionPlaying||session.ActiveDialogue!=null)return;
+            if(CurrentScreen!=CaseFileScreen.Hud||overlay!=null||apparitionPlaying||session.ActiveDialogue!=null||RitualBlocksApparition)return;
             var target=Array.Find(session.CurrentRoom.hotspots,h=>h.apparitionSeconds>0&&InView(h)&&session.IsVisible(h));
             if(target==null)return;
             // Consume the event through the shared session so saves/revisits cannot replay it.
             var result=session.Interact(target.id);if(!result.succeeded)return;
             feedback=result.message;Show(CaseFileScreen.Hud);
+            SoundInteraction(target,result,false);
             apparitionPlaying=true;int version=viewVersion;
             apparitionLayer=new VisualElement{name="fd-apparition-blocker"};
             apparitionLayer.style.position=Position.Absolute;apparitionLayer.style.left=0;apparitionLayer.style.top=0;
@@ -420,7 +435,11 @@ namespace FabricatedDawn.CaseFile
             clip.style.left=Length.Percent(area.x*100);clip.style.top=Length.Percent(area.y*100);
             clip.style.width=Length.Percent(area.width*100);clip.style.height=Length.Percent(area.height*100);
             apparitionLayer.Add(clip);
-            var shadow=new ShadowFigureElement();shadow.style.position=Position.Absolute;clip.Add(shadow);
+            var ghostArt=ApparitionArtwork(target);
+            VisualElement shadow=ghostArt!=null?new VisualElement():new ShadowFigureElement();
+            shadow.name="fd-apparition-figure";shadow.AddToClassList("fd-scene-image");
+            if(ghostArt!=null)shadow.style.backgroundImage=new StyleBackground(ghostArt);
+            shadow.style.position=Position.Absolute;clip.Add(shadow);
             float started=Time.realtimeSinceStartup;
             Action<float> pose=t=>{
                 shadow.style.opacity=Mathf.Clamp01(Mathf.Min(t/.12f,(1-t)/.18f));
@@ -446,6 +465,7 @@ namespace FabricatedDawn.CaseFile
 
         private void StopApparition()
         {
+            if(apparitionPlaying&&audioPlayer!=null)audioPlayer.StorySource.Stop();
             apparitionAnimation?.Pause();apparitionAnimation=null;
             apparitionLayer?.RemoveFromHierarchy();apparitionLayer=null;apparitionPlaying=false;
         }
@@ -461,7 +481,7 @@ namespace FabricatedDawn.CaseFile
             foreach (var entry in session.Story.State.inventory)
             {
                 var local = entry; var item = content.Item(entry.id);
-                var button = new Button(() => { inspectedItem = local.id; UpdateInventoryDetail(); }) { name = "fd-item-" + entry.id };
+                var button = new Button(() => { inspectedItem = local.id; Sound("item-select"); UpdateInventoryDetail(); }) { name = "fd-item-" + entry.id };
                 button.AddToClassList("s11-cell"); button.AddToClassList("s11-cell--full"); button.AddToClassList("fd-item");
                 var image = new VisualElement(); image.AddToClassList("fd-item-image");
                 if (item.icon != null) image.style.backgroundImage = new StyleBackground(item.icon);
@@ -471,7 +491,7 @@ namespace FabricatedDawn.CaseFile
             if (session.Story.State.inventory.Count == 0) Text(cells, "Túi đang trống.\nVật phẩm nhặt được sẽ xuất hiện ở đây.", "fd-empty");
             if (!session.Story.State.inventory.Exists(x => x.id == inspectedItem))
                 inspectedItem = session.Story.State.inventory.Count > 0 ? session.Story.State.inventory[0].id : null;
-            BindButton("btn-equip", "CHỌN DÙNG", () => { if (inspectedItem != null) session.SelectItem(inspectedItem); Show(CaseFileScreen.Hud); });
+            BindButton("btn-equip", "CHỌN DÙNG", () => { if (inspectedItem != null && session.SelectItem(inspectedItem)) Sound("item-select"); Show(CaseFileScreen.Hud); });
             BindButton("btn-examine", "XEM KỸ", () => { var item = content.Item(inspectedItem); if (item != null) Message(item.displayName, item.purpose); });
             Navigation(true); UpdateInventoryDetail();
         }
@@ -510,7 +530,7 @@ namespace FabricatedDawn.CaseFile
             foreach (var id in visibleClues)
             {
                 var clue = content.Clue(id); if (clue == null) continue;
-                var button = Button(scroll, clue.title, () => JournalPage(clue), "fd-document-button"); button.name = "fd-clue-" + id;
+                var button = Button(scroll, clue.title, () => { Sound("journal-page"); JournalPage(clue); }, "fd-document-button"); button.name = "fd-clue-" + id;
             }
             if (visibleClues.Count == 0)
             {
@@ -566,7 +586,7 @@ namespace FabricatedDawn.CaseFile
             SetClass("s10-elapsed", "Tiến độ đang được giữ nguyên");
             SetClass("s10-note", "Thời gian game đang dừng."); HideClass("s10-hints");
             var values = screen.Query<Label>(className: "s10-meta-value").ToList();
-            string[] text = { session.CurrentRoom.title, campaign != null ? "CHAPTER " + session.CurrentRoom.chapter : "CẢNH THỬ", saves.Exists ? "ĐÃ CÓ CHECKPOINT" : "CHƯA LƯU" };
+            string[] text = { session.CurrentRoom.title, campaign != null ? "MÀN " + session.CurrentRoom.chapter : "CẢNH THỬ", saves.Exists ? "ĐÃ CÓ CHECKPOINT" : "CHƯA LƯU" };
             for (int i = 0; i < values.Count && i < text.Length; i++) { values[i].text = text[i]; Vietnamese(values[i]); }
             var keys = screen.Query<Label>(className: "s10-meta-key").ToList();
             string[] labels = { "VỊ TRÍ", "CHẾ ĐỘ", "CHECKPOINT" };
@@ -577,6 +597,7 @@ namespace FabricatedDawn.CaseFile
             Menu(4, "SỔ MANH MỐI", () => Show(CaseFileScreen.Journal));
             Menu(5, "VỀ MENU CHÍNH", () => Show(CaseFileScreen.MainMenu));
             Navigation(true);
+            if(audioPlayer!=null)Button(screen.Q<VisualElement>(className: "fd-nav"), "Âm thanh", SoundSettings, "fd-nav-button");
             Button(screen.Q<VisualElement>(className: "fd-nav"), "Tải bản dự phòng", () =>
             {
                 try { saves.LoadBackup(session); chapterPreview = false; feedback = "Đã phục hồi checkpoint dự phòng."; Show(CaseFileScreen.Hud); }
@@ -625,13 +646,13 @@ namespace FabricatedDawn.CaseFile
 
         private void Save(bool notify)
         {
-            try { saves.Save(session); if (notify) Message("Checkpoint", "Đã lưu toàn bộ tiến độ."); }
+            try { saves.Save(session); if (notify) Sound("save"); if (notify) Message("Checkpoint", "Đã lưu toàn bộ tiến độ."); }
             catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
             { Message("Chưa lưu được", ex.Message); }
         }
         private bool Load()
         {
-            try { saves.Load(session); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true; }
+            try { saves.Load(session); ResetRitualPov(); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true; }
             catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
             { Message("Chưa tải được", ex.Message); return false; }
         }
@@ -641,6 +662,7 @@ namespace FabricatedDawn.CaseFile
             if (value) { previousTimeScale = Time.timeScale; Time.timeScale = 0; }
             else Time.timeScale = previousTimeScale;
             paused = value;
+            audioPlayer?.SetWorldPaused(value);
         }
         private void Hide(string name) { var e = screen.Q<VisualElement>(name); if (e != null) e.style.display = DisplayStyle.None; }
         private void HideClass(string cls) => screen.Query<VisualElement>(className: cls).ForEach(e => e.style.display = DisplayStyle.None);
@@ -657,14 +679,14 @@ namespace FabricatedDawn.CaseFile
         private Label Text(VisualElement parent, string text, string cls)
         { var l = new Label(text) { pickingMode = PickingMode.Ignore }; l.AddToClassList(cls); Vietnamese(l); parent.Add(l); return l; }
         private Button Button(VisualElement parent, string text, Action action, string cls)
-        { var b = new Button(action) { text = text }; b.AddToClassList(cls); Vietnamese(b); parent.Add(b); return b; }
+        { var b = new Button(() => { SoundButton(text); action(); }) { text = text }; b.AddToClassList(cls); Vietnamese(b); parent.Add(b); return b; }
         private void Menu(int index, string text, Action action)
         {
             var button = screen.Q<Button>("menu-item-" + index.ToString("00"));
             if (button == null) return;
             var label = button.Q<Label>(className: CurrentScreen == CaseFileScreen.MainMenu ? "s01-menu-item__label" : "s10-menu-label");
             if (label != null) { label.text = text; Vietnamese(label); }
-            button.clicked += action;
+            button.clicked += () => { Sound("click"); action(); };
         }
         private void BindButton(string name, string text, Action action)
         {

@@ -1,0 +1,448 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9690d6ee38be88a45a0fd4a09cf5d1be, type: 3}
+  m_Name: CaseFileSounds
+  m_EditorClassIdentifier: FabricatedDawn.CaseFile::FabricatedDawn.CaseFile.CaseFileSoundLibrary
+  cues:
+  - id: click
+    clip: {fileID: 8300000, guid: 1a2cc13771be6f944b5b23e0eb47d5bb, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: back
+    clip: {fileID: 8300000, guid: 5d72aa73061ac004c85e6d6e3a89bd5b, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: reject
+    clip: {fileID: 8300000, guid: edfe4bb4ce61ff94ab80c9b0dd1b8d97, type: 3}
+    gain: 0.45
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: item-select
+    clip: {fileID: 8300000, guid: e2d6b267a70aefd48bbe0b2b499bb2c2, type: 3}
+    gain: 0.45
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: inventory-open
+    clip: {fileID: 8300000, guid: 67f04e9fa1d38ff49905b89516bace3e, type: 3}
+    gain: 0.45
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: inventory-close
+    clip: {fileID: 8300000, guid: 55daed29b83d1ed468841a7cf573bd79, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: journal-open
+    clip: {fileID: 8300000, guid: ef16baab7a20d2345b5f69ce7a114dc8, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: journal-close
+    clip: {fileID: 8300000, guid: 758dec5fc63bd2f4a86baa2cdda989f2, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: journal-page
+    clip: {fileID: 8300000, guid: 60a53d2885c87a04b8a471080cf7510d, type: 3}
+    gain: 0.4
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: examine
+    clip: {fileID: 8300000, guid: ea41416061c77ee4fb1dc9be46ce2687, type: 3}
+    gain: 0.35
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: examine-close
+    clip: {fileID: 8300000, guid: 04901789ef676f94ab9f48d6200560ac, type: 3}
+    gain: 0.3
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: dialogue-open
+    clip: {fileID: 8300000, guid: e95116827dc98924b93acf0e2b9926f3, type: 3}
+    gain: 0.35
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: dialogue-next
+    clip: {fileID: 8300000, guid: 8ed23b9596bfb744c901a16ac2356ac2, type: 3}
+    gain: 0.35
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: save
+    clip: {fileID: 8300000, guid: 5cd66e32a4cf0c24098bf588a9ac31be, type: 3}
+    gain: 0.35
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: new-game
+    clip: {fileID: 8300000, guid: a99346eb7da20ad4fa9adf0923cfc456, type: 3}
+    gain: 0.35
+    bus: 0
+    supernatural: 0
+    maxSeconds: 2
+  - id: pause
+    clip: {fileID: 8300000, guid: 50878d763c2e3a74eac0dda8085ba4d9, type: 3}
+    gain: 0.3
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: resume
+    clip: {fileID: 8300000, guid: a35f8b56f5067fe488407309b54ccf38, type: 3}
+    gain: 0.3
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: ending-bad
+    clip: {fileID: 8300000, guid: 50a9b4dcad976e74cbe3e6800c473ddf, type: 3}
+    gain: 0.55
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: ending-good
+    clip: {fileID: 8300000, guid: 0f7fbaf68c9641847aa3a84b349fe24c, type: 3}
+    gain: 0.45
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: pickup
+    clip: {fileID: 8300000, guid: 7c1b2c0f7973991428f8fa78e906f6b0, type: 3}
+    gain: 0.55
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: invalid-item
+    clip: {fileID: 8300000, guid: 42d67b16782628c4a90ae2be55875868, type: 3}
+    gain: 0.45
+    bus: 0
+    supernatural: 0
+    maxSeconds: 0
+  - id: unlock
+    clip: {fileID: 8300000, guid: 80cf6aa4194a30240b77a8f9e20bf612, type: 3}
+    gain: 0.6
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: cabinet-open
+    clip: {fileID: 8300000, guid: 5a3e61c2da7801e4296b3c40e2576228, type: 3}
+    gain: 0.5
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: cloth
+    clip: {fileID: 8300000, guid: ba0654fda92b8eb4089b335e83cb87fc, type: 3}
+    gain: 0.32
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: books
+    clip: {fileID: 8300000, guid: 0f68ba1af84728c4189f01aca1cb2379, type: 3}
+    gain: 0.45
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: switch
+    clip: {fileID: 8300000, guid: 5cf1f22fb9af6354b9d7c30f2370aac4, type: 3}
+    gain: 0.6
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: door-open
+    clip: {fileID: 8300000, guid: c88a673c6e9c4a34bb5fc656577395b0, type: 3}
+    gain: 0.45
+    bus: 1
+    supernatural: 0
+    maxSeconds: 1.6
+  - id: door-locked
+    clip: {fileID: 8300000, guid: a1cbde87989e38e4094005a3134ca9d9, type: 3}
+    gain: 0.45
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0
+  - id: footsteps
+    clip: {fileID: 8300000, guid: ff3b5ad847b95b74b87d985dde61f45f, type: 3}
+    gain: 0.4
+    bus: 1
+    supernatural: 0
+    maxSeconds: 1
+  - id: stairs
+    clip: {fileID: 8300000, guid: 736725191c5a6854d84dad615f6e294a, type: 3}
+    gain: 0.45
+    bus: 1
+    supernatural: 0
+    maxSeconds: 1.4
+  - id: water
+    clip: {fileID: 8300000, guid: 1da94f5908189ef419f40200502564a8, type: 3}
+    gain: 0.4
+    bus: 1
+    supernatural: 0
+    maxSeconds: 2.5
+  - id: ritual-start
+    clip: {fileID: 8300000, guid: 77ea36d0464486541a6f7a86fd22bbd3, type: 3}
+    gain: 0.5
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: cold-shoulder
+    clip: {fileID: 8300000, guid: 19fe3c56cbd95124591092cb66fed052, type: 3}
+    gain: 0.5
+    bus: 1
+    supernatural: 1
+    maxSeconds: 0
+  - id: cough
+    clip: {fileID: 8300000, guid: 09b7106d4fb45a34a90b0e13801e9867, type: 3}
+    gain: 0.4
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: slippers
+    clip: {fileID: 8300000, guid: 0bdde83fa03af8642ac766cdb591c619, type: 3}
+    gain: 0.35
+    bus: 1
+    supernatural: 1
+    maxSeconds: 2.5
+  - id: knocks
+    clip: {fileID: 8300000, guid: 1dd293c6c68eae142958f42b578b7300, type: 3}
+    gain: 0.4
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: balloon
+    clip: {fileID: 8300000, guid: 2303c8a2b2628f34e9c164f26ec5395c, type: 3}
+    gain: 0.35
+    bus: 1
+    supernatural: 1
+    maxSeconds: 0
+  - id: mirror-flash
+    clip: {fileID: 8300000, guid: f773da89b11cf9d42be0383e35049b83, type: 3}
+    gain: 0.4
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0.7
+  - id: stranger
+    clip: {fileID: 8300000, guid: 3014813bca61e5e46a13ef3841aed218, type: 3}
+    gain: 0.5
+    bus: 2
+    supernatural: 1
+    maxSeconds: 1
+  - id: father-glimpse
+    clip: {fileID: 8300000, guid: 2e3c85ff043484b42b3ce71eb2f4c28f, type: 3}
+    gain: 0.4
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0.75
+  - id: loop-change
+    clip: {fileID: 8300000, guid: 46b283433b2ba7e498cad4e2ef4c5f82, type: 3}
+    gain: 0.45
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: world-change
+    clip: {fileID: 8300000, guid: 25240d65c37d72e4aae994d2321edbd3, type: 3}
+    gain: 0.5
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: side-door
+    clip: {fileID: 8300000, guid: e7f58c46777050c48b725a8da24499dd, type: 3}
+    gain: 0.45
+    bus: 1
+    supernatural: 0
+    maxSeconds: 2
+  - id: protection
+    clip: {fileID: 8300000, guid: 20d1cf81a21ca6941848b80bf7d46c22, type: 3}
+    gain: 0.45
+    bus: 2
+    supernatural: 1
+    maxSeconds: 0
+  - id: shoulder-tap
+    clip: {fileID: 8300000, guid: 19fe3c56cbd95124591092cb66fed052, type: 3}
+    gain: 0.32
+    bus: 1
+    supernatural: 0
+    maxSeconds: 0.28
+  bindings:
+  - hotspotId: M1_DAY_CABINET_USE
+    cue: unlock
+    followUp: cabinet-open
+    followUpDelay: 0.45
+    firstTimeOnly: 0
+  - hotspotId: M1_CABINET_USE
+    cue: unlock
+    followUp: cabinet-open
+    followUpDelay: 0.45
+    firstTimeOnly: 0
+  - hotspotId: M4_UNLOCK
+    cue: unlock
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_DAY_PACK
+    cue: books
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_DAY_PUT_CLOTHES
+    cue: cloth
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_DAY_WASH
+    cue: water
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_DAY_WC1_TAP
+    cue: water
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_WASH
+    cue: water
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_WC1_TAP
+    cue: water
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_NIGHT_WASH
+    cue: water
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_SOUND
+    cue: cough
+    followUp: slippers
+    followUpDelay: 2.3
+    firstTimeOnly: 1
+  - hotspotId: M1_NIGHT_NOISE
+    cue: slippers
+    followUp: knocks
+    followUpDelay: 1.8
+    firstTimeOnly: 1
+  - hotspotId: M1_FLOAT
+    cue: balloon
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 1
+  - hotspotId: M1_MIRROR
+    cue: mirror-flash
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 1
+  - hotspotId: RUSH_STRANGER
+    cue: stranger
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 1
+  - hotspotId: M4_FATHER_GLIMPSE
+    cue: father-glimpse
+    followUp: cough
+    followUpDelay: 0.5
+    firstTimeOnly: 1
+  - hotspotId: DEMO_GAME_BEGIN
+    cue: ritual-start
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 1
+  - hotspotId: DEMO_CORNER_HOTSPOT_1
+    cue: shoulder-tap
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: DEMO_CORNER_HOTSPOT_2
+    cue: shoulder-tap
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: DEMO_CORNER_HOTSPOT_3
+    cue: shoulder-tap
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: DEMO_CORNER_HOTSPOT_4
+    cue: cold-shoulder
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 1
+  - hotspotId: M4_STAIRS_A
+    cue: stairs
+    followUp: loop-change
+    followUpDelay: 0.5
+    firstTimeOnly: 1
+  - hotspotId: M4_STAIRS_B
+    cue: stairs
+    followUp: loop-change
+    followUpDelay: 0.5
+    firstTimeOnly: 1
+  - hotspotId: M4_WRONG_A
+    cue: door-open
+    followUp: loop-change
+    followUpDelay: 0.6
+    firstTimeOnly: 1
+  - hotspotId: M4_WRONG_B
+    cue: door-open
+    followUp: loop-change
+    followUpDelay: 0.6
+    firstTimeOnly: 1
+  - hotspotId: M4_OPEN_DOOR
+    cue: side-door
+    followUp: world-change
+    followUpDelay: 0.25
+    firstTimeOnly: 1
+  - hotspotId: M1_DAY_HALL_WC
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_HALL_WC
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_NIGHT_TO_WC
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_DAY_HALL_SHRINE
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M1_HALL_SHRINE
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  - hotspotId: M4_TO_HIDDEN
+    cue: door-open
+    followUp: 
+    followUpDelay: 0
+    firstTimeOnly: 0
+  fanLoop: {fileID: 8300000, guid: 475f6931f986e1147bd61b37d25afd97, type: 3}
+  streetLoop: {fileID: 8300000, guid: 3e3aef79f969543469a822cd3c5a28a5, type: 3}
