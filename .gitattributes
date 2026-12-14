@@ -1,0 +1,20 @@
+# Keep raw Unity importer metadata stable for docs/ART_LOCK.json.
+/Game/Assets/FabricatedDawn/Art/RushFour/alley.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/bathroom.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/bedroom-clothes-stored.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/bedroom-open.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/bedroom-tidy.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/bedroom.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/family-photo-obscured.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/hall-past.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/hall-reverse-past.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/hall-reverse.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/hall.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/hidden-room.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-locked.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-unlocked.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/kitchen.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/living-past.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/living.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/shrine.png.meta -text
+/Game/Assets/FabricatedDawn/Art/RushFour/yard.png.meta -text
