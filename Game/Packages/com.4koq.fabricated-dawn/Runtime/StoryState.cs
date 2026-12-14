@@ -44,6 +44,7 @@ namespace FabricatedDawn
         public List<string> pendingHorrorEvents = new List<string>();
         public EncounterCheckpoint encounterCheckpoint;
         public WoodBoxCheckpoint woodBox;
+        public List<LockPickCheckpoint> lockPicks = new List<LockPickCheckpoint>();
     }
 
     public static class CheckpointCodec

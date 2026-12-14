@@ -19,14 +19,14 @@ Nguồn chữ đặt tại [InvestigationDocuments.json](../Game/Assets/Fabricat
 | Sổ ghi bệnh | 216 | Tám lần đo qua hai ngày, giờ, nhiệt độ, tình trạng thuốc và ô đi khám bỏ trống |
 | Mẩu giấy kẹp bìa | 55 | Tờ lịch và số tập ở chỗ người mẹ để lại |
 | Mặt bạc vỉ thuốc | 64 | Tên, hàm lượng còn đọc được, ngày viết chì, phần cấp thuốc và lượng dùng bị mất |
-| Giấy lót hộp | 41 | Góc giấy cộm và dấu chìa |
+| Giấy lót hộp | 46 | Góc giấy cộm và kẹp tóc thép |
 | Lời bà nội | 106 | Lời kể sáng 18/9 và câu riêng về chiếc ghế |
 | Phiếu hẹn | 76 | Tên bé, tuổi, ngày giờ, bác sĩ, dặn lúc hẹn, ô xác nhận |
 | Sổ tiếp nhận | 75 | Lượt đến, ô chữ ký, đơn thuốc và biên lai |
 | Thư người chồng | 193 | Điện thoại bàn, đầu VCD, tờ hẹn và chiếc chìa; ngày và chữ ký |
 | Thư người mẹ | 193 | Hai vợ chồng nói về sổ y bạ, bát men thỏ và chuyện trong ngõ; ngày và chữ ký |
 | Dòng ghi bên thư | 40 | Dấu sử dụng của hộp gỗ và chỗ cất tờ rời |
-| Tờ ghi ly hôn | 115 | Giấy tờ nhà, tiền tháng, cuộc hẹn và cách người chồng tránh nhắc tới con |
+| Tờ ghi ly hôn | 113 | Giấy tờ nhà, tiền tháng, cuộc hẹn và cách người chồng tránh nhắc tới con |
 | Bản chép cassette | 247 | Kịch bản 1 phút 40 giây, chia hai trang, có tiếng ho, mô-tơ và quãng ngắt |
 | Tờ rời ở căn phòng | 79 | Lá thư và chiếc ghế để người chơi tự xếp các cảnh |
 | Trang Nam ghi | 92 | Nhật ký nguồn đã xem, giữ riêng giấy thật và ghi chép từ căn nhà |

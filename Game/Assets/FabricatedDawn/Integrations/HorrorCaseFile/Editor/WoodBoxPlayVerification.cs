@@ -179,7 +179,7 @@ namespace FabricatedDawn.CaseFile.Editor
             Submit(root, Box);
         }
 
-        private static void Click(VisualElement root, string id)
+        internal static void Click(VisualElement root, string id)
         {
             var element = Target(root, id, new Vector2(.50f, .50f), out var point);
             Down(element, point);
@@ -187,15 +187,20 @@ namespace FabricatedDawn.CaseFile.Editor
         }
 
         private static void Drag(VisualElement root, string id, Vector2 anchor, Vector2 delta)
+            => Drag(root, "fd-box-work", id, anchor, delta);
+
+        internal static void Drag(VisualElement root, string spaceId, string id, Vector2 anchor, Vector2 delta,
+            Action inspect = null)
         {
             var element = Target(root, id, anchor, out var point);
-            var work = root.Q("fd-box-work");
+            var work = root.Q(spaceId);
             var end = point + work.LocalToWorld(delta) - work.LocalToWorld(Vector2.zero);
             Down(element, point);
             using var move = PointerMoveEvent.GetPooled(new Event { type = EventType.MouseDrag, mousePosition = end, button = 0 });
             move.target = element;
             element.SendEvent(move);
-            Up(element, end);
+            try { inspect?.Invoke(); }
+            finally { Up(element, end); }
         }
 
         private static VisualElement Target(VisualElement root, string id, Vector2 anchor, out Vector2 point)

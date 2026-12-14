@@ -42,3 +42,9 @@ Dùng **Tools → Fabricated Dawn → Game → Kiểm tra Màn 7 trong Play** đ
 Xem [báo cáo kiểm thử Màn 7](CHAPTER07_QA.md) để đối chiếu các ca nghiệm thu.
 
 Trong bản thử ngày 14/12/2026, mốc cuối Màn 7 có nút **Tiếp tục sang Màn 8**. Lối này mở scene Chapter08 trong Editor và dùng lại checkpoint đang chơi. Xem [hướng dẫn và điều kiện Good Ending của Màn 8](CHAPTER08.md).
+
+## Chơi thử ổ khóa tủ giấy P7.2
+
+Tìm kẹp tóc dưới giấy lót hộp thiếc ở bếp, sau đó bấm ổ khóa tủ giấy. Kéo cán đồng để giữ lực. Kéo trực tiếp từng chốt và thả khi thấy vành chốt sáng khớp vạch ngang. Chốt kẹt hoặc nhấc quá sẽ rơi về, còn các chốt đã đặt giữ nguyên. Quay lại cảnh sẽ lưu các chốt đã đặt. Khi mở lại, kéo cán để giữ lực một lần nữa.
+
+Tủ mở ra xấp hồ sơ đã có. Cue đèn và ngăn kéo chỉ bắt đầu khi rời màn cận. Dùng **Tools → Fabricated Dawn → Game → Kiểm tra ổ khóa P7.2 trong Play** để chạy bộ kiểm tra có checkpoint cách ly.

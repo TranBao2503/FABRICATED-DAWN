@@ -51,7 +51,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `H7_FEVER_CHILD` | Nhi | Đóng sổ bệnh sau khi xem ô ngày bị đồ lại | Quạt tắt, tiếng ho, lộ nét sáp | `ho-nhe-cua-be`, tranh `fd-006` | Play xuyên màn |
 | `H7_WRAPPER_QUIET` | Nhi | Đóng phần kiểm tra nhãn vỉ thuốc | Côn trùng im, tiếng cọ sáp | `vong_nhi_ve_but_sap` | Play riêng |
-| `H7_ARCHIVE_DRAWER` | Chồng | Mở khóa ngăn hồ sơ bằng chìa đã đối chiếu | Đèn đổi, ho khan, ngăn dưới hé để tới cassette | `den_tuyp_chap_chon`, `vong_nam_ho_khan`, `drawer-ajar.png` | Play xuyên màn |
+| `H7_ARCHIVE_DRAWER` | Chồng | Đặt đủ bốn chốt rồi đóng màn cạy khóa tủ giấy | Đèn đổi, ho khan, ngăn dưới hé để tới cassette | `den_tuyp_chap_chon`, `vong_nam_ho_khan`, `drawer-ajar.png` | Play xuyên màn |
 | `H7_WRONG_INFERENCE` | Vợ | Đóng bảng suy luận sau khi trả lời sai, trước lúc suy luận đúng | Dép kéo qua cửa và lời hướng xem lại cột tiếp nhận | `dep-lua-nhip` | Play riêng |
 | `H7_FEVER_VERDICT` | Vợ | Nộp kết luận đúng với trích dẫn y tế | Ngắt điện ù, cắt sang nhang gãy | `broken-incense.png`, nền phòng thờ gốc | Play xuyên màn |
 | `H7_RETURN_PHOTO` | Vợ | Quay lại phòng khách sau kết luận đúng | Ru sau kính, bóng trong kính, ảnh được chuyển từ chỗ cũ | `vong_vo_tieng_ru_xa`, `fd-067`, `fd-005` | Play riêng |

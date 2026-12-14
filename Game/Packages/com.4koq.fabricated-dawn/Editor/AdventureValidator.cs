@@ -92,6 +92,7 @@ namespace FabricatedDawn.Editor
                         (h.minigame == null || h.minigame.roomId != room.id || h.minigame.hotspotId != h.id ||
                          string.IsNullOrWhiteSpace(h.minigame.puzzleId) || h.minigame.puzzleId != h.solvesPuzzle))
                         errors.Add("Unbound minigame hotspot: " + h.id);
+                    if (h.minigame is LockPickDefinition cabinet) ValidateLockPick(content, h, cabinet, errors);
                     if (h.kind == InteractionKind.EvidencePuzzle) ValidateEvidencePuzzle(content, h, errors);
                     if (h.kind == InteractionKind.Talk && content.Dialogue(h.dialogueId) == null) errors.Add("Unknown dialogue: " + h.id);
                     if (h.kind == InteractionKind.Travel && content.Room(h.destinationRoom) == null) errors.Add("Unknown destination: " + h.id);
@@ -172,6 +173,46 @@ namespace FabricatedDawn.Editor
 
             static bool InsideSurface(Rect bounds) => bounds.width > 0 && bounds.height > 0 &&
                 bounds.xMin >= 0 && bounds.yMin >= 0 && bounds.xMax <= 1 && bounds.yMax <= 1;
+        }
+
+        private static void ValidateLockPick(AdventureDefinition content, AdventureHotspot hotspot,
+            LockPickDefinition cabinet, List<string> errors)
+        {
+            if (hotspot.kind != InteractionKind.Minigame || hotspot.item == null || !content.items.Contains(hotspot.item) ||
+                cabinet.housing == null || cabinet.pin == null || cabinet.spring == null || cabinet.lever == null || cabinet.pick == null ||
+                cabinet.leverCue == null || cabinet.seatCue == null || cabinet.slipCue == null || cabinet.openCue == null ||
+                cabinet.hints?.Length != 3 || cabinet.hints.Any(string.IsNullOrWhiteSpace))
+                errors.Add("Missing lock pick tool, artwork, cues or hints: " + hotspot.id);
+            var pins = cabinet.pins;
+            if (pins == null || pins.Length < 4 || pins.Length > 5 || !Finite(cabinet.tolerance) ||
+                cabinet.tolerance < .035f || cabinet.tolerance > .16f ||
+                !Finite(cabinet.seam) || cabinet.seam < .35f || cabinet.seam > .65f ||
+                !Finite(cabinet.leverPivot.x) || !Finite(cabinet.leverPivot.y) ||
+                cabinet.leverPivot.x < 0 || cabinet.leverPivot.x > 1 || cabinet.leverPivot.y < 0 || cabinet.leverPivot.y > 1)
+            {
+                errors.Add("Invalid lock pick layout: " + hotspot.id);
+                return;
+            }
+            for (int i = 0; i < pins.Length; i++)
+            {
+                var pin = pins[i];
+                if (pin == null || !Finite(pin.lane) || pin.lane < .1f || pin.lane > .9f ||
+                    !Finite(pin.seat) || pin.seat < .26f || pin.seat > .79f ||
+                    pin.afterPin < -1 || pin.afterPin >= pins.Length ||
+                    (i > 0 && pin.lane - pins[i - 1].lane < .085f))
+                {
+                    errors.Add("Invalid lock pick pin: " + hotspot.id + " / " + i);
+                    return;
+                }
+            }
+            for (int i = 0; i < pins.Length; i++)
+            {
+                int cursor = i;
+                for (int count = 0; count < pins.Length && cursor >= 0; count++) cursor = pins[cursor].afterPin;
+                if (cursor < 0) continue;
+                errors.Add("Cyclic lock pick dependency: " + hotspot.id);
+                return;
+            }
         }
 
         private static void ValidateInvestigationDocuments(AdventureDefinition content, List<string> errors)

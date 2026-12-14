@@ -1809,7 +1809,7 @@ MonoBehaviour:
       encounterAction: 0
       opensDestination: 0
     - id: M7_TAKE_KEY
-      label: "Nh\u1EB7t ch\xECa kh\xF3a"
+      label: "Nh\u1EB7t k\u1EB9p t\xF3c"
       kind: 1
       bounds:
         serializedVersion: 2
@@ -1818,13 +1818,13 @@ MonoBehaviour:
         width: 0.047
         height: 0.06
       visualClass: investigation-target
-      artwork: {fileID: 21300000, guid: 86dba4b3f03a4a8882634ab7053e34c1, type: 3}
+      artwork: {fileID: 21300000, guid: 242f68c636b705f45915920d27fa88ae, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.391
-        y: 0.465
-        width: 0.03
-        height: 0.035
+        x: 0.392
+        y: 0.467
+        width: 0.039
+        height: 0.024
       contactShadow: 1
       artworkRotation: 32
       artworkDepth: 0
@@ -1877,7 +1877,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Ch\xECa nh\u1ECF, c\xF3 hai v\u1EA1ch."
+      response: "K\u1EB9p t\xF3c b\u1EB1ng th\xE9p, m\u1EAFc d\u01B0\u1EDBi l\u1EDBp gi\u1EA5y."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 1
@@ -2100,7 +2100,7 @@ MonoBehaviour:
       opensDestination: 0
     - id: M7_ARCHIVE_LOCK
       label: "\u1ED4 kh\xF3a t\u1EE7 gi\u1EA5y"
-      kind: 2
+      kind: 11
       bounds:
         serializedVersion: 2
         x: 0.284
@@ -2161,14 +2161,15 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
-      cue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}
+      minigame: {fileID: 11400000, guid: a75420bc899d9b0438c92676aa39c5d5, type: 2}
+      cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_ARCHIVE_UNLOCKED
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "M\u1EDF \u0111\u01B0\u1EE3c r\u1ED3i. Trong t\u1EE7 c\xF3 gi\u1EA5y."
-      lockedResponse: "\u1ED4 n\xE0y v\u1EABn kh\xF3a."
+      response: "T\u1EE7 gi\u1EA5y v\u1EEBa m\u1EDF."
+      lockedResponse: "Khe h\u1EB9p qu\xE1. Ph\u1EA3i t\xECm m\u1ED9t mi\u1EBFng th\xE9p m\u1EA3nh."
       checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
@@ -4609,7 +4610,7 @@ MonoBehaviour:
     body: "Ng\xE0y 18/9/04 vi\u1EBFt ch\xEC \u0111\xE8 l\xEAn v\u1EC7t keo. Ph\u1EA7n ghi n\u01A1i c\u1EA5p v\xE0 l\u01B0\u1EE3ng m\u1ED7i l\u1EA7n \u0111\xE3 b\u1ECB c\u1EAFt."
   - id: M7_MED_KEY_SPOT
     title: "H\u1ED9p thi\u1EBFc \xB7 d\u01B0\u1EDBi l\u1EDBp l\xF3t"
-    body: "C\xF3 ch\xECa nh\u1ECF d\u01B0\u1EDBi g\xF3c gi\u1EA5y l\xF3t. \u0110\u1EA7u ch\xECa c\xF3 hai v\u1EA1ch s\xE1t nhau."
+    body: "D\u01B0\u1EDBi g\xF3c gi\u1EA5y l\xF3t c\xF3 k\u1EB9p t\xF3c th\xE9p. M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n, \u0111\u1EA7u kia tr\xF3c s\u01A1n."
   - id: M7_HOSPITAL_ACCOUNT
     title: "L\u1EDDi b\xE0 \xB7 s\xE1ng m\u01B0\u1EDDi t\xE1m"
     body: "\u201CT\xF4i \u0111\u01B0a ch\xE1u v\xE0o vi\u1EC7n r\u1ED3i ch\u1EE9. B\xE1c s\u0129 kh\xE1m, ng\u01B0\u1EDDi ta c\u1EA5p thu\u1ED1c \u0111\xE0ng ho\xE0ng.\u201D B\xE0 nh\u1EAFc s\xE1ng 18/9."

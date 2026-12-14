@@ -294,6 +294,10 @@ namespace FabricatedDawn
 
         private InteractionResult OpenMinigame(AdventureHotspot hotspot, MinigameDefinition definition)
         {
+            if (hotspot.item != null &&
+                ((!string.IsNullOrEmpty(SelectedItemId) && SelectedItemId != hotspot.item.id) ||
+                 !Story.TryUseItem(hotspot.item.id, true, false)))
+                return Fail(Locked(hotspot, "Cần dụng cụ phù hợp để mở khóa."));
             var minigame = definition?.Create(this);
             return minigame != null && minigame.Open(hotspot)
                 ? new InteractionResult { succeeded = true, message = hotspot.label, minigame = minigame }
@@ -418,6 +422,17 @@ namespace FabricatedDawn
             foreach (var clue in state.clues)
                 if (Content.Clue(clue) == null) throw new ArgumentException("Unknown clue in save: " + clue);
             ValidateWoodBox(state);
+            if (state.lockPicks == null) return;
+            var savedIds = new System.Collections.Generic.HashSet<string>(StringComparer.Ordinal);
+            foreach (var saved in state.lockPicks)
+            {
+                if (string.IsNullOrWhiteSpace(saved?.puzzleId) || !savedIds.Add(saved.puzzleId))
+                    throw new ArgumentException("Mã khóa trong điểm lưu bị thiếu hoặc trùng.");
+                var definition = Content.rooms.SelectMany(room => room.hotspots)
+                    .Select(hotspot => hotspot.minigame).OfType<LockPickDefinition>()
+                    .FirstOrDefault(puzzle => puzzle.puzzleId == saved.puzzleId);
+                LockPickMinigame.ValidateCheckpoint(definition, saved, state.solvedPuzzles.Contains(saved.puzzleId));
+            }
         }
 
         private static InteractionResult Fail(string message) => new InteractionResult { message = message };

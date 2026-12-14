@@ -6,16 +6,16 @@ Phiên bản lời nhiệm vụ, tài liệu đầy đủ, đạo cụ và nghi�
 
 | Khu vực theo mặt bằng | Dấu hiệu dẫn đường | Phụ thuộc và kết quả |
 | --- | --- | --- |
-| Góc chăm bé, tầng 2 | Sổ ghi ở bàn nhỏ, vài trang có mép gấp | Lật sổ và ghi nhiệt độ cùng số tập hồ sơ. Bút chì trên bàn dùng lại để tua băng. |
-| Bếp, qua phòng khách | Hộp thiếc cạnh chỗ rửa, lớp lót nhô lên | Kiểm mặt sau vỉ và lớp lót. Ghi vết mất nhãn. Nhấc chìa rồi đem đến ổ tủ giấy. |
-| Bàn giấy, cửa đối diện góc chăm bé | Dấu giũa khớp chìa. Các tập đánh số giống kiểu ghi ngoài sổ | Dùng đúng chìa, tra số tập đã ghi rồi mới đọc được trang tiếp nhận. |
+| Góc chăm bé, tầng 2 | Hộp gỗ trên tủ, mẩu ghi cách mở ở phòng bàn giấy | Xoay hộp, giải các thanh trượt rồi mở nắp. Đọc sổ bên trong để ghi nhiệt độ và số tập hồ sơ. Bút chì trên bàn dùng để tua băng. |
+| Bếp, qua phòng khách | Hộp thiếc cạnh chỗ rửa, lớp lót nhô lên | Kiểm mặt sau vỉ và lớp lót. Ghi vết mất nhãn và nhặt kẹp tóc thép dưới giấy. |
+| Bàn giấy, cửa đối diện góc chăm bé | Ổ tủ giấy và các tập mang số như trong sổ | Dùng kẹp tóc và cán giữ trong màn cạy khóa. Khi tủ mở, tra số tập đã ghi để tìm trang tiếp nhận. |
 | Phòng khách, tầng 1 | Sổ lời kể tách khỏi hồ sơ. Máy cassette ở bàn thấp | Đặt lời bà, dòng tiếp nhận và vỉ thuốc cạnh nhau rồi chọn một trong ba cách giải thích. Sau mâu thuẫn có cue từ phía bàn giấy. |
 | Bàn giấy → máy cassette → bàn giấy | Vỏ băng mắc sau tập giấy, phong bì có nếp gấp | Lấy băng, giữ lại khi chọn nhầm công cụ, dùng bút chì tua rồi lắp đúng vào máy. Xem hết bản chép. Đối chiếu câu trên băng với thư chưa gửi và ghi chép ly hôn. |
 | Phòng ký ức và hốc tủ | Dấu cọ trên cạnh bàn và mấu gỗ ở cạnh hốc | Ghép trình tự từ các nguồn độc lập. Ký ức xuất hiện sau khi ghép đúng. Dùng mép ray đã kiểm tra và hướng thao tác ghi ở nếp thư để mở hốc; lấy dao, thử tác dụng rồi tới cửa nâu. |
 
 Tuyến chính: **sổ + vỉ + lời kể + giấy tiếp nhận → mâu thuẫn → băng đã sửa + thư + ghi chép ly hôn → vai trò người chồng → dấu vết + thư → trình tự → ký ức + dấu ray + nếp thư → dao → Màn 8.** Hành lang nối các cửa và cầu thang, cho phép quay lại theo cùng lối.
 
-Xem đạo cụ chỉ mở khung kiểm tra. Trong khung có mặt hoặc phần cần xem. Chọn chi tiết để đọc, rồi tự ghi vào sổ. Ghi nguồn dùng lại hệ manh mối hiện có. Nhặt chìa, bút và băng dùng hệ túi đồ. Bảng suy luận nhận cả giả thuyết và nguồn tương ứng với từng câu hỏi. Sổ giữ lời kể và quan sát, kết luận chỉ xuất hiện sau khi nộp đúng. Hướng dẫn đầu màn chỉ tới dấu môi trường. Phản hồi sai chỉ ra câu hỏi còn thiếu căn cứ.
+Xem đạo cụ mở khung kiểm tra hoặc minigame tùy vật. Chọn chi tiết để đọc, rồi tự ghi vào sổ. Ghi nguồn dùng lại hệ manh mối hiện có. Kẹp tóc, bút và băng vào túi đồ khi nhặt. Bảng suy luận nhận cả giả thuyết và nguồn tương ứng với từng câu hỏi. Sổ giữ lời kể và quan sát. Kết luận xuất hiện sau khi nộp đúng. Hướng dẫn đầu màn chỉ tới dấu môi trường. Phản hồi sai chỉ ra câu hỏi còn thiếu căn cứ.
 
 ## Màn 8
 
@@ -36,7 +36,7 @@ Chạy lần đầu để đo từng chặng, ghi thời điểm người chơi 
 
 Mở project `Game/`. Trong Unity chọn **Tools → Fabricated Dawn → Game → Mở Màn 7 (bản thử)**, bấm **Play → Bắt đầu** để vào tuyến mới. Nút **Kiểm tra tích hợp Màn 7–8 và Good Ending** chạy từ góc chăm bé tới kết thúc với checkpoint cách ly. Hai scene dùng `Preview.asset` và vẫn chạy theo tuyến Editor của branch.
 
-- Đạo cụ gắn trong scene, túi và khung kiểm tra lấy từ Vault. Có sổ, chìa, hộp thiếc, vỉ thuốc, hồ sơ, phong bì, vỏ băng, máy phát, bút chì, dao, khung ảnh, thỏ và bát. Các nền gốc dùng lại từ RushFour. Trạng thái mở tủ dùng đúng ảnh cùng góc đã có.
+- Các đạo cụ dùng lại từ Vault gồm sổ, hộp thiếc, vỉ thuốc, hồ sơ, phong bì, vỏ băng, máy phát, bút chì, dao, khung ảnh, thỏ và bát. P7.2 bổ sung năm hình 2D trong [LockPickArt](../Game/Assets/FabricatedDawn/Chapters/Chapter07/LockPickArt) gồm thân ổ khóa, chốt, lò xo, cán đồng và kẹp tóc. Kẹp tóc dùng chung hình trong cảnh, túi và minigame. Trạng thái mở tủ dùng lại ảnh hiện có cùng góc.
 - Sổ manh mối dùng ảnh `Nhân vật chính.webp` trong ZIP nhân vật, chuyển định dạng sang PNG để import. Các chân dung còn lại và ảnh mẫu ma trong ZIP được đối chiếu với bộ nhân vật hiện có. Vong mẹ dùng `fd-067` từ Vault. Bóng người chồng và cảnh mẹ dắt bé dựa vào ảnh gia đình `fd-005`, thêm tham chiếu vong nam `fd-073` cho bóng người chồng.
 - Các cue WAV đều trích từ thư mục `new` trong ZIP âm thanh. Máy cassette dùng tiếng tua, bấm và nhiễu trong file cung cấp, lời trên băng hiện bằng bản chép. Cue phát theo thao tác hoặc đổi trạng thái. Logic nghe tiếng và tìm nguồn của người mẹ chạy theo hành động, độc lập với âm lượng.
 - Các câu chữ đồ vật, số tập 24, nếp thư, cách mở chốt và dấu neo là dữ liệu kịch bản trong asset chapter. Nghĩa của các mốc truyện vẫn lấy từ *BTL Game Nhóm 1* mục 4.1, 5.8.2–5.8.5 và 5.9. Đầu vào thực nhận từ Màn 5–6 vẫn cần nối vào campaign sau này.
@@ -80,7 +80,7 @@ Use case: illustration-story. Separate transparent PNG game effect layer of thre
 | Ca | Kết quả trong Play |
 | --- | --- |
 | Phát hiện và ghi chứng cứ | Mở sổ, phóng to và đọc riêng từng chi tiết. Đọc chưa cấp clue. Ghi nguồn làm nó xuất hiện trong sổ. Sổ chỉ hiện kết luận sau khi giải đúng. |
-| Tiếp cận hồ sơ | Chìa chỉ xuất hiện sau khi xem lớp lót trong bếp. Dùng bút chì ở ổ khóa bị từ chối. Chìa đúng mở được tủ; tập sai không mở được tờ tiếp nhận. |
+| Tiếp cận hồ sơ | Kẹp tóc xuất hiện sau khi xem lớp lót trong bếp. Bút chì bị từ chối. Kéo cán để giữ lực rồi nhấc các chốt tới vạch ngang. Chốt bị kẹt hoặc nhấc quá thì hạ về chỗ cũ. Tải checkpoint giữ các chốt đã đặt. Tập sai vẫn không mở được tờ tiếp nhận. |
 | Đối chiếu cơn sốt | Ba giả thuyết đều hiện. Nộp giả thuyết riêng chưa đủ. Đúng giả thuyết nhưng gắn sai nguồn bị từ chối và giữ nguyên checkpoint. |
 | Băng và thư | Chưa lắp băng thì chưa phát. Chọn nhầm vật không sửa được. Đọc hết bản chép mới có nguồn để đối chiếu sự bao che. |
 | Trình tự và hốc | Trình tự sai và thao tác chốt đảo thứ tự đều bị từ chối. Qua đúng mới nhặt được dao. Dùng dao, đi sai lối, tải lại và qua ngưỡng với dao còn trong túi. |

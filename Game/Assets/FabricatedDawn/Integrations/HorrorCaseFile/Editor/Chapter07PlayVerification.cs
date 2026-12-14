@@ -17,6 +17,7 @@ namespace FabricatedDawn.CaseFile.Editor
         private const string Running = "FabricatedDawn.Chapter07PlayVerification";
         private const string Integrated = Running + ".Integrated";
         private const string WoodBoxOnly = Running + ".WoodBoxOnly";
+        private const string LockPickOnly = Running + ".LockPickOnly";
         private const int ChasePhase = 8;
         private static string directory;
         private static VerificationReport report;
@@ -24,6 +25,7 @@ namespace FabricatedDawn.CaseFile.Editor
         private static double deadline, next;
         private static bool interruptedWarning;
         private static IEnumerator woodBoxTour;
+        private static IEnumerator lockPickTour;
 
         static Chapter07PlayVerification() => EditorApplication.playModeStateChanged += OnPlay;
 
@@ -39,11 +41,15 @@ namespace FabricatedDawn.CaseFile.Editor
         [MenuItem("Tools/Fabricated Dawn/Game/Kiểm tra hộp gỗ P7.1 trong Play")]
         public static void RunWoodBox() => Start(false, true);
 
-        private static void Start(bool integrated, bool woodBoxOnly = false)
+        [MenuItem("Tools/Fabricated Dawn/Game/Kiểm tra ổ khóa P7.2 trong Play")]
+        public static void RunLockPick() => Start(false, lockPickOnly: true);
+
+        private static void Start(bool integrated, bool woodBoxOnly = false, bool lockPickOnly = false)
         {
             if (!OpenPreview()) return;
             SessionState.SetBool(Integrated, integrated);
             SessionState.SetBool(WoodBoxOnly, woodBoxOnly);
+            SessionState.SetBool(LockPickOnly, lockPickOnly);
             SessionState.SetBool(Running, true);
             EditorApplication.isPlaying = true;
         }
@@ -60,13 +66,15 @@ namespace FabricatedDawn.CaseFile.Editor
         {
             if (state == PlayModeStateChange.EnteredPlayMode && SessionState.GetBool(Running, false))
             {
-                string suite = SessionState.GetBool(WoodBoxOnly, false) ? "FabricatedDawn-WoodBoxPlay" :
+                string suite = SessionState.GetBool(LockPickOnly, false) ? "FabricatedDawn-LockPickPlay" :
+                    SessionState.GetBool(WoodBoxOnly, false) ? "FabricatedDawn-WoodBoxPlay" :
                     SessionState.GetBool(Integrated, false) ? "FabricatedDawn-Chapter07-08Integration" : "FabricatedDawn-Chapter07Play";
                 directory = Path.Combine(Path.GetTempPath(), suite, Guid.NewGuid().ToString("N"));
                 Directory.CreateDirectory(directory);
                 report = new VerificationReport { unityVersion = Application.unityVersion };
                 phase = 0;
                 woodBoxTour = null;
+                lockPickTour = null;
                 interruptedWarning = false;
                 deadline = EditorApplication.timeSinceStartup + 90;
                 next = 0;
@@ -77,6 +85,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 SessionState.SetBool(Running, false);
                 SessionState.SetBool(Integrated, false);
                 SessionState.SetBool(WoodBoxOnly, false);
+                SessionState.SetBool(LockPickOnly, false);
                 EditorApplication.update -= Tick;
             }
         }
@@ -129,7 +138,8 @@ namespace FabricatedDawn.CaseFile.Editor
                             ui.Session.Story.State.choices.Count == 0 &&
                             ui.Session.Story.State.inventory.Count == 0 &&
                             ui.Session.Story.State.clues.Count == 0, "Preview synthesized prior chapter progress.");
-                        if (!SessionState.GetBool(WoodBoxOnly, false)) SilenceAndReduce(ui, root);
+                        if (!SessionState.GetBool(WoodBoxOnly, false) && !SessionState.GetBool(LockPickOnly, false))
+                            SilenceAndReduce(ui, root);
                         Pass("Standalone entry is PastEnclosed with a broken sanctuary and no imported M5/M6 choices or items.");
                         woodBoxTour = WoodBoxPlayVerification.Tour(ui, root, Pass);
                         break;
@@ -196,7 +206,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Examine(root, "M7_ACCOUNT", "M7_HOSPITAL_ACCOUNT");
                         Click(root, "M7_LIVING_KITCHEN");
                         Require(session.CurrentRoom.id == "M7_KITCHEN" && root.Q<Button>("M7_TAKE_KEY") == null,
-                            "The key was exposed before looking under the liner.");
+                            "The hairpin was exposed before looking under the liner.");
                         Click(root, "M7_WRAPPER");
                         Observe(root, "M7_MEDICINE");
                         Require(!story.clues.Contains("M7_MED_KEY_SPOT"), "The visible blister awarded the hidden detail.");
@@ -204,20 +214,30 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "fd-observation-close");
                         Click(root, "M7_TAKE_KEY");
                         Click(root, "M7_KITCHEN_EXIT");
-                        Pass("Looking, reading and recording are separate; the key requires inspecting the tin liner across three rooms.");
+                        Pass("Looking, reading and recording are separate; the hairpin requires inspecting the tin liner across three rooms.");
                         break;
                     case 2:
-                        Click(root, "M7_LIVING_STAIRS");
-                        Click(root, "M7_TO_STUDY");
-                        Require(root.Q<Button>("M7_RECORD") == null, "The record is exposed while the cabinet is locked.");
-                        ClickInQuickTray(root, "Bút chì");
-                        Click(root, "M7_ARCHIVE_LOCK");
-                        Require(Has(story, "ITEM_PENCIL") && !story.solvedPuzzles.Contains("M7_ARCHIVE_UNLOCKED"),
-                            "A wrong tool opened the filing cabinet or was consumed.");
-                        ClickInQuickTray(root, "Chìa tủ giấy");
-                        Click(root, "M7_ARCHIVE_LOCK");
+                        bool lockPickOnly = SessionState.GetBool(LockPickOnly, false);
+                        if (lockPickTour == null)
+                        {
+                            Click(root, "M7_LIVING_STAIRS");
+                            Click(root, "M7_TO_STUDY");
+                            if (lockPickOnly) report.passed.Clear();
+                            Require(root.Q<Button>("M7_RECORD") == null, "The record is exposed while the cabinet is locked.");
+                            ClickInQuickTray(root, "Bút chì");
+                            Click(root, "M7_ARCHIVE_LOCK");
+                            Require(Has(story, "ITEM_PENCIL") && root.Q("fd-lock-pick") == null &&
+                                !story.solvedPuzzles.Contains("M7_ARCHIVE_UNLOCKED"), "A wrong tool opened the cabinet or was consumed.");
+                            ClickInQuickTray(root, "Kẹp tóc thép");
+                            Click(root, "M7_ARCHIVE_LOCK");
+                            lockPickTour = LockPickPlayVerification.Tour(ui, root, lockPickOnly ? Pass : _ => { }, lockPickOnly);
+                            return;
+                        }
+                        if (lockPickTour.MoveNext()) return;
+                        lockPickTour = null;
+                        story = session.Story.State;
                         Require(story.solvedPuzzles.Contains("M7_ARCHIVE_UNLOCKED") && Has(story, "M7_STUDY_KEY"),
-                            "Correct key did not open the cabinet.");
+                            "Picking the four pins did not open the cabinet or consumed the hairpin.");
                         Require(session.Horror.Has("horror:H7_ARCHIVE_DRAWER") &&
                             root.Q("fd-horror-light")?.ClassListContains("fd-horror-smooth") == true,
                             "The archive cue did not use the reduced-effects fade.");
@@ -230,6 +250,13 @@ namespace FabricatedDawn.CaseFile.Editor
                         Observe(root, "M7_RECORD_STAMP");
                         Observe(root, "M7_VISIT_RECORD", 1);
                         Click(root, "fd-observation-close");
+                        if (lockPickOnly)
+                        {
+                            Require(story.clues.Contains("M7_VISIT_RECORD"), "The original visit evidence is unavailable.");
+                            Pass("The original folder index rejects the wrong file and yields the existing clinic record.");
+                            Finish(null);
+                            return;
+                        }
                         Click(root, "M7_STUDY_EXIT");
                         Click(root, "M7_LANDING_DOWN");
                         Click(root, "M7_FEVER_BOARD");
@@ -252,7 +279,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Answer(root, "conflict");
                         Require(story.clues.Contains("M7_FEVER_CONCLUSION") && ui.GetComponents<AudioSource>().All(source => source.volume == 0) &&
                             File.Exists(ui.CheckpointPath), "A verified deduction, sound route or checkpoint is missing.");
-                        Pass("Cabinet accepts the marked key, the index rejects the wrong folder, and the fever board checks both claim and each citation.");
+                        Pass("The cabinet opens after the lock pick, the index rejects the wrong folder, and the fever board checks the claim and each citation.");
                         break;
                     case 3:
                         Require(story.completedEvents.Contains("interaction:M7_CARE_SHADOW"), "The contradiction did not trigger the investigation cue.");
@@ -572,9 +599,11 @@ namespace FabricatedDawn.CaseFile.Editor
             if (error != null) report.failed.Add($"Phase {phase}: {error}");
             bool integrated = SessionState.GetBool(Integrated, false);
             bool woodBoxOnly = SessionState.GetBool(WoodBoxOnly, false);
+            bool lockPickOnly = SessionState.GetBool(LockPickOnly, false);
             SessionState.SetBool(Integrated, false);
             SessionState.SetBool(WoodBoxOnly, false);
-            string file = woodBoxOnly ? "wood-box-play-checks.json" :
+            SessionState.SetBool(LockPickOnly, false);
+            string file = lockPickOnly ? "lock-pick-play-checks.json" : woodBoxOnly ? "wood-box-play-checks.json" :
                 integrated ? "chapter07-08-integration.json" : "chapter07-play-checks.json";
             string output = Path.Combine(directory, file);
             File.WriteAllText(output, JsonUtility.ToJson(report, true));

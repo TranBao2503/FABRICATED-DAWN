@@ -208,7 +208,7 @@ namespace FabricatedDawn.CaseFile
                 var reward = MinigameControl(open, SurfaceBox(box.rewardHit, prop.width, prop.height), "fd-box-reward",
                     "Cuốn sổ của bé", () =>
                     {
-                        CloseMinigame();
+                        CloseMinigame(presentHorror: false);
                         Interact(box.rewardHotspot);
                     });
                 reward.style.backgroundImage = new StyleBackground(box.reward);

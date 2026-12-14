@@ -16,6 +16,7 @@ namespace FabricatedDawn.CaseFile
             switch (game)
             {
                 case WoodBoxMinigame box: ShowWoodBox(box, title); break;
+                case LockPickMinigame cabinet: ShowLockPick(cabinet, title); break;
                 default:
                     game.Close();
                     Message(title, "Chưa xem được cơ cấu này.");
@@ -38,7 +39,7 @@ namespace FabricatedDawn.CaseFile
             var footer = new VisualElement();
             footer.AddToClassList("fd-box-footer");
             card.Add(footer);
-            Button(footer, "Quay lại cảnh", CloseMinigame, "fd-nav-button").name = prefix + "-back";
+            Button(footer, "Quay lại cảnh", () => CloseMinigame(), "fd-nav-button").name = prefix + "-back";
             var offerHelp = new Toggle("Gợi ý")
             {
                 name = prefix + "-help-toggle", value = ReadHorrorSetting(MinigameHintsSetting, 0) > 0
@@ -83,11 +84,12 @@ namespace FabricatedDawn.CaseFile
             }
         }
 
-        private void CloseMinigame()
+        private void CloseMinigame(bool presentHorror = true)
         {
             bool save = minigameOpen?.HasChanges == true;
             Show(CaseFileScreen.Hud);
             if (save) Save(false);
+            if (presentHorror) StartHorror();
         }
 
         private void SaveMinigame(Label message)

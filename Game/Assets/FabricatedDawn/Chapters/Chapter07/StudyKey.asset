@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: StudyKey
   m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.ItemDefinition
   id: M7_STUDY_KEY
-  displayName: "Ch\xECa t\u1EE7 gi\u1EA5y"
+  displayName: "K\u1EB9p t\xF3c th\xE9p"
   origin: 1
   pastOnly: 1
   uses: 1
-  purpose: "Hai v\u1EA1ch gi\u0169a n\u1EB1m s\xE1t nhau tr\xEAn \u0111\u1EA7u ch\xECa."
-  icon: {fileID: 21300000, guid: 86dba4b3f03a4a8882634ab7053e34c1, type: 3}
+  purpose: "M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n. S\u01A1n \u1EDF \u0111\u1EA7u k\u1EB9p \u0111\xE3 tr\xF3c."
+  icon: {fileID: 21300000, guid: 242f68c636b705f45915920d27fa88ae, type: 3}

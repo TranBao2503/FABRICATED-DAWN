@@ -348,3 +348,20 @@
 .fd-box-grip-ready { border-color: rgba(226, 190, 120, .22); }
 .fd-box-notebook { rotate: -8deg; }
 .fd-box-groove { background-color: rgba(34, 23, 12, .32); }
+
+.fd-rush #fd-lock-pick .fd-dialogue-title { color: #eddfbe; }
+.fd-rush #fd-lock-pick .fd-box-footer .fd-nav-button {
+    background-color: #cdbb94; color: #2b2318; border-color: #a1875e;
+}
+.fd-rush #fd-lock-pick .fd-box-footer .fd-nav-button:hover,
+.fd-rush #fd-lock-pick .fd-box-footer .fd-nav-button:focus { background-color: #e9d9b3; color: #2b2318; }
+.fd-rush #fd-lock-pick .unity-toggle__checkmark { background-color: #625940; border-color: #af9469; }
+.fd-rush .fd-lock-wire { opacity: 0.91; }
+.fd-rush .fd-lock-lever:hover, .fd-rush .fd-lock-lever-held { -unity-background-image-tint-color: #ffe4aa; }
+.fd-rush .fd-lock-lever-release { transition-property: rotate; transition-duration: 0.24s; }
+.fd-rush .fd-lock-grip:hover { background-color: rgba(219, 183, 112, .09); border-radius: 3px; }
+.fd-rush .fd-lock-grip-seated:hover { background-color: rgba(0, 0, 0, 0); }
+.fd-rush .fd-lock-pin-aligned { -unity-background-image-tint-color: #ffe299; }
+.fd-rush .fd-lock-pin-binding { -unity-background-image-tint-color: #c8aa8f; }
+.fd-rush .fd-lock-pin-seated { -unity-background-image-tint-color: #f5d089; }
+.fd-rush .fd-lock-pin-springback { transition-property: translate; transition-duration: 0.16s; }
