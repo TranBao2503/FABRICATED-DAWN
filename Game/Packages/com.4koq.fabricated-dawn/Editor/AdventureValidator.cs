@@ -88,6 +88,10 @@ namespace FabricatedDawn.Editor
                         (content.woodBox == null || content.woodBox.roomId != room.id || content.woodBox.hotspotId != h.id ||
                          content.woodBox.puzzleId != h.solvesPuzzle))
                         errors.Add("Unbound wood box hotspot: " + h.id);
+                    if (h.kind == InteractionKind.Minigame &&
+                        (h.minigame == null || h.minigame.roomId != room.id || h.minigame.hotspotId != h.id ||
+                         string.IsNullOrWhiteSpace(h.minigame.puzzleId) || h.minigame.puzzleId != h.solvesPuzzle))
+                        errors.Add("Unbound minigame hotspot: " + h.id);
                     if (h.kind == InteractionKind.EvidencePuzzle) ValidateEvidencePuzzle(content, h, errors);
                     if (h.kind == InteractionKind.Talk && content.Dialogue(h.dialogueId) == null) errors.Add("Unknown dialogue: " + h.id);
                     if (h.kind == InteractionKind.Travel && content.Room(h.destinationRoom) == null) errors.Add("Unknown destination: " + h.id);

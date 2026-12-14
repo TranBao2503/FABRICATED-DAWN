@@ -17,11 +17,8 @@ namespace FabricatedDawn
     }
 
     [CreateAssetMenu(menuName = "Fabricated Dawn/Puzzles/Wood Box")]
-    public sealed class WoodBoxDefinition : ScriptableObject
+    public sealed class WoodBoxDefinition : MinigameDefinition
     {
-        public string puzzleId;
-        public string roomId;
-        public string hotspotId;
         public string sourceClue;
         public string rewardHotspot;
         public string[] legacyRewardClues = Array.Empty<string>();
@@ -49,6 +46,8 @@ namespace FabricatedDawn
         public AudioClip caughtCue;
         public AudioClip petalCue;
         public AudioClip lidCue;
+
+        internal override MinigameBase Create(AdventureSession session) => new WoodBoxMinigame(session, this);
     }
 
     [Serializable]

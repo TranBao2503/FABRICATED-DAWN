@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace FabricatedDawn
 {
-    public enum InteractionKind { Inspect, Pickup, UseItem, ReadClue, Talk, Travel, EvidencePuzzle, GoodEnding, Examine, BadEnding, WoodBox }
+    public enum InteractionKind { Inspect, Pickup, UseItem, ReadClue, Talk, Travel, EvidencePuzzle, GoodEnding, Examine, BadEnding, WoodBox, Minigame = 11 }
 
     [Serializable]
     public sealed class AdventureHotspot
@@ -47,6 +47,7 @@ namespace FabricatedDawn
         public string dialogueId;
         public AdventureEvidencePuzzle evidencePuzzle;
         public AdventureExamination examination;
+        public MinigameDefinition minigame;
         public AudioClip cue;
         public string destinationRoom;
         public string solvesPuzzle;

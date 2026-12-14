@@ -13,7 +13,7 @@ namespace FabricatedDawn
         public Sprite examinedArtwork;
         public AdventureEvidencePuzzle evidencePuzzle;
         public AdventureExamination examination;
-        public WoodBoxDefinition woodBox;
+        public MinigameBase minigame;
         public AudioClip cue;
         public AudioClip encounterCue;
         public bool confirmSacrifice;
@@ -154,7 +154,9 @@ namespace FabricatedDawn
             switch (h.kind)
             {
                 case InteractionKind.WoodBox:
-                    return ExamineWoodBox(h);
+                    return OpenMinigame(h, Content.woodBox);
+                case InteractionKind.Minigame:
+                    return OpenMinigame(h, h.minigame);
                 case InteractionKind.Examine:
                     if ((h.examination?.surfaces?.Length ?? 0) == 0) return Fail("Không còn đọc được chi tiết trên vật này.");
                     return new InteractionResult { succeeded = true, message = h.label, examination = h.examination, cue = h.cue };
@@ -288,6 +290,27 @@ namespace FabricatedDawn
                     return link.incorrectResponse;
             }
             return null;
+        }
+
+        private InteractionResult OpenMinigame(AdventureHotspot hotspot, MinigameDefinition definition)
+        {
+            var minigame = definition?.Create(this);
+            return minigame != null && minigame.Open(hotspot)
+                ? new InteractionResult { succeeded = true, message = hotspot.label, minigame = minigame }
+                : Fail("Không xem được cơ cấu ở đây.");
+        }
+
+        internal void CompleteMinigame(MinigameDefinition definition)
+        {
+            if (!Story.SolvePuzzle(definition.puzzleId)) return;
+            var hotspot = Array.Find(CurrentRoom.hotspots, entry => entry.id == definition.hotspotId);
+            if (hotspot?.kind == InteractionKind.Minigame)
+            {
+                SelectedItemId = null;
+                Story.CompleteEvent("interaction:" + hotspot.id);
+                Horror.Signal(HorrorTrigger.Interaction, hotspot.id);
+            }
+            Horror.Signal(HorrorTrigger.Puzzle, definition.puzzleId);
         }
 
         private string GetAvailableHotspot(string id, out AdventureHotspot hotspot)

@@ -140,7 +140,7 @@ namespace FabricatedDawn.CaseFile
             if (CurrentScreen == CaseFileScreen.Ending) return;
             if (evt.keyCode == KeyCode.Escape)
             {
-                if (woodBoxOpen != null) CloseWoodBox();
+                if (minigameOpen != null) CloseMinigame();
                 else if (overlay != null && session.ActiveDialogue == null) CloseInvestigation();
                 else if (overlay == null && CurrentScreen != CaseFileScreen.MainMenu)
                     Show(CurrentScreen == CaseFileScreen.Hud ? CaseFileScreen.Pause : CaseFileScreen.Hud);
@@ -469,9 +469,9 @@ namespace FabricatedDawn.CaseFile
                 ShowEvidencePuzzle(id, result.message, result.evidencePuzzle);
                 return;
             }
-            if (result.woodBox != null)
+            if (result.minigame != null)
             {
-                ShowWoodBox(result.woodBox, result.message);
+                ShowMinigame(result.minigame, result.message);
                 return;
             }
             ApplyInteraction(id, result);
@@ -817,8 +817,8 @@ namespace FabricatedDawn.CaseFile
             bool closed = overlay != null;
             overlay?.RemoveFromHierarchy();
             overlay = null;
-            woodBoxOpen = null;
-            woodBoxChanged = false;
+            minigameOpen?.Close();
+            minigameOpen = null;
             refreshAfterObservation = false;
             if (closed && content.horror != null)
                 root.schedule.Execute(StartHorror);
