@@ -61,6 +61,26 @@ namespace FabricatedDawn.CaseFile.Editor {
    Act(s,"M6_DREAM_VOICE");while(s.ActiveDialogue!=null)s.AdvanceDialogue();Act(s,"M6_MAP_WALL","M6_SHRINE_BREACH","M6_DODGE_FIRST_STRIKE","M6_LEAVE_SHRINE_TO_M7_TARGET");
   }
   internal static void Act(AdventureSession s,params string[] ids){foreach(var id in ids){var result=s.Interact(id);if(!result.succeeded)throw new InvalidOperationException(id+": "+result.message);}}
+  internal static void RefinePlaceholders(AdventureRoom[] rooms){
+   foreach(var room in rooms)foreach(var h in room.hotspots){
+    if(h.kind==InteractionKind.Travel){h.visualClass="choice";h.sceneHotspot=false;}
+    switch(h.id){
+     case "M5_PICK_SHARD_1":h.bounds=new Rect(.36f,.68f,.08f,.07f);h.label="Nhặt mảnh tranh cạnh chạn gỗ";h.response="Nhặt được mảnh tranh sáp thứ nhất trên nền gạch cạnh chạn gỗ.";break;
+     case "M5_PICK_SHARD_2":h.bounds=new Rect(.53f,.75f,.08f,.07f);h.label="Nhặt mảnh tranh trên bàn";h.response="Nhặt được mảnh tranh sáp thứ hai trên mép bàn ăn.";break;
+     case "M5_PICK_SHARD_3":h.bounds=new Rect(.12f,.77f,.08f,.07f);h.label="Nhặt mảnh tranh trên nền gạch";h.response="Nhặt được mảnh tranh sáp thứ ba trên nền gạch.";break;
+     case "M5_PAST_BOWL_BALL":h.bounds=new Rect(.40f,.75f,.07f,.07f);break;
+     case "M5_PAST_COUGH":h.visibleAfterPuzzle="M5_SHARDS_READY";break;
+     case "M5_READ_TOY_BOX":case "M5_EXAMINE_CLUES_IN_SHRINE":case "M6_HEAR_DREAM_WORDS":case "M6_VIEW_MARKED_MAP":
+      h.artwork=null;h.visualClass="choice";h.sceneHotspot=false;
+      if(h.id=="M5_READ_TOY_BOX")h.hiddenAfterPuzzle="M5_CHILD_BOX_READ";break;
+    }
+   }
+  }
+  public static void RefineAndPlayBatch(){
+   var game=AssetDatabase.LoadAssetAtPath<AdventureCampaignDefinition>(CampaignSetup.CampaignPath);
+   foreach(var chapter in game.chapters.Where(c=>c.number>=5)){RefinePlaceholders(chapter.rooms);EditorUtility.SetDirty(chapter);}
+   AssetDatabase.SaveAssets();Chapter56Verification.Verify();Chapter56PlayVerification.RunBatch();
+  }
   static string BatchOutput(){var args=Environment.GetCommandLineArgs();int n=Array.IndexOf(args,"-fdOutput");return n>=0?args[n+1]:Path.Combine(Path.GetTempPath(),"FabricatedDawn-Chapter56Checks");}
   public static void RitualBatch()=>RitualPovVerification.RunAt(BatchOutput());
   public static void SoundBatch(){SessionState.SetString("FabricatedDawn.SoundPlay.Output",BatchOutput());SoundPlayVerification.Run();}
