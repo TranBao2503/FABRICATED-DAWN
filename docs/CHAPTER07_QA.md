@@ -19,7 +19,7 @@ Nhánh `man7-8`, Unity `6000.6.6f1`, 13/12/2026. Tour chơi từ đầu đến m
 | Continue, backup và nạp lại scene | **Đạt.** Continue phục hồi mốc kết thúc. Backup phục hồi checkpoint ngưỡng với đúng dao và event. Unity nạp lại scene rồi Continue được. Bắt đầu mới quay về phòng đầu với túi trống. |
 | Hồi quy Màn 1–4 | **Đạt.** 7 kiểm tra cấu trúc, 42 kiểm tra logic và 11 kiểm tra Play về điều hướng scene, Continue, backup và preview Editor. Kiểm art đạt 4/4 trong bản sao dùng meta LF của Git. Checkout CRLF có thể vẫn báo sai hash meta dù GUID và nội dung nhất quán. |
 
-Tour tự động Màn 7 đạt **11/11 nhóm kiểm tra**. Các ca nhỏ trong bảng gồm nhiều kiểm tra trong cùng một nhóm.
+Mốc bàn giao `292b709` đạt **17/17** nhóm kiểm tra tự động Màn 7 và **7/7** nhóm riêng cho hộp gỗ. Các ca nhỏ trong bảng mô tả lượt kiểm tra cũ. Xem [báo cáo Play Màn 7](../Game/Assets/FabricatedDawn/Reports/chapter07-play-checks.json).
 
 ## Kinh dị và art consistency
 

@@ -9,8 +9,10 @@
 | Tuyến | Kết quả | Nội dung đã kiểm |
 | --- | --- | --- |
 | Mở đầu và Màn 1–4 | 7/7 cấu trúc, 42/42 gameplay, 11/11 Unity Play | Scene tải đúng thứ tự. Túi đồ, manh mối, hội thoại, puzzle, sự kiện, trạng thái oán niệm và đường dẫn checkpoint giữ qua chuyển scene. Continue và backup về đúng chương, New Game về Mở đầu. Kiểm tra legacy được chạy trên bản sao với một mệnh đề gọi True Ending được bỏ qua. |
-| Màn 7 riêng | 11/11 Unity Play | Reopen scene và Continue được. New Game sau Continue trở lại đúng điểm bắt đầu của Màn 7, với túi trống. |
-| Màn 7→8→Good Ending | 21/21 Unity Play | Bắt đầu Màn 7 từ đầu, kiếm chứng cứ và dao qua HUD, tải lại scene Màn 7, Continue rồi mở scene Màn 8 thật. So sánh toàn bộ checkpoint nhận được với checkpoint vừa chơi. Sai khác đúng theo chuyển phòng, chương, phòng được mở và event chuyển màn. |
+| Hộp gỗ P7.1 | 7/7 Unity Play | Kiểm giữ vị trí thanh trượt, cánh hoa đang ấn và cờ kinh dị qua checkpoint. |
+| Màn 7 riêng | 17/17 Unity Play | Reopen scene và Continue được. New Game sau Continue trở lại đúng điểm bắt đầu của Màn 7, với túi trống. |
+| Màn 8 riêng | 12/12 Unity Play | Kiểm đường đi, truy đuổi, Retry và Good Ending trong preview. |
+| Màn 7→8→Good Ending | 29/29 Unity Play | Bắt đầu Màn 7 từ đầu, kiếm chứng cứ và dao qua HUD, tải lại scene Màn 7, Continue rồi mở scene Màn 8 thật. So sánh toàn bộ checkpoint nhận được với checkpoint vừa chơi. Sai khác đúng theo chuyển phòng, chương, phòng được mở và event chuyển màn. |
 | Kiểm tra art gốc | 4/4 | Bộ nền và GUID theo khóa art. Palette ngày, đêm và oán niệm giữ theo tuyến cũ. |
 | Build Windows x64 Development | Thành công, 0 lỗi, 1 cảnh báo | Cấu hình hiện tại đóng gói Mở đầu và Màn 1–4. Player khởi động headless và chạy qua cửa sổ quan sát 8 giây. Đối chiếu SHA-256 cho 6 tệp checkpoint trước và sau thấy khớp. Màn 7–8 nằm trong manifest preview Editor. |
 

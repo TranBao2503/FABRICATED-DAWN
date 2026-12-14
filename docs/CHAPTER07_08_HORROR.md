@@ -92,6 +92,6 @@
 
 ### 8. Phạm vi
 
-- Unity 6000.6.6f1 ghi **24/24** kiểm tra tích hợp M7 → M8 → Good, **27/27** cue phát riêng cộng hai kiểm tra thời gian, **30/30** kiểm tra hồ sơ, **11/11** kiểm tra Play Opening–M4, **7/7** kiểm tra cấu trúc, **42/42** kiểm tra gameplay cũ và **4/4** kiểm tra art. Lượt tích hợp cuối ghi cảnh báo tắt tiếng **4,28 giây**.
+- Mốc bàn giao `292b709` ghi **29/29** lượt tích hợp M7 → M8 → Good và **31/31** lượt kiểm tra hồ sơ kinh dị. Kết quả **27/27** cue phát riêng và thời gian cảnh báo tắt tiếng **4,28 giây** thuộc lượt đo trước mốc bàn giao. [Báo cáo hồ sơ kinh dị](../Game/Assets/FabricatedDawn/Reports/horror-rules.json).
 - Good chỉ hiện khi có ba điểm neo, hồ sơ đã đối chiếu và kết luận về cơn sốt, sự đồng lõa và trình tự tử vong, đồng thời bé không bị hại nghiêm trọng. Lượt Play tháo từng nhóm điều kiện để xác nhận lựa chọn bị khoá. Khi đủ điều kiện, người chơi xác nhận mới chạy lần lượt cảnh hai mẹ con vào khói, sụp đổ, tỉnh lại và hậu truyện.
 - Tính nghe rõ từng lớp âm trên loa/tai nghe, mức độ gây sợ với người chơi mới và pacing 15–25/10–15 phút cần buổi chơi thực. Các lượt Play tự động xác nhận đường đi và nhịp được ghi trong log Unity. Chưa đóng gói build phát hành cho hai scene thử.

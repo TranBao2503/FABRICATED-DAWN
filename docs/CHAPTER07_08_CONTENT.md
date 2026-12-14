@@ -53,6 +53,6 @@ Unity 6000.6.6f1 đã chạy tuyến M7 → M8 → Good, thử thiếu nguồn t
 
 Đo nhịp theo đồng hồ Unity của lượt điều khiển tự động, gồm thời gian chờ cảnh báo, đoạn dựng cảnh và Retry. Số đo này dùng để đối chiếu thứ tự và thời gian cưỡng bức. Thời lượng lần đầu và khả năng nhận ra các điểm cần xem trong ba giây còn cần người chơi chưa biết lời giải. Bản thu luồng âm Unity có các cue phát theo tiến trình. Kịch bản cassette còn chờ giọng thu tiếng Việt của người chồng.
 
-- Lượt cuối đạt **24/24** kiểm tra M7–8 và Good, **51/51** kiểm tra cấu hình và chữ, **31** khung Play Mode ở 18 phòng, **11/11** kiểm tra Play Mở đầu–M4, **7/7** kiểm tra cấu trúc, **42/42** kiểm tra logic cũ và **4/4** kiểm tra art. 19 file runtime và dữ liệu được so lại với bản Unity đã kiểm, trùng khớp theo SHA-256.
+- Mốc bàn giao `292b709` đạt **29/29** kiểm tra M7–8 và Good, **17/17** M7, **12/12** M8 và **7/7** hộp gỗ. Lượt rà nội dung trước đó ghi **51/51** kiểm tra cấu hình và chữ, cùng **31** khung Play Mode ở 18 phòng. Xem [các báo cáo bàn giao](HANDOFF.md#màn-78-trên-nhánh-man7-8).
 - Lượt tự động đi M7 trong **15,23 giây**, phần M8 tới xác nhận Good thêm **15,40 giây**, các cảnh kết thúc tới hậu truyện thêm **5,62 giây**. Các thao tác đọc và suy luận của lượt này dùng đáp án đã biết.
 - Luồng âm được thu riêng khi bật âm lượng. Các đoạn cassette, cửa nâu và phòng ảnh có tín hiệu và đỉnh dưới ngưỡng cắt. Chất lượng nghe cảm quan và tương quan âm lượng trên thiết bị của người chơi còn cần nghe thử.

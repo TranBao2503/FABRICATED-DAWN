@@ -328,3 +328,26 @@ Lớp sáng chung ở lượt trước chưa xử lý sắc vàng/cam trong PNG 
 ## Mốc Git ngày 06/12/2026
 
 Bản bàn giao này đi kèm commit **Sửa 1 tỷ bug**, gồm tổ chức thư mục Game/tools/references/archive, tách Opening và Chapter 1–4, sửa lỗi gameplay/hình và hiệu chỉnh ánh sáng/màu phòng ngủ. Các ghi chú “chưa commit/push” trong báo cáo từng lượt phía trên mô tả thời điểm kiểm tra của lượt đó; xem git log/status để xác định trạng thái hiện tại. Mốc hash ngày 05/12 trong bảng đầu là mốc lịch sử trước các thay đổi này.
+
+## Màn 7–8 trên nhánh man7-8
+
+Unity 6000.6.6f1 mở project từ `Game/`. Bản thử Màn 7–8 chạy trong Editor, qua đường dẫn checkpoint riêng. Campaign đưa vào build gồm Mở đầu và Màn 1–4. Các báo cáo ở mốc bàn giao `292b709` ghi 0 lỗi trong các bộ sau.
+
+| Bộ kiểm tra | Đạt | Báo cáo |
+| --- | --- | --- |
+| Hộp gỗ P7.1 | 7/7 | [WoodBox Play](../Game/Assets/FabricatedDawn/Reports/wood-box-play-checks.json) |
+| Màn 7 riêng | 17/17 | [Chapter07 Play](../Game/Assets/FabricatedDawn/Reports/chapter07-play-checks.json) |
+| Màn 8 riêng | 12/12 | [Chapter08 Play](../Game/Assets/FabricatedDawn/Reports/chapter08-play-checks.json) |
+| Quy tắc kinh dị | 31/31 | [Horror rules](../Game/Assets/FabricatedDawn/Reports/horror-rules.json) |
+| Màn 7 → Màn 8 → Good Ending | 29/29 | [Integration Play](../Game/Assets/FabricatedDawn/Reports/chapter07-08-integration.json) |
+
+Chạy một Unity batchmode tại một thời điểm. Đọc dòng `UNITY_EXIT=` của từng lượt. Tour Play dùng `UseVerificationCheckpointDirectory` để cách ly khỏi save người chơi. Mục tiêu thời lượng lần chơi đầu và chất lượng nghe trên thiết bị người chơi cần kiểm riêng.
+
+### Các bẫy khi sửa Màn 7–8
+
+1. `SceneArtVerification` băm byte thô. `.gitattributes` giữ nguyên byte của đúng 19 meta trong `ART_LOCK.json` bằng `-text`. Nếu báo sai hash, kiểm CRLF và GUID trước khi sửa khóa art.
+2. `storyCue: 1` cho phép cue bắt buộc chạy qua cooldown. `AdventureHorror.Commit` vẫn cập nhật `lastExplorationHorror` cho mọi trigger ngoài Encounter. Giữ quy ước này để Retry Màn 8 còn khớp checkpoint đã lưu.
+3. Với `checkpointAfter: 0`, cờ cue nằm trong bộ nhớ đến lần lưu kế tiếp. Khi kiểm Retry, lấy mốc so sánh từ checkpoint thực tế.
+4. Đặt một bước chờ cuối có `delay > 0` sau caption. Nếu các bước chạy hết trong cùng frame, `FinishHorror` dọn caption ngay. `H7_WOOD_BOX_OPEN` có khoảng thở 2,2 giây.
+
+Selector USS của màn dùng tiền tố `.fd-rush`. Viết giá trị scale dạng `0.69`.

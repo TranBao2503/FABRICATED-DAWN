@@ -88,7 +88,7 @@ Use case: illustration-story. Separate transparent PNG game effect layer of thre
 | Vòng lặp và ba điểm neo | Đảo hai nguồn ở câu đố hành lang bị từ chối. Ghép ảnh, chọn bát và trình bày hồ sơ đều cần đúng nguồn. Trốn, mất dấu, dao làm khựng và tải lại sau khi đặt một neo đều qua kiểm tra. |
 | Good Ending | Ba neo và bốn mốc chứng cứ đều được kiểm âm tính riêng. Lượt dương tính bấm trao ký ức trong HUD, phát các nhịp mẹ dắt bé, sụp đổ, tỉnh dậy và hậu truyện. Khi về hiện tại, vật chỉ tồn tại trong ký ức bị loại khỏi túi. Ghi chép vẫn giữ được khi lưu và tải. |
 
-Tour tích hợp đạt **22/22** nhóm kiểm tra. Ba khung điều tra, sổ manh mối, lệ quỷ ở ngưỡng cửa và các nhịp Good được rà qua render Direct3D 11. Các ca dùng checkpoint cách ly. Mục tiêu thời lượng còn cần đo trên người chơi lần đầu. Bản Unity Player của campaign chính vẫn có Mở đầu–Màn 4, còn Màn 7–8 kiểm thử trong Editor.
+Tour tích hợp tại mốc bàn giao `292b709` đạt **29/29** nhóm kiểm tra. Ba khung điều tra, sổ manh mối, lệ quỷ ở ngưỡng cửa và các nhịp Good đã được rà qua render Direct3D 11. Các ca dùng checkpoint cách ly. Mục tiêu thời lượng còn cần đo trên người chơi lần đầu. Bản Unity Player của campaign chính vẫn có Mở đầu–Màn 4, còn Màn 7–8 kiểm thử trong Editor.
 
-- Màn 7 riêng đạt 12/12 và Màn 8 riêng đạt 10/10. Mở đầu–Màn 4 đạt 7/7 kiểm tra cấu trúc, 42/42 kiểm tra logic và 11/11 kiểm tra Unity Play. Một điều kiện kiểm True Ending của bộ hồi quy cũ được bỏ qua trong bản sao kiểm thử. Khóa art gốc đạt 4/4.
+- Màn 7 riêng đạt **17/17**, Màn 8 riêng đạt **12/12** và hộp gỗ đạt **7/7**. Mở đầu–Màn 4 đạt 7/7 kiểm tra cấu trúc, 42/42 kiểm tra logic và 11/11 kiểm tra Unity Play. Một điều kiện kiểm True Ending của bộ hồi quy cũ được bỏ qua trong bản sao kiểm thử. Khóa art gốc đạt 4/4.
 - Build Windows x64 Development của campaign chính thành công với 0 lỗi và 1 cảnh báo `CS0414` đã có từ trường chỉ dùng trong Editor.
