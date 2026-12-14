@@ -244,6 +244,25 @@ MonoBehaviour:
       changeAmbience: 0
       ambience: 0
       setFlag: 
+    - delay: 2.2
+      sound: {fileID: 0}
+      volume: 1
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
   - eventId: H7_FEVER_CHILD
     spirit: 3
     sceneId: M7_CARE_CORNER
@@ -251,7 +270,7 @@ MonoBehaviour:
     key: M7_FEVER_LOG
     requires: []
     forbids: []
-    storyCue: 0
+    storyCue: 1
     blocksInput: 0
     checkpointAfter: 0
     jumpScare: 0

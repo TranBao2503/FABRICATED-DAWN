@@ -1,0 +1,18 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "M8 scene references, scripts, prefab links, room sprites and item icons resolve.",
+        "M7 → M8 transfers the entire preview fixture checkpoint, with only the destination and travel event added.",
+        "The loop requires two inspected signs, a route deduction with correctly attributed observations, and the knife.",
+        "A muted and visible warning lasted 4.19s. Capture restores the entire checkpoint without assigning an ending.",
+        "During the warning, cover gives respite and a door redirects the search.",
+        "Failure after placing an anchor restores the full entrance checkpoint; the photo can be earned again.",
+        "Isolated fixtures verify 28/20-second respite, one rescue, persisted trust and attitude, and high-trust child footsteps.",
+        "The three anchors use evidence and valid objects during respite; the knife remains in inventory.",
+        "Good waits for the player's choice. Missing anchors, missing evidence and serious harm to the child independently lock it.",
+        "Good confirmation reaches Present, preserves notes and puzzle history, and round-trips in an isolated save.",
+        "Good plays the smoke and figures, collapse, waking and epilogue in order; Retry restores the pre-choice save.",
+        "A confirmed sacrifice branches to Bad. Merely reading the choice changes no ending."
+    ],
+    "failed": []
+}

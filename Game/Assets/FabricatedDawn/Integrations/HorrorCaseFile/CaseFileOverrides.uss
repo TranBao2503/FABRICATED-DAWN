@@ -168,7 +168,7 @@
     transition-property: opacity, bottom, scale; transition-duration: 3s; transition-timing-function: ease-in-out;
     transform-origin: 50% 100%;
 }
-.fd-good-pair.fd-good-recede { bottom: 33%; scale: .69 .69; opacity: .04; }
+.fd-good-pair.fd-good-recede { bottom: 33%; scale: 0.69 0.69; opacity: .04; }
 .fd-good-dim { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: #181b18; opacity: 0; transition-property: opacity; transition-duration: 2.1s; }
 .fd-good-falling { scale: 1.035 1.035; transition-property: scale; transition-duration: 2s; }
 .fd-good-falling .fd-good-dim { opacity: 1; }
@@ -239,7 +239,7 @@
 .fd-horror-light { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
 .fd-horror-smooth { transition-property: opacity; transition-duration: .62s; }
 .fd-horror-figure { opacity: .75; transform-origin: 50% 96%; transition-property: scale, opacity; transition-duration: .75s; }
-.fd-horror-withdraw { scale: .72 .72; opacity: .08; }
+.fd-horror-withdraw { scale: 0.72 0.72; opacity: .08; }
 .fd-horror-cutaway { opacity: .92; background-color: rgba(16, 24, 20, .9); }
 .fd-horror-caption {
     position: absolute; left: 60px; bottom: 133px; max-width: 950px; white-space: normal;
@@ -342,7 +342,7 @@
     -unity-background-image-tint-color: #fff2d6;
 }
 .fd-box-petal-set, .fd-box-petal-set:hover, .fd-box-petal-set:focus {
-    translate: 0 6px; scale: .93 .93; -unity-background-image-tint-color: #a68670;
+    translate: 0 6px; scale: 0.93 0.93; -unity-background-image-tint-color: #a68670;
 }
 .fd-box-mark-seen { border-color: rgba(226, 190, 120, .27); }
 .fd-box-grip-ready { border-color: rgba(226, 190, 120, .22); }
