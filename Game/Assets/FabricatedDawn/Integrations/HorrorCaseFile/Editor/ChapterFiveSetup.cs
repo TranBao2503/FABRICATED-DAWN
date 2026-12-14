@@ -33,7 +33,7 @@ namespace FabricatedDawn.CaseFile.Editor
             wardCharm=settings.Item("RUSH_WARD");if(wardCharm==null)throw new InvalidOperationException("Missing existing ward from Màn 3.");
             husbandLetter=Item("M5_HUSBAND_LETTER","Thư chưa gửi của người chồng","Thư nhắc tới người trong dòng họ và một ngăn giấu khác.","fd-010");
             cassetteTape=Item("M5_CASSETTE","Băng cassette cũ","Cuộn băng trong ngăn tủ.","fd-007");
-            rooms.Clear();clues.Clear();dialogues.Clear();BuildChapter5();
+            rooms.Clear();clues.Clear();dialogues.Clear();BuildChapter5();Chapter56Setup.RefinePlaceholders(rooms.ToArray());
             var c=ScriptableObject.CreateInstance<AdventureDefinition>();c.contentId=settings.contentId;c.isStoryDemo=true;c.completionPuzzleId="";
             c.startRoomId="M5_PAST_DINING";c.rooms=rooms.ToArray();c.clues=clues.ToArray();c.dialogues=dialogues.ToArray();
             c.items=new[]{toyShard1,toyShard2,toyShard3,toyBoxKey,husbandLetter,cassetteTape};return c;

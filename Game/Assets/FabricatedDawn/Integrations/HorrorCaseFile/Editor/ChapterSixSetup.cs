@@ -28,7 +28,7 @@ namespace FabricatedDawn.CaseFile.Editor
             rooms.Clear();
             clues.Clear();
             dialogues.Clear();
-            BuildChapter6();
+            BuildChapter6();Chapter56Setup.RefinePlaceholders(rooms.ToArray());
             targetRooms.AddRange(rooms);
             targetClues.AddRange(clues);
             targetDialogues.AddRange(dialogues);

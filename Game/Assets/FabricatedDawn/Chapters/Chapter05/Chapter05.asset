@@ -40,14 +40,14 @@ MonoBehaviour:
     startReversed: 0
     hotspots:
     - id: M5_PICK_SHARD_1
-      label: "Nh\u1EB7t m\u1EA3nh tranh s\xE1p (tr\xEAn ch\u1EA1n g\u1ED7)"
+      label: "Nh\u1EB7t m\u1EA3nh tranh c\u1EA1nh ch\u1EA1n g\u1ED7"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.18
-        y: 0.42
-        width: 0.12
-        height: 0.12
+        x: 0.36
+        y: 0.68
+        width: 0.08
+        height: 0.07
       visualClass: 
       artwork: {fileID: 21300000, guid: 978da5661c164da68e22d0b2cbb9f3d6, type: 3}
       artworkBounds:
@@ -82,7 +82,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 nh\u1EA5t c\u1EA1nh chi\u1EBFc b\xE1t nh\u1ECF tr\xEAn ch\u1EA1n g\u1ED7."
+      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 nh\u1EA5t tr\xEAn n\u1EC1n g\u1EA1ch c\u1EA1nh ch\u1EA1n g\u1ED7."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -91,14 +91,14 @@ MonoBehaviour:
       apparitionApproaches: 0
       afterApparition: 
     - id: M5_PICK_SHARD_2
-      label: "Nh\u1EB7t m\u1EA3nh tranh s\xE1p (g\u1EA7n b\xE0n \u0103n)"
+      label: "Nh\u1EB7t m\u1EA3nh tranh tr\xEAn b\xE0n"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.45
-        y: 0.65
-        width: 0.12
-        height: 0.12
+        x: 0.53
+        y: 0.75
+        width: 0.08
+        height: 0.07
       visualClass: 
       artwork: {fileID: 21300000, guid: 978da5661c164da68e22d0b2cbb9f3d6, type: 3}
       artworkBounds:
@@ -133,7 +133,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 hai k\u1EB9t d\u01B0\u1EDBi m\xE9p b\xE0n \u0103n."
+      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 hai tr\xEAn m\xE9p b\xE0n \u0103n."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -142,14 +142,14 @@ MonoBehaviour:
       apparitionApproaches: 0
       afterApparition: 
     - id: M5_PICK_SHARD_3
-      label: "Nh\u1EB7t m\u1EA3nh tranh s\xE1p (g\u1EA7n c\u1EEDa ph\xF2ng b\xE9)"
+      label: "Nh\u1EB7t m\u1EA3nh tranh tr\xEAn n\u1EC1n g\u1EA1ch"
       kind: 1
       bounds:
         serializedVersion: 2
-        x: 0.63
-        y: 0.48
-        width: 0.12
-        height: 0.12
+        x: 0.12
+        y: 0.77
+        width: 0.08
+        height: 0.07
       visualClass: 
       artwork: {fileID: 21300000, guid: 978da5661c164da68e22d0b2cbb9f3d6, type: 3}
       artworkBounds:
@@ -184,7 +184,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 ba r\u01A1i g\u1EA7n ng\u01B0\u1EE1ng c\u1EEDa ph\xF2ng nh\u1ECF c\u1EE7a b\xE9."
+      response: "Nh\u1EB7t \u0111\u01B0\u1EE3c m\u1EA3nh tranh s\xE1p th\u1EE9 ba tr\xEAn n\u1EC1n g\u1EA1ch."
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
@@ -254,10 +254,10 @@ MonoBehaviour:
       kind: 3
       bounds:
         serializedVersion: 2
-        x: 0.22
-        y: 0.25
-        width: 0.16
-        height: 0.16
+        x: 0.4
+        y: 0.75
+        width: 0.07
+        height: 0.07
       visualClass: 
       artwork: {fileID: 21300000, guid: 23e631446d334897b1d645727f018eb5, type: 3}
       artworkBounds:
@@ -327,7 +327,7 @@ MonoBehaviour:
       requiredPuzzles: []
       requiredEvent: 
       requiredEvents: []
-      visibleAfterPuzzle: 
+      visibleAfterPuzzle: M5_SHARDS_READY
       visibleAfterEvent: 
       visibleAfterPuzzles: []
       hiddenAfterPuzzle: 
@@ -360,7 +360,7 @@ MonoBehaviour:
         y: 0.28
         width: 0.18
         height: 0.42
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -397,7 +397,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -411,7 +411,7 @@ MonoBehaviour:
         y: 0.32
         width: 0.14
         height: 0.4
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -448,7 +448,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -462,7 +462,7 @@ MonoBehaviour:
         y: 0.78
         width: 0.22
         height: 0.12
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -499,7 +499,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -790,8 +790,8 @@ MonoBehaviour:
         y: 0.54
         width: 0.16
         height: 0.14
-      visualClass: 
-      artwork: {fileID: 21300000, guid: a3a6199f2e26460aafd7c2c3803618f5, type: 3}
+      visualClass: choice
+      artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
         x: 0
@@ -811,7 +811,7 @@ MonoBehaviour:
       visibleAfterPuzzle: M5_TOY_BOX_OPENED
       visibleAfterEvent: 
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M5_CHILD_BOX_READ
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
@@ -827,7 +827,7 @@ MonoBehaviour:
       response: "\u0110\xE3 ghi nh\u1EADn th\xF4ng tin quan tr\u1ECDng."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -892,7 +892,7 @@ MonoBehaviour:
         y: 0.32
         width: 0.13
         height: 0.38
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -929,7 +929,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1330,7 +1330,7 @@ MonoBehaviour:
         y: 0.76
         width: 0.2
         height: 0.12
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -1367,7 +1367,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1432,7 +1432,7 @@ MonoBehaviour:
         y: 0.32
         width: 0.13
         height: 0.38
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -1469,7 +1469,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1505,8 +1505,8 @@ MonoBehaviour:
         y: 0.42
         width: 0.28
         height: 0.16
-      visualClass: 
-      artwork: {fileID: 21300000, guid: a3a6199f2e26460aafd7c2c3803618f5, type: 3}
+      visualClass: choice
+      artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
         x: 0
@@ -1546,7 +1546,7 @@ MonoBehaviour:
       response: "\u0110\xE3 ghi nh\u1EADn th\xF4ng tin quan tr\u1ECDng."
       lockedResponse: "C\xF2n thi\u1EBFu: x\u1EED l\xFD \u0111\u1ED3 ch\u01A1i c\u1EE7a b\xE9, v\xE0 l\u1EA5y th\u01B0 c\xF9ng b\u0103ng c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng."
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1597,7 +1597,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 1
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1611,7 +1611,7 @@ MonoBehaviour:
         y: 0.35
         width: 0.13
         height: 0.36
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -1648,7 +1648,7 @@ MonoBehaviour:
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
