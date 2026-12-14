@@ -57,7 +57,9 @@ namespace FabricatedDawn.CaseFile
                 session.Restore(chapter.editorPreviewCheckpoint);
 #endif
             feedback = "Bắt đầu hành trình của Nam.";
+            audioPlayer?.StopAll();
             Show(CaseFileScreen.Hud);
+            Sound("new-game");
         }
 
         private void RestartGame()
@@ -65,7 +67,9 @@ namespace FabricatedDawn.CaseFile
             chapterPreview = false;
             session = new AdventureSession(content);
             feedback = "Bắt đầu hành trình của Nam.";
+            audioPlayer?.StopAll();
             Show(CaseFileScreen.Hud);
+            Sound("new-game");
         }
 
         private void LateUpdate()

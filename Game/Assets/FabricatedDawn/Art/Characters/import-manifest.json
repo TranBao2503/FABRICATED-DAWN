@@ -1,0 +1,119 @@
+[
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\flee.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\flee.png",
+    "sha256": "afd36466ee48cab8861e74251cee5805ec6aa08a81309829469200a6d52e158f"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\neutral.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\neutral.png",
+    "sha256": "0ab854153e2bceafd80ef237210df0bf4bfb9bd0546f47e8b8ba48f0ffeec296"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\ritual-back.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\ritual-back.png",
+    "sha256": "edcac2b2b1e4ede18dbf3f9a7543869bccd7631d59e0c95ae742fec1ba7df3fd"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\seated-meal.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\seated-meal.png",
+    "sha256": "c25db12f8b20f4f8c1fd75aaf37702ae170e2e73a1d1624da5a2f93b040f08db"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\startled.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\startled.png",
+    "sha256": "f9f43e46a95b368dca0f005ee5a8ce4c29b34c03759f5ea2c0c06defc2013f50"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\talk.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\talk.png",
+    "sha256": "c8e74087b5f28f5b70ff0ab596183ae28c4aca42e0bcd24e43f27e6eccb1f055"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bia\\uneasy.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bia\\uneasy.png",
+    "sha256": "28dca11348a170e602edeee1700ff84d13b1eff13aa17db74f1caacd64a3f3db"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\flee.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\flee.png",
+    "sha256": "fb2da0f44cfcbad9a61ac616e32f17f2aa599ced2b53d8924e2bc26ec7929b52"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\neutral.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\neutral.png",
+    "sha256": "bcfc7119452557a1feedcb4245c6dca789e0ab5a0024815b766394b22fbf8099"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\ritual-back.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\ritual-back.png",
+    "sha256": "df6520dfdf422068abadd7375909939cbfa346c5840f941befcc8075a0b366d2"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\seated-meal.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\seated-meal.png",
+    "sha256": "15e97f35875420fcdd35f202b7a5bc50dbfc1db817f430302fc8a343587995ac"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\startled.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\startled.png",
+    "sha256": "6f440c5da3ce643fa7c1cd44aa1063cd2d422e216041d1b04262d42054e85c11"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\talk.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\talk.png",
+    "sha256": "d93b17c8040cebe48b3205de62b80608fc4a21a863cb9d63b482a0e08bf8bf9c"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bang\\uneasy.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bang\\uneasy.png",
+    "sha256": "7206405d56ba337a207d8fd7c1eedb79d32cdcd9592175582bf76bd80d32f936"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\flee.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\flee.png",
+    "sha256": "f75e81567abe2d6aecd9d2983ac0bb2b95764fcb2752b0293574b80dcb50d575"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\neutral.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\neutral.png",
+    "sha256": "8e1a175cd18df34952c3a39ca7c95b554f736094d02132d84660521ec27af65d"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\ritual-back.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\ritual-back.png",
+    "sha256": "624546ccb3ad7bc1b6200069579c5c08c990c9e184afb49c964b6674f4e6621c"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\seated-meal.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\seated-meal.png",
+    "sha256": "41015e9eeed114d4f5a5c18e8ee19a2b96b0072913f2355266c5c3449d4cf2c6"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\startled.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\startled.png",
+    "sha256": "a5236733f4d8bfa031dc0c8dd3540f51a6e1fe5aa458f0da4e1dbf2ae9c8d9f2"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\talk.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\talk.png",
+    "sha256": "e126ed4cb5443aa29f46a38c145f7508bbf8d033204a716c007a705677f58ce4"
+  },
+  {
+    "source": "references\\characters\\2026-12-06\\bao\\uneasy.png",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Bao\\uneasy.png",
+    "sha256": "09ef00906c9f4eca794dbe172feebe50a25017be97b52a8ed7e74068f92b6ed9"
+  },
+  {
+    "source": "references/characters/2026-12-06/originals/Ma cười 1.jpg",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Spirits\\smiling-ghost.png",
+    "sha256": "73aef954458dd2844975f2c7019510c30f3ec76133612e2a3caaf2afff22c206",
+    "operation": "Built-in imagegen background extraction; user selected smiling ghost for M2; portrait only, no invented full body."
+  },
+  {
+    "source": "references/characters/2026-12-06/originals/Ma cười 1.jpg",
+    "asset": "Game\\Assets\\FabricatedDawn\\Art\\Characters\\Spirits\\smiling-ghost-back.png",
+    "sha256": "0903558b8791b7a0ae55a7bd8f212b79bb9fb0709c6f5e91993768754631f403",
+    "operation": "Built-in imagegen back-view pose variant, explicitly requested: matching bob, black shoulders, no visible face, no invented lower body."
+  }
+]

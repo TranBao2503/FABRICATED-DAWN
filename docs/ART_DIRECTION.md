@@ -9,7 +9,7 @@ Chốt ngày 06/12/2026 theo yêu cầu thống nhất hình và ánh sáng. B�
 - Giữ nguyên mặt bằng nhà đã duyệt trong HANDOFF. Đồ nhìn xuyên cửa là cùng một đồ vật ở phòng kế bên: hình dáng, kích thước, vị trí và hướng nhìn phải khớp. Khuôn cửa che phần khuất; không thu ngắn ghế dài để nhét vừa ô cửa.
 - Các trạng thái mở/đóng tủ, cất quần áo/sách, khóa/rút chốt phải dùng cùng góc máy và cùng cách tô; giữ đúng số lượng đồ đã chốt.
 - Khi sửa chi tiết, chỉ sửa phạm vi được giao. Không tự sinh lại cả nền hay dùng ảnh sinh mới làm mẫu tiếp theo mà bỏ qua mẫu gốc. Nếu công cụ làm lệch phần ngoài phạm vi, phải đối chiếu và xử lý trước khi thay vào Game.
-- Người que tiếp tục là nhân vật tạm; chưa thêm nhân vật hoặc âm thanh.
+- Cập nhật 13/12/2026 theo yêu cầu mới: Bia/Băng/Bảo dùng bộ PNG đã chuẩn bị trong `Art/Characters`, nối qua `CaseFileCharacterLibrary`; Nam giữ POV thứ nhất. Nhân vật phụ chưa có mẫu vẫn tạm. Ma cười được người dùng chọn cho Màn 2, không suy ra vai của bốn mẫu ma còn lại. Âm thanh đã ghép theo SOUND.md.
 
 ## Hiệu chỉnh màu nguồn phòng ngủ — 06/12/2026
 

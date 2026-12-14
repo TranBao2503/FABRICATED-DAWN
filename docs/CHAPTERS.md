@@ -1,4 +1,6 @@
-# Mở và phát triển các chapter
+# Mở và phát triển các màn
+
+**Thuật ngữ:** `Chapter01–04` là tên kỹ thuật của Màn 1–4 trong project. Tài liệu không quy định gộp hai màn thành một chương cốt truyện; không dùng tên thư mục để suy ra cách chia chương.
 
 Project Unity: `F:\Ổ D\Project Dawn\Game`, phiên bản 6000.6.6f1. Thư mục gốc bên trong Unity: `Assets/FabricatedDawn/Chapters`.
 
@@ -46,3 +48,7 @@ Khi mở nhầm scene cũ `Development/LegacyScenes/ChapterOne.unity` rồi bấ
 - Các đoạn narration thường dùng class `fd-scene-narration` có nền đỡ chữ. Nội dung thoại và màn 5–8 không được thêm trong lượt sửa này.
 - Kiểm tra: 42 gameplay + 7 cấu trúc + 5 hành vi sửa lỗi đạt; tour Play riêng 9 nhóm đạt, chuyển chapter/save 11 nhóm đạt. Công cụ kiểm tra trong Tools → Fabricated Dawn → Game; report tương ứng ở Assets/FabricatedDawn/Reports và thư mục test tạm.
 - CampaignVerification giữ kiểm tra ID/route/save và nội dung thoại/manh mối; không còn bắt dữ liệu các phòng phải giống nguyên byte bản demo cũ, vì chapter hiện tại đã tiếp tục phát triển.
+
+## Âm thanh đã ghép
+
+Mở đầu và Màn 1–4 dùng chung `Audio/Settings/CaseFileSounds.asset`. Tạm dừng → Âm thanh để chỉnh mức phát. Không sửa dữ liệu chapter chỉ để gắn cue; xem [SOUND.md](SOUND.md).
