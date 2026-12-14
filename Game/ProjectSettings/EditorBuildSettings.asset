@@ -20,6 +20,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/FabricatedDawn/Chapters/Chapter04/Chapter04.unity
     guid: 3f4d73d3b012c1646ba7b7a8f8761dda
+  - enabled: 1
+    path: Assets/FabricatedDawn/Chapters/Chapter05/Chapter05.unity
+    guid: 7ae016a7f09140a42b32494730fdfc48
+  - enabled: 1
+    path: Assets/FabricatedDawn/Chapters/Chapter06/Chapter06.unity
+    guid: 4e7bc78329f130c4990c708daaae642c
   - enabled: 0
     path: Assets/FabricatedDawn/Development/LegacyScenes/RushDemo.unity
     guid: d9aa0923d3b87a545be54dd98280fb5d

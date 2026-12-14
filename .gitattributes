@@ -1,0 +1,3 @@
+
+# Preserve the byte-locked importer metadata across Windows checkouts.
+Game/Assets/FabricatedDawn/Art/RushFour/*.png.meta text eol=lf

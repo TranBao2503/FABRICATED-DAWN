@@ -73,6 +73,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M4_FIXED_A
       dialogueId: 
       destinationRoom: 
@@ -122,6 +124,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_LOOP_B
@@ -171,6 +175,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_LOOP_B
@@ -224,6 +230,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_SIDE
@@ -295,6 +303,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M4_FIXED_B
       dialogueId: 
       destinationRoom: 
@@ -344,6 +354,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_LOOP_A
@@ -393,6 +405,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_LOOP_A
@@ -446,6 +460,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_SIDE
@@ -495,6 +511,8 @@ MonoBehaviour:
       hiddenAfterEvent: interaction:M4_FATHER_GLIMPSE
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: 
@@ -567,6 +585,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 4e1c310acedce8744b87e34002f65f84, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: 
@@ -616,6 +636,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_PAST_ENTRY
@@ -665,6 +687,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_LOOP_A
@@ -736,6 +760,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M4_EXIT_CLUE
       dialogueId: 
       destinationRoom: 
@@ -785,6 +811,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M4_WINDOW_CLUE
       dialogueId: 
       destinationRoom: 
@@ -834,6 +862,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_PAST_HALL
@@ -883,6 +913,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M3_PHOTO
       dialogueId: 
       destinationRoom: 
@@ -954,6 +986,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_HIDDEN
@@ -1003,6 +1037,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_PAST_ENTRY
@@ -1074,6 +1110,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M4_OBJECT_CLUE
       dialogueId: 
       destinationRoom: 
@@ -1129,6 +1167,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: 
@@ -1178,6 +1218,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_PAST_HALL
@@ -1227,6 +1269,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       destinationRoom: M4_MILESTONE
@@ -1298,6 +1342,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M3_PHOTO
       dialogueId: 
       destinationRoom: 
@@ -1308,6 +1354,57 @@ MonoBehaviour:
       response: "1 b\u1EE9c \u1EA3nh gia \u0111\xECnh (?) nh\u01B0ng t\u1EA5t c\u1EA3 c\xE1c th\xE0nh vi\xEAn \u0111\u1EC1u b\u1ECB b\xF4i \u0111en m\u1EB7t nh\xECn kh\xF4ng r\xF5"
       lockedResponse: 
       checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      afterApparition: 
+    - id: M4_TO_CHAPTER5
+      label: "Ti\u1EBFp t\u1EE5c t\xECm d\u1EA5u v\u1EBFt"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.65
+        y: 0.76
+        width: 0.3
+        height: 0.12
+      visualClass: action
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: M4_COMPLETE
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M4_COMPLETE
+      visibleAfterEvent: 
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
+      clueId: 
+      dialogueId: 
+      destinationRoom: M5_PAST_DINING
+      solvesPuzzle: M5_ENTERED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: M5_PAST_DINING
+      response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
+      lockedResponse: 
+      checkpointAfter: 1
       sceneHotspot: 1
       reverseView: 0
       apparitionSeconds: 0

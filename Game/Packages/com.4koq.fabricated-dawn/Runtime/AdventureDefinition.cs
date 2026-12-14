@@ -3,6 +3,8 @@ using UnityEngine;
 
 namespace FabricatedDawn
 {
+    public enum ChildDisposition { None, Return, Leave, Harm }
+
     public enum InteractionKind { Inspect, Pickup, UseItem, ReadClue, Talk, Travel }
 
     [Serializable]
@@ -33,6 +35,8 @@ namespace FabricatedDawn
         public string hiddenAfterEvent;
         public ItemDefinition item;
         public bool consumeItem;
+        public ChildDisposition childDisposition;
+        public bool breaksSanctuary;
         public string clueId;
         public string dialogueId;
         public string destinationRoom;

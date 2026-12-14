@@ -50,7 +50,7 @@ Bản sao trước khi tổ chức, manifest hash và báo cáo đối chiếu n
 
 ## Chapter trong project Unity
 
-`Game/Assets/FabricatedDawn/Chapters/` chứa `Game.asset`, `Opening/`, `Chapter01/`, `Chapter02/`, `Chapter03/`, `Chapter04/` và `Shared/`. Mỗi thư mục màn có scene `.unity` và nội dung `.asset` riêng. Xem [hướng dẫn chapter](CHAPTERS.md).
+`Game/Assets/FabricatedDawn/Chapters/` chứa `Game.asset`, `Opening/`, `Chapter01/`, `Chapter02/`, `Chapter03/`, `Chapter04/`, `Chapter05/`, `Chapter06/` và `Shared/`. Mỗi thư mục màn có scene `.unity` và nội dung `.asset` riêng. Xem [hướng dẫn chapter](CHAPTERS.md).
 
 `Assets/FabricatedDawn/Scenes` cũ đã chuyển nguyên GUID sang `Assets/FabricatedDawn/Development/LegacyScenes`. Các scene đó được giữ để regression, tắt trong build; Opening là scene đầu tiên trong build hiện tại. Art và ID/save không đổi.
 
@@ -61,3 +61,5 @@ Bản sao trước khi tổ chức, manifest hash và báo cáo đối chiếu n
 ## Nhân vật và POV
 
 `Game/Assets/FabricatedDawn/Art/Characters` chứa Bia/Bang/Bao (mỗi người 7 pose), Spirits/smiling-ghost.png và CharacterLibrary.asset dùng chung. `import-manifest.json` ghi nguồn/hash. Không copy asset theo từng chapter; Nam vẫn là POV. Bộ chuẩn bị đầy đủ và bản gốc giữ ở `references/characters/2026-12-06`. Runtime resolver ở `CaseFileAdventureUI.Characters.cs`; POV Vỗ Vai Ma ở `.Ritual.cs`, chỉ dịch/phóng UI 2D.
+
+Màn 5–6 dùng Chapter05/Chapter06, item ký ức mới ở Chapters/Shared/Chapter56Items. ChapterFiveSetup/ChapterSixSetup giữ ID từ branch Chapter5; Chapter56Setup chỉ tạo phần mới và nối campaign. Không dùng generator legacy để ghi lại Màn 1–4.

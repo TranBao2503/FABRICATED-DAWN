@@ -11,10 +11,10 @@ namespace FabricatedDawn.CaseFile.Editor
 {
     public static class ChapterFiveSetup
     {
-        const string Data = "Assets/FabricatedDawn/Data/ChapterFive";
-        const string ArtRoot = "Assets/FabricatedDawn/Art/ChapterOne";
-        public const string ContentPath = Data + "/ChapterFive.asset";
-        public const string ScenePath = "Assets/FabricatedDawn/Development/LegacyScenes/ChapterFive.unity";
+        const string Data = "Assets/FabricatedDawn/Chapters/Shared/Chapter56Items";
+        const string ArtRoot = "Assets/FabricatedDawn/Art/RushFour";
+        public const string ContentPath = "Assets/FabricatedDawn/Chapters/Chapter05/Chapter05.asset";
+        public const string ScenePath = "Assets/FabricatedDawn/Chapters/Chapter05/Chapter05.unity";
 
         static ItemDefinition toyShard1, toyShard2, toyShard3, toyBoxKey, wardCharm, husbandLetter, cassetteTape;
         static readonly List<AdventureRoom> rooms = new List<AdventureRoom>();
@@ -22,80 +22,30 @@ namespace FabricatedDawn.CaseFile.Editor
         static readonly List<DialogueDefinition> dialogues = new List<DialogueDefinition>();
 
         [MenuItem("Tools/Fabricated Dawn/Màn 5/Chuẩn bị và mở Những người chưa đi")]
-        public static void Open()
+        public static void Open(){Chapter56Setup.Apply();CampaignSetup.Open5();}
+        internal static AdventureDefinition Build(AdventureDefinition settings)
         {
-            if (EditorApplication.isPlaying) throw new InvalidOperationException("Dừng Play trước khi chuẩn bị màn.");
-            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-
-            Directory.CreateDirectory(Data);
-            AssetDatabase.Refresh();
-            ImportArt();
-
-            toyShard1 = Item("M5_SHARD_1", "Mảnh tranh sáp 1 (góc tủ đồ chơi)", "Mảnh tranh bút sáp vẽ nét góc ngủ và chỗ giấu đồ chơi.", "fd-010");
-            toyShard2 = Item("M5_SHARD_2", "Mảnh tranh sáp 2 (dưới chạn gỗ)", "Mảnh tranh bút sáp nét xanh-đỏ chỉ đường vào góc ngủ.", "fd-010");
-            toyShard3 = Item("M5_SHARD_3", "Mảnh tranh sáp 3 (sau ghế bàn ăn)", "Mảnh tranh bút sáp hoàn chỉnh nét vẽ chiếc hộp cũ.", "fd-010");
-            toyBoxKey = Item("M5_TOY_KEY", "Chìa khóa hộp cũ của bé", "Chìa nhỏ mở chiếc hộp cũ giấu đồ chơi ở góc ngủ.", "fd-022");
-            wardCharm = Item("M5_WARD_CHARM", "Bùa trấn sắc đỏ", "Vật trấn có thể gây tổn thương cho vong nhi nếu sử dụng.", "fd-026");
-            husbandLetter = Item("M5_HUSBAND_LETTER", "Thư chưa gửi của người chồng", "Bức thư chưa gửi nhắc tới mẹ ruột, người họ hàng và một ngăn giấu khác.", "fd-010");
-            cassetteTape = Item("M5_CASSETTE", "Băng cassette cũ", "Cuộn băng trong ngăn tủ của người chồng ghi lại lời nhắc mơ hồ.", "fd-007");
-
-            var content = AssetDatabase.LoadAssetAtPath<AdventureDefinition>(ContentPath);
-            if (content == null)
-            {
-                content = ScriptableObject.CreateInstance<AdventureDefinition>();
-                AssetDatabase.CreateAsset(content, ContentPath);
-            }
-
-            content.contentId = "fabricated-dawn-chapter-five-v1";
-            content.startRoomId = "M5_PAST_DINING";
-            content.isStoryDemo = false;
-            content.plannedChapterCount = 8;
-            content.completionPuzzleId = "";
-            content.items = new[] { toyShard1, toyShard2, toyShard3, toyBoxKey, wardCharm, husbandLetter, cassetteTape };
-            content.initialItems = new[] { wardCharm };
-
-            rooms.Clear();
-            clues.Clear();
-            dialogues.Clear();
-
-            BuildChapter5();
-            // Nối phòng Màn 6 để chơi hết Màn 5 thì đi tiếp được.
-            ChapterSixSetup.Build(rooms, clues, dialogues);
-
-            content.rooms = rooms.ToArray();
-            content.clues = clues.ToArray();
-            content.dialogues = dialogues.ToArray();
-            content.initiallyUnlockedRooms = content.rooms.Select(r => r.id).ToArray();
-            content.initialObjective = "Màn 5: Tìm đủ 3 mảnh tranh sáp, mở hộp đồ chơi của bé và ngăn kéo của chồng.";
-            content.objectiveUpdates = new[]
-            {
-                Obj("M5_SHARDS_READY", "Đã đủ 3 mảnh tranh sáp: tới góc ngủ tìm chìa và mở hộp cũ của bé."),
-                Obj("M5_TOY_DECIDED", "Đã xử lý đồ chơi của bé. Nếu chưa, hãy mở ngăn kéo khóa của người chồng bằng mã từ lịch và ảnh cũ."),
-                Obj("M5_HUSBAND_OPENED", "Đã đọc thư và nghe băng. Tiếng ru vang gần: nấp và rút về phòng thờ!"),
-                Obj("M5_FLED_TO_SHRINE", "Đã thoát tiếng ru. Về phòng thờ đối chiếu thư, sổ và băng."),
-                Obj("M5_SHRINE_CLUE", "Đã đối chiếu xong. Nghỉ lại trong phòng thờ để sang Màn 6.")
-            }.Concat(ChapterSixSetup.Objectives()).ToArray();
-
-            EditorUtility.SetDirty(content);
-
-            if (!File.Exists(ScenePath) && !AssetDatabase.CopyAsset("Assets/FabricatedDawn/Development/LegacyScenes/StoryDemo.unity", ScenePath))
-                throw new IOException("Thiếu scene mẫu StoryDemo.");
-
-            var scene = EditorSceneManager.OpenScene(ScenePath);
-            var ui = UnityEngine.Object.FindAnyObjectByType<CaseFileAdventureUI>();
-            if (ui == null) throw new InvalidOperationException("Scene thiếu giao diện.");
-            ui.content = content;
-            EditorUtility.SetDirty(ui);
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-
-            EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) }
-                .Concat(EditorBuildSettings.scenes.Where(s => s.path != ScenePath)).ToArray();
-
-            AssetDatabase.SaveAssets();
-            Verify();
-            Debug.Log("CHAPTER_FIVE_READY: " + ScenePath);
+            Directory.CreateDirectory(Data);AssetDatabase.Refresh();
+            toyShard1=Item("M5_SHARD_1","Mảnh tranh sáp 1","Mảnh tranh chỉ góc ngủ của bé.","fd-010");
+            toyShard2=Item("M5_SHARD_2","Mảnh tranh sáp 2","Mảnh tranh chỉ chỗ giấu đồ chơi.","fd-010");
+            toyShard3=Item("M5_SHARD_3","Mảnh tranh sáp 3","Mảnh tranh còn thiếu.","fd-010");
+            toyBoxKey=Item("M5_TOY_KEY","Chìa khóa hộp cũ","Chìa nhỏ tìm thấy từ bức tranh ghép.","fd-022");
+            wardCharm=settings.Item("RUSH_WARD");if(wardCharm==null)throw new InvalidOperationException("Missing existing ward from Màn 3.");
+            husbandLetter=Item("M5_HUSBAND_LETTER","Thư chưa gửi của người chồng","Thư nhắc tới người trong dòng họ và một ngăn giấu khác.","fd-010");
+            cassetteTape=Item("M5_CASSETTE","Băng cassette cũ","Cuộn băng trong ngăn tủ.","fd-007");
+            rooms.Clear();clues.Clear();dialogues.Clear();BuildChapter5();
+            var c=ScriptableObject.CreateInstance<AdventureDefinition>();c.contentId=settings.contentId;c.isStoryDemo=true;c.completionPuzzleId="";
+            c.startRoomId="M5_PAST_DINING";c.rooms=rooms.ToArray();c.clues=clues.ToArray();c.dialogues=dialogues.ToArray();
+            c.items=new[]{toyShard1,toyShard2,toyShard3,toyBoxKey,husbandLetter,cassetteTape};return c;
         }
+        internal static AdventureObjective[] Objectives()=>new[]{
+            Obj("M5_ENTERED","Tìm ba mảnh tranh bút sáp ở khu bàn ăn, rồi ghép lại."),
+            Obj("M5_SHARDS_READY","Tới góc ngủ của bé, tìm chìa và mở hộp cũ."),
+            Obj("M5_TOY_BOX_OPENED","Xem đồ trong hộp, rồi quyết định trả đồ, để yên hay dùng vật trấn."),
+            Obj("M5_TOY_DECIDED","Tìm mã ở lịch và ảnh cũ để mở ngăn tủ của người chồng."),
+            Obj("M5_HUSBAND_OPENED","Tiếng ru đang tới gần. Nấp rồi tìm về phòng thờ."),
+            Obj("M5_FLED_TO_SHRINE","Mang thư, sổ và băng vào phòng thờ để đối chiếu."),
+            Obj("M5_SHRINE_CLUE","Nghỉ lại trong phòng thờ, lắng nghe lời nhắc trong giấc mơ.")};
 
         static void BuildChapter5()
         {
@@ -135,7 +85,7 @@ namespace FabricatedDawn.CaseFile.Editor
             var mergeShards = Inspect("M5_MERGE_SHARDS", "Ghép 3 mảnh tranh bút sáp", .50f, .36f, .22f, .10f,
                 "Ba mảnh tranh sáp khớp lại, vẽ rõ góc ngủ và chiếc hộp nhỏ của bé cùng chìa khóa đặt cạnh.");
             mergeShards.requiredPuzzles = new[] { "M5_SHARD_1", "M5_SHARD_2", "M5_SHARD_3" };
-            mergeShards.solvesPuzzle = "M5_SHARDS_READY";
+            mergeShards.solvesPuzzle = "M5_SHARDS_READY";mergeShards.visualClass="choice";mergeShards.visibleAfterPuzzles=mergeShards.requiredPuzzles;mergeShards.hiddenAfterPuzzle="M5_SHARDS_READY";
 
             Room("M5_PAST_DINING", "Nhà quá khứ · Chạn gỗ & Bàn ăn", "living",
                 shard1, shard2, shard3, mergeShards,
@@ -155,7 +105,7 @@ namespace FabricatedDawn.CaseFile.Editor
             var openToyBox = H("M5_OPEN_TOY_BOX", "Mở hộp cũ bằng chìa khóa", InteractionKind.UseItem, .36f, .56f, .16f, .14f,
                 "Hộp cũ bật mở. Bên trong có sổ ghi những ngày bé bị sốt, vỏ thuốc và một mảnh ảnh gia đình. Vong nhi thoáng hiện, không tấn công.");
             openToyBox.item = toyBoxKey;
-            openToyBox.solvesPuzzle = "M5_TOY_BOX_OPENED";
+            openToyBox.solvesPuzzle = "M5_TOY_BOX_OPENED";openToyBox.visibleAfterEvent="pickup:M5_TOY_KEY";openToyBox.hiddenAfterPuzzle="M5_TOY_BOX_OPENED";openToyBox.checkpointAfter=true;
 
             // Ba lựa chọn loại trừ nhau: cùng giải một puzzle rồi cùng ẩn.
             var toyReturn = Read("M5_CHOICE_RETURN", "Lựa chọn: Trả đồ cho bé", "M5_CHOICE_RETURN_CLUE", "M5_TOY_DECIDED", .15f, .74f, .24f, .10f, Art("fd-031"));
@@ -163,16 +113,17 @@ namespace FabricatedDawn.CaseFile.Editor
             var toyHarm = H("M5_CHOICE_HARM", "Lựa chọn: Dùng vật trấn làm tổn thương vong nhi", InteractionKind.UseItem, .69f, .74f, .26f, .10f,
                 "Vật trấn lóe sáng làm vong nhi giật lùi; người mẹ ngoài hành lang trở nên kích động hơn, giảm hỗ trợ về sau.");
             toyHarm.item = wardCharm;
-            toyHarm.solvesPuzzle = "M5_TOY_DECIDED";
+            toyHarm.solvesPuzzle = "M5_TOY_DECIDED";toyHarm.childDisposition=ChildDisposition.Harm;
+            toyReturn.childDisposition=ChildDisposition.Return;toyLeave.childDisposition=ChildDisposition.Leave;
             foreach (var choice in new[] { toyReturn, toyLeave, toyHarm })
             {
-                choice.visibleAfterPuzzle = "M5_TOY_BOX_OPENED";
+                choice.visibleAfterPuzzle = "M5_CHILD_BOX_READ";
                 choice.hiddenAfterPuzzle = "M5_TOY_DECIDED";
-                choice.checkpointAfter = true;
+                choice.checkpointAfter = true;choice.visualClass="choice";choice.requiredPuzzle="M5_CHILD_BOX_READ";
             }
 
             var talkChild = Talk("M5_TALK_CHILD", "Quan sát vong nhi", "M5_GHOST_CHILD_HELP", .62f, .30f, .18f, .16f);
-            talkChild.visibleAfterPuzzle = "M5_TOY_BOX_OPENED";
+            talkChild.visibleAfterPuzzle = "M5_TOY_BOX_OPENED";talkChild.hiddenAfterPuzzle="M5_TOY_DECIDED";
 
             var readToyBox = Read("M5_READ_TOY_BOX", "Xem sổ sốt, vỏ thuốc & mảnh ảnh", "M5_CHILD_BOX_CLUE", "M5_CHILD_BOX_READ", .54f, .54f, .16f, .14f, Art("fd-070"));
             readToyBox.visibleAfterPuzzle = "M5_TOY_BOX_OPENED";
@@ -195,29 +146,29 @@ namespace FabricatedDawn.CaseFile.Editor
             unlockDrawer.requiredPuzzles = new[] { "M5_CODE_1904", "M5_CODE_88" };
             unlockDrawer.lockedResponse = "Ngăn kéo có khóa số. Hãy xem kỹ lịch và ảnh cũ.";
             unlockDrawer.solvesPuzzle = "M5_DRAWER_UNLOCKED";
-            unlockDrawer.checkpointAfter = true;
+            unlockDrawer.checkpointAfter = true;unlockDrawer.visibleAfterPuzzles=unlockDrawer.requiredPuzzles;
 
             var takeLetter = H("M5_TAKE_LETTER", "Lấy thư chưa gửi", InteractionKind.Pickup, .64f, .66f, .12f, .10f,
                 "Nhặt được thư chưa gửi. Khi đọc tới đoạn liên quan mẹ ruột, vong nam hiện chớp nhoáng rồi rút lui.");
             takeLetter.item = husbandLetter; takeLetter.artwork = husbandLetter.icon;
             takeLetter.requiredPuzzle = "M5_DRAWER_UNLOCKED";
-            takeLetter.solvesPuzzle = "M5_GOT_LETTER";
+            takeLetter.solvesPuzzle = "M5_GOT_LETTER";takeLetter.visibleAfterPuzzle="M5_DRAWER_UNLOCKED";
 
             var takeCassette = H("M5_TAKE_CASSETTE", "Lấy băng cassette", InteractionKind.Pickup, .78f, .66f, .12f, .10f,
                 "Nhặt được băng cassette của người chồng.");
             takeCassette.item = cassetteTape; takeCassette.artwork = cassetteTape.icon;
             takeCassette.requiredPuzzle = "M5_DRAWER_UNLOCKED";
-            takeCassette.solvesPuzzle = "M5_GOT_CASSETTE";
+            takeCassette.solvesPuzzle = "M5_GOT_CASSETTE";takeCassette.visibleAfterPuzzle="M5_DRAWER_UNLOCKED";
 
             var readHusbandSecret = Read("M5_READ_HUSBAND_SECRET", "Đọc thư & nghe băng (đoạn mẹ ruột)", "M5_HUSBAND_SECRET_CLUE", "M5_HUSBAND_OPENED", .48f, .66f, .14f, .10f, Art("fd-010"));
             readHusbandSecret.requiredPuzzles = new[] { "M5_GOT_LETTER", "M5_GOT_CASSETTE" };
-            readHusbandSecret.checkpointAfter = true;
+            readHusbandSecret.checkpointAfter = true;readHusbandSecret.visibleAfterPuzzles=readHusbandSecret.requiredPuzzles;
 
             var hideAndFlee = Inspect("M5_HIDE_AND_FLEE", "Nấp khi tiếng ru tới gần & rút về phòng thờ", .22f, .68f, .24f, .12f,
                 "Tiếng ru dội sát bên. Nhóm nép mình qua đoạn chuyển cảnh ngắn rồi chạy về phòng thờ.");
             hideAndFlee.requiredPuzzle = "M5_HUSBAND_OPENED";
             hideAndFlee.solvesPuzzle = "M5_FLED_TO_SHRINE";
-            hideAndFlee.checkpointAfter = true;
+            hideAndFlee.checkpointAfter = true;hideAndFlee.visualClass="choice";hideAndFlee.visibleAfterPuzzle="M5_HUSBAND_OPENED";hideAndFlee.hiddenAfterPuzzle="M5_FLED_TO_SHRINE";
 
             var enterShrineFromChase = Go("M5_CHASE_TO_SHRINE", "Vào phòng thờ an toàn →", "M5_SHRINE_M5", .76f, .76f, .20f, .12f);
             enterShrineFromChase.requiredPuzzle = "M5_FLED_TO_SHRINE";
@@ -232,12 +183,12 @@ namespace FabricatedDawn.CaseFile.Editor
 
             // ---- Phòng thờ ----
             var examine = Read("M5_EXAMINE_CLUES_IN_SHRINE", "Đối chiếu thư, sổ & băng trong phòng thờ", "M5_SHRINE_CLUE_CLUE", "M5_SHRINE_CLUE", .35f, .42f, .28f, .16f, Art("fd-070"));
-            examine.requiredPuzzles = new[] { "M5_TOY_DECIDED", "M5_FLED_TO_SHRINE" };
+            examine.requiredPuzzles = new[] { "M5_TOY_DECIDED", "M5_FLED_TO_SHRINE" };examine.visibleAfterPuzzles=examine.requiredPuzzles;
             examine.lockedResponse = "Còn thiếu: xử lý đồ chơi của bé, và lấy thư cùng băng của người chồng.";
 
             var goM6 = Go("M5_TO_M6_DREAM", "Nghỉ lại trong phòng thờ · Vào Màn 6 →", "M6_DREAM_SHRINE", .72f, .66f, .24f, .12f);
             goM6.requiredPuzzle = "M5_SHRINE_CLUE";
-            goM6.checkpointAfter = true;
+            goM6.checkpointAfter = true;goM6.solvesPuzzle="M6_ENTERED";goM6.visualClass="choice";goM6.visibleAfterPuzzle="M5_SHRINE_CLUE";
 
             Room("M5_SHRINE_M5", "Phòng thờ · Điểm tựa tạm thời (Màn 5)", "shrine",
                 examine, goM6,
@@ -252,10 +203,13 @@ namespace FabricatedDawn.CaseFile.Editor
                 title = title,
                 chapter = 5,
                 subtitle = "MÀN 5 · NHỮNG NGƯỜI CHƯA ĐI",
-                presentBackground = BG(bg),
+                presentBackground = BG(bg),pastBackground=BG(bg),pastOnly=true,
                 hotspots = hotspots,
                 placeholderColor = new Color(.23f, .24f, .21f)
             };
+            foreach(var h in hotspots)if(h.artwork==null&&h.kind!=InteractionKind.Travel&&h.visualClass!="choice"){
+                h.visualClass="choice";if(h.kind==InteractionKind.Inspect&&!string.IsNullOrEmpty(h.solvesPuzzle))h.hiddenAfterPuzzle=h.solvesPuzzle;
+            }
             rooms.Add(r);
             return r;
         }
@@ -266,7 +220,7 @@ namespace FabricatedDawn.CaseFile.Editor
         internal static AdventureHotspot Go(string id, string label, string room, float x, float y, float w, float h)
         {
             var a = H(id, label, InteractionKind.Travel, x, y, w, h, "Đã tới khu vực tiếp theo.");
-            a.destinationRoom = room;
+            a.destinationRoom = room;a.unlocksRoom=room;
             return a;
         }
 
@@ -299,6 +253,7 @@ namespace FabricatedDawn.CaseFile.Editor
 
         internal static Sprite BG(string name)
         {
+            if(name=="living")name="living-past";else if(name=="bedroom")name="hidden-room";else if(name=="hall")name="hall-past";else if(name=="hall-night")name="hall-reverse-past";
             var path = ArtRoot + "/" + name + ".png";
             var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(path);
             if (sprite == null) Debug.LogWarning("Thiếu ảnh nền: " + path);
@@ -328,132 +283,12 @@ namespace FabricatedDawn.CaseFile.Editor
             item.displayName = title;
             item.purpose = purpose;
             item.icon = Art(art);
-            item.uses = 1;
+            item.uses = 1;item.origin=ItemOrigin.Memory;item.pastOnly=true;
             EditorUtility.SetDirty(item);
             return item;
         }
 
-        internal static void ImportArt()
-        {
-            if (!Directory.Exists(ArtRoot)) return;
-            foreach (var file in Directory.GetFiles(ArtRoot, "*.png"))
-            {
-                var path = file.Replace('\\', '/');
-                var importer = (TextureImporter)AssetImporter.GetAtPath(path);
-                if (importer == null) continue;
-                importer.textureType = TextureImporterType.Sprite;
-                importer.spriteImportMode = SpriteImportMode.Single;
-                importer.alphaIsTransparency = true;
-                importer.mipmapEnabled = false;
-                importer.maxTextureSize = 4096;
-                importer.textureCompression = TextureImporterCompression.Uncompressed;
-                importer.SaveAndReimport();
-            }
-        }
-
         [MenuItem("Tools/Fabricated Dawn/Màn 5/Kiểm tra gameplay và checkpoint")]
-        public static void Verify()
-        {
-            var c = AssetDatabase.LoadAssetAtPath<AdventureDefinition>(ContentPath);
-            if (c == null) throw new InvalidOperationException("Chưa có nội dung Màn 5. Hãy chạy menu Chuẩn bị trước.");
-            var sandbox = AssetDatabase.LoadAssetAtPath<AdventureDefinition>("Assets/FabricatedDawn/Data/Sandbox/ToolkitAdventure.asset");
-            var report = sandbox != null ? ToolkitVerification.Run(sandbox) : new VerificationReport();
-
-            Check(report, "Content validates", () =>
-            {
-                var errors = AdventureValidator.Errors(c);
-                Require(errors.Count == 0, string.Join("; ", errors));
-            });
-
-            Check(report, "M5 toy puzzle requires 3 shards; only one choice can be made", () =>
-            {
-                var s = new AdventureSession(c);
-                OpenToyBox(s);
-                Act(s, "M5_CHOICE_RETURN");
-                Require(s.Story.State.clues.Contains("M5_CHOICE_RETURN_CLUE"));
-                Require(!s.Interact("M5_CHOICE_LEAVE").succeeded);
-                Require(s.SelectItem("M5_WARD_CHARM"));
-                Require(!s.Interact("M5_CHOICE_HARM").succeeded);
-            });
-
-            Check(report, "M5 harm choice locks the other choices", () =>
-            {
-                var s = new AdventureSession(c);
-                OpenToyBox(s);
-                Require(s.SelectItem("M5_WARD_CHARM"));
-                Act(s, "M5_CHOICE_HARM");
-                Require(!s.Interact("M5_CHOICE_RETURN").succeeded);
-                Require(!s.Interact("M5_CHOICE_LEAVE").succeeded);
-            });
-
-            Check(report, "M5 husband drawer needs both codes; checkpoints restore in study", () =>
-            {
-                var s = new AdventureSession(c);
-                Act(s, "M5_TO_STUDY");
-                Require(!s.Interact("M5_UNLOCK_DRAWER").succeeded);
-                Act(s, "M5_CHECK_CALENDAR");
-                Act(s, "M5_CHECK_OLD_PHOTO");
-                Act(s, "M5_UNLOCK_DRAWER");
-                var cpDrawer = s.Story.CaptureCheckpoint();
-                Act(s, "M5_TAKE_LETTER");
-                Act(s, "M5_TAKE_CASSETTE");
-                Act(s, "M5_READ_HUSBAND_SECRET");
-                Act(s, "M5_HIDE_AND_FLEE");
-                var cpChase = s.Story.CaptureCheckpoint();
-                Act(s, "M5_CHASE_TO_SHRINE");
-                Require(s.CurrentRoom.id == "M5_SHRINE_M5");
-                var restored = new AdventureSession(c);
-                restored.Restore(cpDrawer);
-                Require(restored.CurrentRoom.id == "M5_HUSBAND_STUDY");
-                restored.Restore(cpChase);
-                Require(restored.CurrentRoom.id == "M5_HUSBAND_STUDY");
-            });
-
-            Check(report, "M5 cannot be skipped from the shrine", () =>
-            {
-                var s = new AdventureSession(c);
-                Act(s, "M5_TO_SHRINE_SAFE");
-                Require(!s.Interact("M5_EXAMINE_CLUES_IN_SHRINE").succeeded);
-                Require(!s.Interact("M5_TO_M6_DREAM").succeeded);
-            });
-
-            Check(report, "Finishing M5 leads into M6", () =>
-            {
-                var s = new AdventureSession(c);
-                OpenToyBox(s);
-                Act(s, "M5_CHOICE_LEAVE");
-                Act(s, "M5_CHILD_BACK");
-                FinishStudy(s);
-                Act(s, "M5_EXAMINE_CLUES_IN_SHRINE");
-                Act(s, "M5_TO_M6_DREAM");
-                Require(s.CurrentRoom.id == "M6_DREAM_SHRINE" && s.CurrentRoom.chapter == 6);
-            });
-
-            Directory.CreateDirectory("Assets/FabricatedDawn/Reports");
-            File.WriteAllText("Assets/FabricatedDawn/Reports/chapter-five-checks.json", JsonUtility.ToJson(report, true));
-            AssetDatabase.Refresh();
-            if (report.failed.Count > 0) throw new InvalidOperationException(string.Join("\n", report.failed));
-            Debug.Log("CHAPTER_FIVE_VERIFIED: " + report.passed.Count + " passed, 0 failed.");
-        }
-
-        // Từ phòng đầu: ghép tranh, lấy chìa, mở hộp. Kết thúc ở phòng của bé.
-        static void OpenToyBox(AdventureSession s)
-        {
-            foreach (var id in new[] { "M5_PICK_SHARD_1", "M5_PICK_SHARD_2", "M5_PICK_SHARD_3", "M5_MERGE_SHARDS", "M5_TO_CHILD_ROOM", "M5_PICK_TOY_KEY" })
-                Act(s, id);
-            Require(s.SelectItem("M5_TOY_KEY"));
-            Act(s, "M5_OPEN_TOY_BOX");
-        }
-
-        // Từ khu bàn ăn: hoàn thành phòng làm việc. Kết thúc ở phòng thờ.
-        static void FinishStudy(AdventureSession s)
-        {
-            foreach (var id in new[] { "M5_TO_STUDY", "M5_CHECK_CALENDAR", "M5_CHECK_OLD_PHOTO", "M5_UNLOCK_DRAWER", "M5_TAKE_LETTER", "M5_TAKE_CASSETTE", "M5_READ_HUSBAND_SECRET", "M5_HIDE_AND_FLEE", "M5_CHASE_TO_SHRINE" })
-                Act(s, id);
-        }
-
-        internal static void Act(AdventureSession s, string id) { var r = s.Interact(id); Require(r.succeeded, id + ": " + r.message); }
-        internal static void Require(bool condition, string message = "M5 assertion failed") { if (!condition) throw new InvalidOperationException(message); }
-        internal static void Check(VerificationReport r, string name, Action test) { try { test(); r.passed.Add(name); } catch (Exception e) { r.failed.Add(name + ": " + e.Message); } }
+        public static void Verify()=>Chapter56Verification.Verify();
     }
 }

@@ -20,10 +20,10 @@ namespace FabricatedDawn.CaseFile.Editor
                 var source=AssetDatabase.LoadAssetAtPath<AdventureDefinition>(RushFourSetup.ContentPath);
                 Require(source!=null,"Missing pre-split reference");
                 var report=new VerificationReport{unityVersion=Application.unityVersion};
-                Check(report,"Opening and four independent chapter assets own every room exactly once",()=>{
-                    Require(game.chapters.Length==5&&game.chapters.Select(c=>c.number).SequenceEqual(new[]{0,1,2,3,4}));
+                Check(report,"Opening and independent chapter assets own every room exactly once",()=>{
+                    Require(game.chapters.Select(c=>c.number).SequenceEqual(Enumerable.Range(0,game.chapters.Length))&&(game.chapters.Length==5||game.chapters.Length==7));
                     Require(game.settings.rooms.Length==0&&game.settings.clues.Length==0&&game.settings.dialogues.Length==0);
-                    Require(content.rooms.Length==source.rooms.Length);
+                    Require(content.rooms.Count(r=>r.chapter<=4)==source.rooms.Length);
                     foreach(var room in source.rooms) {
                         var owners=game.chapters.Where(c=>c.rooms.Any(r=>r.id==room.id)).ToArray();
                         Require(owners.Length==1);
@@ -31,13 +31,13 @@ namespace FabricatedDawn.CaseFile.Editor
                     }
                 });
                 Check(report,"Stable room/hotspot IDs and story/save identity survive production fixes",()=>{
-                    Require(source.rooms.Select(r=>r.id).OrderBy(id=>id).SequenceEqual(content.rooms.Select(r=>r.id).OrderBy(id=>id)));
-                    foreach(var room in source.rooms) Require(room.hotspots.Select(h=>h.id).OrderBy(id=>id).SequenceEqual(content.Room(room.id).hotspots.Select(h=>h.id).OrderBy(id=>id)),"Hotspot identity changed: "+room.id);
+                    Require(source.rooms.Select(r=>r.id).OrderBy(id=>id).SequenceEqual(content.rooms.Where(r=>r.chapter<=4).Select(r=>r.id).OrderBy(id=>id)));
+                    foreach(var room in source.rooms) Require(room.hotspots.Select(h=>h.id).OrderBy(id=>id).SequenceEqual(content.Room(room.id).hotspots.Where(h=>h.id!="M4_TO_CHAPTER5").Select(h=>h.id).OrderBy(id=>id)),"Hotspot identity changed: "+room.id);
                     Same(source.clues,content.clues,c=>c.id);Same(source.dialogues,content.dialogues,d=>d.id);
-                    Require(source.items.SequenceEqual(content.items)&&source.initialItems.SequenceEqual(content.initialItems));
+                    Require(source.items.SequenceEqual(content.items.Where(i=>!i.id.StartsWith("M5_")))&&source.initialItems.SequenceEqual(content.initialItems));
                     Require(source.initiallyUnlockedRooms.SequenceEqual(content.initiallyUnlockedRooms));
-                    Require(source.objectiveUpdates.Select(o=>JsonUtility.ToJson(o)).SequenceEqual(content.objectiveUpdates.Select(o=>JsonUtility.ToJson(o))));
-                    Require(source.contentId==content.contentId&&source.startRoomId==content.startRoomId&&source.completionPuzzleId==content.completionPuzzleId);
+                    Require(source.objectiveUpdates.Select(o=>JsonUtility.ToJson(o)).SequenceEqual(content.objectiveUpdates.Take(source.objectiveUpdates.Length).Select(o=>JsonUtility.ToJson(o))));
+                    Require(source.contentId==content.contentId&&source.startRoomId==content.startRoomId&&(source.completionPuzzleId==content.completionPuzzleId||(game.chapters.Length==7&&content.completionPuzzleId=="")));
                     Require(source.initialObjective==content.initialObjective&&source.completedObjective==content.completedObjective);
                     Require(source.isStoryDemo==content.isStoryDemo&&source.plannedChapterCount==content.plannedChapterCount);
                 });
@@ -61,7 +61,7 @@ namespace FabricatedDawn.CaseFile.Editor
                     Require(restored.Story.CaptureCheckpoint()==old.Story.CaptureCheckpoint());
                     Require(game.ChapterForRoom(restored.CurrentRoom.id).number==4);
                 });
-                Check(report,"Only Opening and Chapter01–04 are enabled in build order",()=>{
+                Check(report,"Only the active campaign scenes are enabled in order, with Opening first",()=>{
                     Require(EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).SequenceEqual(game.chapters.Select(c=>c.scenePath)));
                     foreach(var chapter in game.chapters)Require(AssetDatabase.LoadAssetAtPath<SceneAsset>(chapter.scenePath)!=null);
                     Require(!AssetDatabase.IsValidFolder("Assets/FabricatedDawn/Scenes"));
@@ -83,7 +83,7 @@ namespace FabricatedDawn.CaseFile.Editor
             } finally { UnityEngine.Object.DestroyImmediate(content); }
         }
         static void Same<T>(T[] before,T[] after,Func<T,string> id) {
-            Require(before.Length==after.Length);
+            Require(before.Length<=after.Length);
             foreach(var value in before)Require(JsonUtility.ToJson(value)==JsonUtility.ToJson(after.Single(v=>id(v)==id(value))),"Content differs: "+id(value));
         }
         static void Require(bool condition,string message="Chapter verification failed") { if(!condition)throw new InvalidOperationException(message); }

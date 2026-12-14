@@ -1,12 +1,12 @@
 {
     "unityVersion": "6000.6.6f1",
     "passed": [
-        "Opening and four independent chapter assets own every room exactly once",
+        "Opening and independent chapter assets own every room exactly once",
         "Stable room/hotspot IDs and story/save identity survive production fixes",
         "All chapter and cross-chapter room, clue and puzzle references validate",
         "Each chapter preview uses progress earned through the unchanged route",
         "Existing checkpoint format restores inventory, clues and the enclosed world",
-        "Only Opening and Chapter01–04 are enabled in build order",
+        "Only the active campaign scenes are enabled in order, with Opening first",
         "Each scene references its own chapter and the shared campaign, with no duplicate controller"
     ],
     "failed": []

@@ -13,69 +13,15 @@ namespace FabricatedDawn.CaseFile.Editor
     public static class ChapterSixSetup
     {
         const string Data = "Assets/FabricatedDawn/Data/ChapterSix";
-        public const string ContentPath = Data + "/ChapterSix.asset";
-        public const string ScenePath = "Assets/FabricatedDawn/Development/LegacyScenes/ChapterSix.unity";
+        public const string ContentPath = "Assets/FabricatedDawn/Chapters/Chapter06/Chapter06.asset";
+        public const string ScenePath = "Assets/FabricatedDawn/Chapters/Chapter06/Chapter06.unity";
 
         static readonly List<AdventureRoom> rooms = new List<AdventureRoom>();
         static readonly List<ClueDefinition> clues = new List<ClueDefinition>();
         static readonly List<DialogueDefinition> dialogues = new List<DialogueDefinition>();
 
-        // Mở riêng Màn 6 để thử nhanh, không cần chơi lại Màn 5.
         [MenuItem("Tools/Fabricated Dawn/Màn 6/Chuẩn bị và mở Lời báo mộng")]
-        public static void Open()
-        {
-            if (EditorApplication.isPlaying) throw new InvalidOperationException("Dừng Play trước khi chuẩn bị màn.");
-            if (!Application.isBatchMode && !EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-
-            Directory.CreateDirectory(Data);
-            AssetDatabase.Refresh();
-            ImportArt();
-
-            var content = AssetDatabase.LoadAssetAtPath<AdventureDefinition>(ContentPath);
-            if (content == null)
-            {
-                content = ScriptableObject.CreateInstance<AdventureDefinition>();
-                AssetDatabase.CreateAsset(content, ContentPath);
-            }
-
-            content.contentId = "fabricated-dawn-chapter-six-v1";
-            content.startRoomId = "M6_DREAM_SHRINE";
-            content.isStoryDemo = false;
-            content.plannedChapterCount = 8;
-            content.completionPuzzleId = "";
-            content.items = new ItemDefinition[0];
-            content.initialItems = new ItemDefinition[0];
-
-            var allRooms = new List<AdventureRoom>();
-            var allClues = new List<ClueDefinition>();
-            var allDialogues = new List<DialogueDefinition>();
-            Build(allRooms, allClues, allDialogues);
-            content.rooms = allRooms.ToArray();
-            content.clues = allClues.ToArray();
-            content.dialogues = allDialogues.ToArray();
-            content.initiallyUnlockedRooms = content.rooms.Select(r => r.id).ToArray();
-            content.initialObjective = "Màn 6: Lắng nghe lời nhắc trong giấc mơ và đối chiếu với sơ đồ nhà quá khứ.";
-            content.objectiveUpdates = Objectives();
-            EditorUtility.SetDirty(content);
-
-            if (!File.Exists(ScenePath) && !AssetDatabase.CopyAsset("Assets/FabricatedDawn/Development/LegacyScenes/StoryDemo.unity", ScenePath))
-                throw new IOException("Thiếu scene mẫu StoryDemo.");
-
-            var scene = EditorSceneManager.OpenScene(ScenePath);
-            var ui = UnityEngine.Object.FindAnyObjectByType<CaseFileAdventureUI>();
-            if (ui == null) throw new InvalidOperationException("Scene thiếu giao diện.");
-            ui.content = content;
-            EditorUtility.SetDirty(ui);
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-
-            EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) }
-                .Concat(EditorBuildSettings.scenes.Where(s => s.path != ScenePath)).ToArray();
-
-            AssetDatabase.SaveAssets();
-            Verify();
-            Debug.Log("CHAPTER_SIX_READY: " + ScenePath);
-        }
+        public static void Open(){Chapter56Setup.Apply();CampaignSetup.Open6();}
 
         internal static void Build(List<AdventureRoom> targetRooms, List<ClueDefinition> targetClues, List<DialogueDefinition> targetDialogues)
         {
@@ -112,26 +58,28 @@ namespace FabricatedDawn.CaseFile.Editor
             pickWall.solvesPuzzle = "M6_DREAM_GUESSED";
             pickWall.checkpointAfter = true;
 
+            pickWall.requiredPuzzle="M6_DREAM";
             var pickCabinet = Inspect("M6_MAP_CABINET", "Đối chiếu: “tủ”", .46f, .44f, .18f, .16f,
                 "Từ khóa ngắn “tủ” vang lại; nghe rõ lời nhắc ngắn và thử đối chiếu lại trên sơ đồ.");
 
             var pickKnife = Inspect("M6_MAP_KNIFE", "Đối chiếu: “dao”", .68f, .44f, .18f, .16f,
                 "Từ khóa ngắn “dao” vang lại; nghe rõ lời nhắc ngắn và thử đối chiếu lại trên sơ đồ.");
 
+            dialogues.Single(d=>d.id=="M6_ANCESTOR_DREAM").puzzleOnComplete="M6_DREAM";
             var breach = Inspect("M6_SHRINE_BREACH", "Tỉnh dậy: Hình tượng bị xé / bẻ vặn trong phòng thờ", .36f, .66f, .28f, .14f,
                 "Tiếng ru xé toạc giấc mơ. Hình tượng trong phòng thờ bị bẻ vặn, lệ quỷ đã vượt ngưỡng ngay bên trong!");
             breach.requiredPuzzle = "M6_DREAM_GUESSED";
             breach.solvesPuzzle = "M6_BREACH_OCCURRED";
-            breach.checkpointAfter = true;
+            breach.checkpointAfter = true;breach.breaksSanctuary=true;breach.visualClass="choice";breach.visibleAfterPuzzle="M6_DREAM_GUESSED";breach.hiddenAfterPuzzle="M6_BREACH_OCCURRED";
 
             var dodgeFirstHit = Inspect("M6_DODGE_FIRST_STRIKE", "Né đòn tấn công đầu tiên trong phòng thờ", .66f, .66f, .28f, .14f,
                 "Bạn tránh được đòn đầu tiên của lệ quỷ ngay trong phòng thờ. Từ đây không còn phòng trú chắc chắn.");
             dodgeFirstHit.requiredPuzzle = "M6_BREACH_OCCURRED";
             dodgeFirstHit.solvesPuzzle = "M6_BREACH_ESCAPED";
-            dodgeFirstHit.checkpointAfter = true;
+            dodgeFirstHit.checkpointAfter = true;dodgeFirstHit.visualClass="choice";dodgeFirstHit.visibleAfterPuzzle="M6_BREACH_OCCURRED";dodgeFirstHit.hiddenAfterPuzzle="M6_BREACH_ESCAPED";
 
             var exitShrineToTarget = Go("M6_LEAVE_SHRINE_TO_M7_TARGET", "Rời phòng thờ · Hướng tới chỗ giấu chứng cứ (Màn 7) →", "M6_HALL_TO_M7", .40f, .83f, .40f, .10f);
-            exitShrineToTarget.requiredPuzzle = "M6_BREACH_ESCAPED";
+            exitShrineToTarget.requiredPuzzle = "M6_BREACH_ESCAPED";exitShrineToTarget.visualClass="choice";exitShrineToTarget.visibleAfterPuzzle="M6_BREACH_ESCAPED";exitShrineToTarget.checkpointAfter=true;
 
             var breachTrace = Read("M6_READ_BREACH_TRACE", "Ghi nhận dấu vết phòng thờ bị xâm nhập", "M6_BREACH_CLUE", "M6_BREACH_NOTED", .12f, .66f, .20f, .14f, null);
             breachTrace.visibleAfterPuzzle = "M6_BREACH_OCCURRED";
@@ -155,10 +103,17 @@ namespace FabricatedDawn.CaseFile.Editor
                 title = title,
                 chapter = 6,
                 subtitle = "MÀN 6 · LỜI BÁO MỘNG",
-                presentBackground = BG(bg),
+                presentBackground = BG(bg),pastBackground=BG(bg),pastOnly=true,
                 hotspots = hotspots,
                 placeholderColor = new Color(.23f, .24f, .21f)
             };
+            foreach(var h in hotspots)if(h.id.StartsWith("M6_MAP_")){h.visualClass="choice";h.visibleAfterPuzzle="M6_DREAM";h.hiddenAfterPuzzle="M6_DREAM_GUESSED";}
+            foreach(var h in hotspots){
+                if(h.id=="M6_DREAM_VOICE"){h.visualClass="choice";h.hiddenAfterPuzzle="M6_DREAM";}
+                if(h.id=="M6_VIEW_MARKED_MAP")h.visibleAfterPuzzle="M6_DREAM_GUESSED";
+                if(h.id=="M6_HEAR_DREAM_WORDS")h.visibleAfterPuzzle="M6_DREAM";
+                if(h.artwork==null&&h.kind==InteractionKind.Inspect)h.visualClass="choice";
+            }
             rooms.Add(r);
             return r;
         }
@@ -167,38 +122,6 @@ namespace FabricatedDawn.CaseFile.Editor
         static void TalkData(string id, string speaker, params string[] lines) => dialogues.Add(new DialogueDefinition { id = id, speaker = speaker, lines = lines });
 
         [MenuItem("Tools/Fabricated Dawn/Màn 6/Kiểm tra gameplay và checkpoint")]
-        public static void Verify()
-        {
-            var c = AssetDatabase.LoadAssetAtPath<AdventureDefinition>(ContentPath);
-            if (c == null) throw new InvalidOperationException("Chưa có nội dung Màn 6. Hãy chạy menu Chuẩn bị trước.");
-            var sandbox = AssetDatabase.LoadAssetAtPath<AdventureDefinition>("Assets/FabricatedDawn/Data/Sandbox/ToolkitAdventure.asset");
-            var report = sandbox != null ? ToolkitVerification.Run(sandbox) : new VerificationReport();
-
-            Check(report, "Content validates", () =>
-            {
-                var errors = AdventureValidator.Errors(c);
-                Require(errors.Count == 0, string.Join("; ", errors));
-            });
-
-            Check(report, "M6 dream clue, shrine breach, and escape unlock M7 path", () =>
-            {
-                var s = new AdventureSession(c);
-                Require(s.CurrentRoom.id == "M6_DREAM_SHRINE");
-                Require(!s.Interact("M6_READ_BREACH_TRACE").succeeded);
-                Require(!s.Interact("M6_SHRINE_BREACH").succeeded);
-                Act(s, "M6_MAP_WALL");
-                Act(s, "M6_SHRINE_BREACH");
-                Require(!s.Interact("M6_LEAVE_SHRINE_TO_M7_TARGET").succeeded);
-                Act(s, "M6_DODGE_FIRST_STRIKE");
-                Act(s, "M6_LEAVE_SHRINE_TO_M7_TARGET");
-                Require(s.CurrentRoom.id == "M6_HALL_TO_M7");
-            });
-
-            Directory.CreateDirectory("Assets/FabricatedDawn/Reports");
-            File.WriteAllText("Assets/FabricatedDawn/Reports/chapter-six-checks.json", JsonUtility.ToJson(report, true));
-            AssetDatabase.Refresh();
-            if (report.failed.Count > 0) throw new InvalidOperationException(string.Join("\n", report.failed));
-            Debug.Log("CHAPTER_SIX_VERIFIED: " + report.passed.Count + " passed, 0 failed.");
-        }
+        public static void Verify()=>Chapter56Verification.Verify();
     }
 }
