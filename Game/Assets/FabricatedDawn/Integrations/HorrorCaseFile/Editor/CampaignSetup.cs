@@ -27,6 +27,11 @@ namespace FabricatedDawn.CaseFile.Editor
         [MenuItem("Tools/Fabricated Dawn/Game/Mở Chapter 4")]
         public static void Open4() => OpenChapter(4);
 
+        [MenuItem("Tools/Fabricated Dawn/Game/Mở Chapter 5")]
+        public static void Open5()=>OpenChapter(5);
+        [MenuItem("Tools/Fabricated Dawn/Game/Mở Chapter 6")]
+        public static void Open6()=>OpenChapter(6);
+
         static void OpenChapter(int number)
         {
             if (EditorApplication.isPlaying) throw new InvalidOperationException("Dừng Play trước khi mở scene.");
@@ -126,7 +131,8 @@ namespace FabricatedDawn.CaseFile.Editor
             var first=new AdventureSession(content); Act(first,"RUSH_INTRO_NEXT");
             var second=RushFourVerification.AtEvening(content); Act(second,"M1_NEXT_EVENING");
             Act(second,"M1_END_GROUP");while(second.ActiveDialogue!=null)second.AdvanceDialogue(); Act(second,"M1_TO_M2");
-            return new[]{opening,first,second,RushFourVerification.Morning(content),RushFourVerification.Loop(content)};
+            var original=new[]{opening,first,second,RushFourVerification.Morning(content),RushFourVerification.Loop(content)};
+            return content.Room("M5_PAST_DINING")==null?original:original.Concat(Chapter56Setup.EntryStates(content)).ToArray();
         }
         static void Act(AdventureSession session,string id) {
             var result=session.Interact(id);if(!result.succeeded)throw new InvalidOperationException(id+": "+result.message);

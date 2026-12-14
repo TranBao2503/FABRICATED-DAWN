@@ -26,7 +26,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 Require(c.Room("RUSH_INTRO").narration.Contains("Đại học Thủy Lợi"));
                 Require(c.Room("M1_SHRINE")!=null&&c.Room("M1_HALL").hotspots.Any(h=>h.destinationRoom=="M1_SHRINE"));
                 Require(c.rooms.All(r=>r.ending!=StoryEnding.Good&&r.ending!=StoryEnding.True));
-                Require(c.rooms.Where(r=>r.chapter>=3).All(r=>r.chapter<=4));
+                Require(c.rooms.Where(r=>r.chapter>=3).All(r=>r.chapter<=(c.Room("M5_PAST_DINING")==null?4:6)));
             });
             Check(report,"All active backgrounds and item icons resolve; people use replaceable stick figures",()=>{
                 Require(c.rooms.All(r=>r.presentBackground!=null),"Missing background");
@@ -234,11 +234,11 @@ namespace FabricatedDawn.CaseFile.Editor
                 Require(!s.IsVisible(confirm),"Conclusion shown before window check");
                 Act(s,"M4_CHECK_WINDOW");Require(s.IsVisible(confirm),"All checks did not reveal conclusion");
                 var ready=new AdventureSession(c);ready.Restore(s.Story.CaptureCheckpoint());Require(ready.IsVisible(confirm));
-                Act(s,"M4_PAST_UP");Act(s,"M4_TO_HIDDEN");var finish=Act(s,"M4_CONFIRM");Require(finish.checkpoint&&s.Completed);
+                Act(s,"M4_PAST_UP");Act(s,"M4_TO_HIDDEN");var finish=Act(s,"M4_CONFIRM");Require(finish.checkpoint&&s.Completed==(c.Room("M5_PAST_DINING")==null));
                 Require(!s.IsVisible(confirm),"Completed conclusion stays on screen");
                 Act(s,"M4_REST");Require(s.CurrentRoom.id=="M4_MILESTONE"&&s.Story.State.ending==StoryEnding.None);
                 Require(!s.Story.CanChooseEnding(StoryEnding.Good,false)&&!s.Story.CanChooseEnding(StoryEnding.True,true));
-                var load=new AdventureSession(c);load.Restore(s.Story.CaptureCheckpoint());Require(load.Completed&&load.CurrentRoom.id=="M4_MILESTONE");
+                var load=new AdventureSession(c);load.Restore(s.Story.CaptureCheckpoint());Require(load.Completed==(c.Room("M5_PAST_DINING")==null)&&load.CurrentRoom.id=="M4_MILESTONE");
             });
             Check(report,"Two hall camera directions remain available through M4 and preserve travel",()=>{
                 foreach(var id in new[]{"M1_HALL","M1_HALL_NIGHT","M1_HALL_RETURN","DEMO_CHASE_HALL","M4_LOOP_A","M4_LOOP_B","M4_PAST_HALL"})

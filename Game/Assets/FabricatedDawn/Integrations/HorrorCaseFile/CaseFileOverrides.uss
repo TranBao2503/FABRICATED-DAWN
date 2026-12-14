@@ -162,3 +162,6 @@
 /* Portrait sprites retain their aspect ratio; the 2D POV crops the lower body. */
 .fd-ritual-character-art { top: 26%; width: 45%; height: 120%; -unity-background-scale-mode: scale-to-fit; }
 .fd-ritual-ghost-art { top: 24%; width: 30%; height: 76%; -unity-background-scale-mode: scale-to-fit; }
+
+.fd-context-choices { position: absolute; left: 6%; right: 6%; bottom: 18%; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.fd-context-choices .fd-nav-button { margin: 4px; max-width: 42%; white-space: normal; min-height: 44px; }

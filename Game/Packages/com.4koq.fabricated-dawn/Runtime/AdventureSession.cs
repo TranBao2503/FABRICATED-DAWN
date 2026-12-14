@@ -56,7 +56,8 @@ namespace FabricatedDawn
         {
             Content = content ?? throw new ArgumentNullException(nameof(content));
             if (content.Room(content.startRoomId) == null) throw new ArgumentException("Unknown starting room.");
-            var initial = new StoryState { roomId = content.startRoomId };
+            var start=content.Room(content.startRoomId);
+            var initial = new StoryState { roomId = content.startRoomId, chapter=Math.Max(1,start.chapter), world=start.pastOnly?WorldPhase.PastEnclosed:WorldPhase.Present };
             initial.unlockedRooms.Clear(); initial.unlockedRooms.Add(content.startRoomId);
             foreach (var id in content.initiallyUnlockedRooms ?? Array.Empty<string>())
             {
@@ -105,6 +106,8 @@ namespace FabricatedDawn
                 return Fail(string.IsNullOrEmpty(h.lockedResponse) ? "Hãy nghe hết cuộc trò chuyện trước." : h.lockedResponse);
             foreach (var clue in h.requiredClues ?? Array.Empty<string>())
                 if (!Story.State.clues.Contains(clue)) return Fail(string.IsNullOrEmpty(h.lockedResponse) ? "Cần đối chiếu thêm lời kể và giấy tờ." : h.lockedResponse);
+            if(h.breaksSanctuary&&(h.kind!=InteractionKind.Inspect||!Story.BreakSanctuary()))
+                return Fail("Chưa thể vượt qua biến cố trong phòng thờ.");
             switch (h.kind)
             {
                 case InteractionKind.Pickup:
@@ -136,6 +139,10 @@ namespace FabricatedDawn
                         return new InteractionResult { succeeded = true, checkpoint = true,
                             message = "Vật hộ thân bỗng nóng rực. Nam lùi lại kịp. Ánh sáng trên vật đã tắt — phải chọn lại đường." };
                     }
+                    bool granted=h.unlocksRoom==destination.id&&!Story.State.unlockedRooms.Contains(destination.id);
+                    if(granted&&((destination.pastOnly&&Story.State.world!=WorldPhase.PastEnclosed)||(destination.presentOnly&&Story.State.world!=WorldPhase.Present)))
+                        return Fail("Lối đi chưa mở trong không gian này.");
+                    if(granted)Story.State.unlockedRooms.Add(destination.id);
                     if (h.opensPastDoor)
                     {
                         if (!destination.pastOnly || !Story.OpenPastDoor(h.destinationRoom)) return Fail("Cửa còn bị giữ. Phải tìm đúng lối và mở khóa trước.");
@@ -147,6 +154,11 @@ namespace FabricatedDawn
                     if (CurrentRoom.chapter > 0) Story.State.chapter = CurrentRoom.chapter;
                     Story.State.ending = CurrentRoom.ending;
                     break;
+            }
+            if(h.childDisposition!=ChildDisposition.None&&!Story.State.completedEvents.Contains("interaction:"+h.id)){
+                Story.RecordChoice(h.id);
+                if(h.childDisposition==ChildDisposition.Return)Story.State.childTrust++;
+                else if(h.childDisposition==ChildDisposition.Harm){Story.State.childHarmed=true;Story.State.childTrust--;}
             }
             if (!string.IsNullOrEmpty(h.solvesPuzzle)) Story.SolvePuzzle(h.solvesPuzzle);
             if (!string.IsNullOrEmpty(h.unlocksRoom) && !Story.State.unlockedRooms.Contains(h.unlocksRoom))

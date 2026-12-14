@@ -1,6 +1,6 @@
 # Mở và phát triển các màn
 
-**Thuật ngữ:** `Chapter01–04` là tên kỹ thuật của Màn 1–4 trong project. Tài liệu không quy định gộp hai màn thành một chương cốt truyện; không dùng tên thư mục để suy ra cách chia chương.
+**Thuật ngữ:** `Chapter01–06` là tên kỹ thuật của Màn 1–4 trong project. Tài liệu không quy định gộp hai màn thành một chương cốt truyện; không dùng tên thư mục để suy ra cách chia chương.
 
 Project Unity: `F:\Ổ D\Project Dawn\Game`, phiên bản 6000.6.6f1. Thư mục gốc bên trong Unity: `Assets/FabricatedDawn/Chapters`.
 
@@ -11,6 +11,8 @@ Project Unity: `F:\Ổ D\Project Dawn\Game`, phiên bản 6000.6.6f1. Thư mục
 | Chapter 2 — Người thứ năm | `Chapter02/Chapter02.unity` | `Chapter02/Chapter02.asset` |
 | Chapter 3 — Chuyện nhà chủ cũ | `Chapter03/Chapter03.unity` | `Chapter03/Chapter03.asset` |
 | Chapter 4 — Cánh cửa trở về | `Chapter04/Chapter04.unity` | `Chapter04/Chapter04.asset` |
+| Chapter 5 — Những người chưa đi | `Chapter05/Chapter05.unity` | `Chapter05/Chapter05.asset` |
+| Chapter 6 — Lời báo mộng | `Chapter06/Chapter06.unity` | `Chapter06/Chapter06.asset` |
 
 Mỗi asset chapter chứa phòng, hotspot, lời thoại và manh mối do màn đó sở hữu. Những manh mối được tham chiếu qua nhiều màn vẫn được tra trong campaign chung. Ảnh dùng lại giữ nguyên ở Art; vật phẩm dùng chung tiếp tục dùng đúng asset/GUID hiện có, không tạo bản sao theo từng màn.
 
@@ -36,7 +38,7 @@ Mỗi asset chapter chứa phòng, hotspot, lời thoại và manh mối do màn
 - **Game → Kiểm tra các chapter**: kiểm tra asset, scene/build, tham chiếu liên chapter và 42 kiểm tra gameplay trên dữ liệu đã ghép. Report: `Assets/FabricatedDawn/Reports/chapter-structure-checks.json`, `gameplay-checks.json`.
 - **Game → Kiểm tra chuyển chapter trong Play**: chạy chuyển scene thật, Continue, tải dự phòng và preview Editor. Dùng save test riêng ở `%TEMP%/FabricatedDawn-ChapterPlay/<lượt>/chapter-play-checks.json`, không ghi save người chơi.
 
-Chỉ tách phần đã có: Mở đầu và Chapter 1–4. Chưa thêm Chapter 5–8, puzzle, thoại, cảnh dọa, asset hoặc âm thanh mới. Cuối Chapter 4 vẫn là mốc nội dung đang phát triển, chưa phải ending thường.
+Chỉ tách phần đã có: Mở đầu và Màn 1–6. Màn 7–8 chưa được triển khai; cuối Màn 6 là điểm chuyển tiếp đang phát triển, chưa phải ending thường.
 
 Khi mở nhầm scene cũ `Development/LegacyScenes/ChapterOne.unity` rồi bấm Play, Editor tự chạy `Chapters/Chapter01/Chapter01.unity`. `RushDemo`/`StoryDemo` cũ dẫn về Opening. `LegacySceneEntry.cs` chỉ chuyển đường vào trong Editor, khôi phục thiết lập Play trước đó sau khi vào game; tour regression cũ được gọi tường minh vẫn có thể chạy. Art cũ giữ làm tư liệu, không dùng trong các chapter hiện tại.
 
@@ -52,3 +54,13 @@ Khi mở nhầm scene cũ `Development/LegacyScenes/ChapterOne.unity` rồi bấ
 ## Âm thanh đã ghép
 
 Mở đầu và Màn 1–4 dùng chung `Audio/Settings/CaseFileSounds.asset`. Tạm dừng → Âm thanh để chỉnh mức phát. Không sửa dữ liệu chapter chỉ để gắn cue; xem [SOUND.md](SOUND.md).
+
+## Tích hợp Màn 5–6 — 14/12/2026
+
+Hai file gốc từ origin/Chapter5 (801a95e) đã chuyển vào Integration/Editor thành ChapterFiveSetup.cs và ChapterSixSetup.cs, nối qua Chapter56Setup. Setup chỉ thêm Chapter05–06 lần đầu; nếu đã có thì kiểm tra, không tái sinh/ghi đè nội dung các chapter cũ. Opening vẫn đứng đầu build.
+
+M4_MILESTONE có thêm một lối M4_TO_CHAPTER5, chỉ hiện sau mốc kết Màn 4. Màn 5–6 nhận nguyên trạng thái quá khứ, inventory, sự kiện và lựa chọn từ các màn trước. contentId và schema checkpoint giữ nguyên; các lối mới mở khóa phòng đích theo tiến độ để checkpoint cũ đi tiếp được. Các lựa chọn của bé cập nhật childTrust/childHarmed; phòng thờ chỉ mất bảo hộ thật sau giấc mơ và đối chiếu đúng. M6 không chuyển bản đồ sang quá khứ lần nữa.
+
+Chapter56Verification kiểm tra logic; Chapter56PlayVerification chạy UI, chuyển scene M4→5→6, Continue từ Opening, lựa chọn trả đồ/làm hại và thoát phòng thờ bằng save test riêng. Bộ kiểm tra Màn 1–4 vẫn được giữ; phần kết M4 nay là milestone dẫn tiếp, không kết thúc campaign.
+
+Art M5–6 dùng lại RushFour và palette chung; nơi chưa có ảnh riêng đang dùng tạm ảnh/đồ vật hiện có, không tự sinh thêm ma hay đổi bố cục. Bộ khóa 19 PNG/meta giữ nguyên. .gitattributes giữ LF cho meta đã khóa để checkout Windows không làm sai hash.

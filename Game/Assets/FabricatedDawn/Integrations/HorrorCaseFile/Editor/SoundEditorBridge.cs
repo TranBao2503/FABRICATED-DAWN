@@ -12,7 +12,7 @@ namespace FabricatedDawn.CaseFile.Editor
     public static class SoundEditorBridge
     {
         [Serializable] class Request {public string action,report;}
-        [Serializable] class Reply {public string status,message,scene;public bool playing,dirty;public int revision=8;public bool audioMuted;public float listenerVolume;public string room,screen;public bool ambiencePlaying;public float master;public string ritualPhase;public int ritualRound;}
+        [Serializable] class Reply {public string status,message,scene;public bool playing,dirty;public int revision=9;public bool audioMuted;public float listenerVolume;public string room,screen;public bool ambiencePlaying;public float master;public string ritualPhase;public int ritualRound;}
         static double next;
         static string PathName=>Path.Combine(Directory.GetParent(Application.dataPath).FullName,"Temp","fd-sound-request.json");
         static SoundEditorBridge(){EditorApplication.update+=Tick;}
@@ -28,7 +28,9 @@ namespace FabricatedDawn.CaseFile.Editor
             var ui=UnityEngine.Object.FindAnyObjectByType<CaseFileAdventureUI>();
             if(ui!=null&&ui.Session!=null){reply.room=ui.Session.CurrentRoom.id;reply.screen=ui.CurrentScreen.ToString();reply.ambiencePlaying=ui.SoundPlayer!=null&&ui.SoundPlayer.AmbienceSource.isPlaying;reply.master=ui.SoundPlayer!=null?ui.SoundPlayer.Master:0;reply.ritualPhase=ui.RitualPhase.ToString();reply.ritualRound=ui.RitualRound;}
             try {
-                if(request.action=="characters-apply"){CharacterSetup.Apply();}
+                if(request.action=="chapters56-play")Chapter56PlayVerification.RunAt(Path.GetDirectoryName(request.report));
+                else if(request.action=="chapters56-verify"){Chapter56Verification.Verify();CampaignVerification.Verify();SceneArtVerification.Verify();}
+                else if(request.action=="characters-apply"){CharacterSetup.Apply();}
                 else if(request.action=="apply"||request.action=="verify") {
                     if(EditorApplication.isPlayingOrWillChangePlaymode)throw new InvalidOperationException("Stop Play before applying or verifying.");
                     for(int i=0;i<EditorSceneManager.sceneCount;i++)if(EditorSceneManager.GetSceneAt(i).isDirty)throw new InvalidOperationException("An open scene has unsaved changes. Save it before sound setup.");

@@ -2,7 +2,7 @@
 
 Cập nhật ngày **13/12/2026**, múi giờ Việt Nam. Đã điều chỉnh theo cấu trúc mới; xem [bản đồ thư mục](STRUCTURE.md) khi đọc bản này trong docs của repo. Dành cho tài khoản/agent tiếp tục dự án mà không cần đọc lại toàn bộ lịch sử chat hoặc toàn bộ code.
 
-**Trạng thái chính:** bản chơi hiện tại là campaign `Chapters/Game.asset`, có mở đầu và Màn 1–4. Mục tiêu demo cuối cùng vẫn là **đủ 8 màn**, có Bad End và ending thường. Màn 5–8 chưa được triển khai thành luồng chơi hoàn chỉnh trong bản hiện tại. Việc gần nhất là sửa luồng nghe chuyện bị kẹt, các chi tiết art/hitbox, thống nhất ánh sáng hai tầng và cân màu nền phòng ngủ. Xem ART_DIRECTION.md; 19 PNG nền hiện tại được khóa bằng ART_LOCK.json.
+**Trạng thái chính:** bản chơi hiện tại là campaign `Chapters/Game.asset`, có mở đầu và Màn 1–6. Mục tiêu demo cuối cùng vẫn là **đủ 8 màn**, có Bad End và ending thường. Màn 7–8 chưa được triển khai thành luồng chơi hoàn chỉnh trong bản hiện tại. Việc gần nhất là sửa luồng nghe chuyện bị kẹt, các chi tiết art/hitbox, thống nhất ánh sáng hai tầng và cân màu nền phòng ngủ. Xem ART_DIRECTION.md; 19 PNG nền hiện tại được khóa bằng ART_LOCK.json.
 
 
 ## Đã ghép sound vào phần chơi — 13/12/2026
@@ -362,3 +362,17 @@ Cue stranger chỉ phát một lần lúc quay/lộ mặt tại POV. Cả hai nh
 Kiểm tra riêng lần sửa Không vỗ: 12 kiểm tra POV (cả hai lựa chọn, mốc 3 giây, pause, fade, không ghi nhầm chạm, checkpoint và không hiện lại bên trái) + 13 sound/nhân vật đạt; PNG nền/meta, 7 content asset và 23 PNG nhân vật không đổi. Bằng chứng worklogs/2026-12-13-ghost-refusal ở workspace chat. Giữ nguyên save thật, chưa commit/push.
 
 Tour chuyển chapter/save cho lần sửa này cũng đạt 11/11. Kết quả tổng hợp: worklogs/2026-12-13-ghost-refusal/completed-verification.json (workspace chat).
+
+## Sửa branch Chapter5 và tích hợp Màn 5–6 — 14/12/2026
+
+Quy trình Git: lưu toàn bộ sửa Màn 1–4/sound/nhân vật/POV thành commit mốc 2816589; tạo fix/chapter5-6 từ origin/Chapter5 (801a95e), merge mốc main vào nhánh sửa (7155e43), sửa và kiểm tra native ở worktree riêng rồi mới ghép về main. Không push GitHub trong lượt này.
+
+Bảy scene thuộc Opening + Màn 1–6. Hai generator độc lập cũ đã được đưa vào Integration/Editor và thay bằng cơ chế Chapter56Setup, không còn tạo scene legacy, đổi contentId hay chèn scene lên đầu build. Màn 4 chỉ thêm M4_TO_CHAPTER5 sau milestone; toàn bộ hotspot/nội dung cũ được đối chiếu bảo toàn. Không đổi PNG, ánh sáng, tủ/quần áo, nhịp Màn 1 hoặc POV Không vỗ của Màn 2.
+
+Runtime có hai field tùy chọn trên hotspot: childDisposition và breaksSanctuary; mặc định không tác động dữ liệu cũ. Lựa chọn trả/để yên/làm hại lưu hậu quả, khóa lựa chọn còn lại và giữ được sau load. M5 dùng vật trấn RUSH_WARD đã nhận ở M3, không tự cấp thêm. Item mới chỉ thuộc thế giới ký ức. M6 phải nghe xong giấc mơ, đoán sai được thử lại; khi biến cố xảy ra thì sanctuary=Broken được lưu thật. M6 kết ở lối chờ M7, không phải ending thường hoặc True Ending.
+
+Giữ save contentId fabricated-dawn-rush-four-v1/schema 1. Lối mới dùng unlocksRoom cho phòng đích sau khi qua điều kiện để checkpoint từ bản Màn 1–4 vẫn đi tiếp. Preview Chapter05/06 có state kiếm được qua đúng đường trước đó, không phải session mới trắng.
+
+Native Unity 6000.6.6f1 trên nhánh riêng đạt 10 logic M5–6, 42 gameplay cũ, 7 cấu trúc, 4 art, kiểm tra đủ shared sound/character library và 8 nhóm UI/scene/save M5–6. Đã đối chiếu dữ liệu Màn 1–4 (chỉ thêm exit M4), nguyên byte 19 PNG/meta, cùng code POV/ánh sáng/nhân vật và sound bank. Worklog ở workspace chat worklogs/2026-12-14-integrate-chapters56. Native batch có một lỗi khởi động UnityEditor.Search indexer trước tour; không nằm trong code game, tour game vẫn đạt. Không gọi đây là xác nhận chất lượng build phát hành.
+
+Các ảnh riêng của M5–6 chưa có được giữ tạm bằng bộ ảnh hiện tại. Không tự gán bốn mẫu ma chưa được người dùng chỉ định. Nội dung gốc GDD chỉ đọc; tên Chapter05/06 tương ứng Màn 5/6, không suy ra cách chia chương cốt truyện.

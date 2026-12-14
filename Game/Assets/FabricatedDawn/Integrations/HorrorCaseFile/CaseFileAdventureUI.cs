@@ -172,12 +172,12 @@ namespace FabricatedDawn.CaseFile
             if (content.contentId.StartsWith("fabricated-dawn-rush-four")) {
                 SetClass("s01-version", "BẢN CHƠI MÀN 1–4 · NHÂN VẬT TẠM");
                 Menu(4, "VỀ BẢN THỬ", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nBản chơi hiện tại kết thúc ở cuối Màn 4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
-                Menu(3, "CÁCH CHƠI", () => Message("Cách chơi", "Nhấn đồ vật và nhân vật để quan sát hoặc nói chuyện. Chọn vật trong túi rồi nhấn nơi cần dùng.\n\nSổ giữ các lời kể và dấu vết. Khi đối chiếu, chọn những điều đã có chứng cứ. Màn 4: tìm dấu mốc không đổi, đừng chỉ tin số phòng.\n\nTab: túi đồ. Esc: tạm dừng. Bản này chơi liên tục đến hết Màn 4; phần sau tiếp tục được phát triển."));
+                Menu(3, "CÁCH CHƠI", () => Message("Cách chơi", "Nhấn đồ vật và nhân vật để quan sát hoặc nói chuyện. Chọn vật trong túi rồi nhấn nơi cần dùng.\n\nSổ giữ các lời kể và dấu vết. Khi đối chiếu, chọn những điều đã có chứng cứ. Màn 4: tìm dấu mốc không đổi, đừng chỉ tin số phòng.\n\nTab: túi đồ. Esc: tạm dừng. Bản này chơi liên tục đến hết Màn 6; Màn 7–8 tiếp tục được phát triển."));
             }
             if (campaign != null) {
                 SetClass("s01-header__date", "Hà Nội, 2004");
                 SetClass("s01-version", (chapter.number == 0 ? "MỞ ĐẦU" : "MÀN " + chapter.number) + " · ĐANG PHÁT TRIỂN");
-                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nHiện đã có phần mở đầu và Màn 1–4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
+                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nHiện đã có phần mở đầu và Màn 1–6. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
             }
             Hide("menu-item-05");
         }
@@ -222,6 +222,7 @@ namespace FabricatedDawn.CaseFile
             foreach (var h in session.CurrentRoom.hotspots)
             {
                 if (h.apparitionSeconds > 0 || !InView(h) || !session.IsVisible(h)) continue;
+                if(session.CurrentRoom.chapter>=5&&h.visualClass=="choice"){ChapterChoice(h);continue;}
                 if (h.visualClass == "action") {
                     var action = h;
                     var actionButton = Button(screen, h.label, () => Interact(action.id), "fd-turn-view");
