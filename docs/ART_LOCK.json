@@ -14,22 +14,22 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-clothes-stored.png",
-      "sha256": "84953fba35183c3635e5856985613ce40c6c4f8d910a09617c77cad4a46d8e63",
+      "sha256": "0c797a819ad64b312a5e21b73d8881668c4b844e3e2d16216047d090a999f271",
       "metaSha256": "2a6de711f73bf3a905c3458199140a370f17b438e9bfa5a07db94e1c1cbe063f"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-open.png",
-      "sha256": "b6afb62ff5143326aaca1fce9db9abcd0ffbc00bf240626c47cdff8259b26880",
+      "sha256": "fd98d001aa5075a65773d90160afaa0049bcaa23d13fd76c18ea2a40353565d0",
       "metaSha256": "05297040bd188835632c89f7fd841c3f58f7831cbf879266fea7c98712339e40"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-tidy.png",
-      "sha256": "23efc9f3ab271f1dd7ea85a73eb8cd2f0de2c3ecb579ff587f4dfcfc8b79f723",
+      "sha256": "ac28fdaa06d3f20d97d02bb6aaef46cae40a4b9632a3661ec6c4ce0774656890",
       "metaSha256": "3d1d32b8ed3ebec48817d1b03b6827b48a3e6fef481dd98b7af61925b18f2193"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom.png",
-      "sha256": "984eb0d2794bf52fecea26d324f2805d660aeeba964bdf91b45a212dd779a42c",
+      "sha256": "cfbd71a465d988ec5fe2bac6f5fa9bfefaea7620789b6f422e316093edd7af8d",
       "metaSha256": "0f66e4b4cb9236d3ad6f553bcd6bb0dd5557557148342c0275dd0bc2835a10e2"
     },
     {
@@ -58,8 +58,13 @@
       "metaSha256": "75bae23ea4a4e5bf4132943459c12c2e6571b58d3091370014135b286e1f534d"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/hidden-room-present.png",
+      "sha256": "20fbcd526a121c6dcdd64e79d0c5194606f6cdb91ca324eb3e36db1f8d1b40d2",
+      "metaSha256": "69bdc4237a81c291186771f3b75bf83db6142e66b85b0623a7c721713cb861d6"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hidden-room.png",
-      "sha256": "95d5999f3a2b601ce7a57bb013da1e52f63cb4bf578c0ee4ef19245036a93fcb",
+      "sha256": "8add6191e64892b26de5fdff35d58dc908fd927b056fe56ef8b102b0e480f87e",
       "metaSha256": "6cb357d27abcbdf8997bc4c84a4c787541f140a4ab8fb57cc3735b120132650d"
     },
     {

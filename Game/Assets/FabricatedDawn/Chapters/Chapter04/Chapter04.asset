@@ -1031,7 +1031,7 @@ MonoBehaviour:
     nightScene: 0
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
-    presentBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    presentBackground: {fileID: 21300000, guid: a5664d64378a4610b2a02aee12fc72d4, type: 3}
     pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 

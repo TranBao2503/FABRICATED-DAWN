@@ -1,51 +1,73 @@
-# Art bible · FABRICATED DAWN
+# Art Bible · FABRICATED DAWN
 
-Hà Nội năm 2004. Tranh gouache hoặc sơn dầu bán 2D với camera tĩnh ngang tầm mắt. Phối cảnh, chất liệu và ánh sáng nhất quán giữa các góc nhìn của căn nhà. Nguồn chính là [ảnh phòng ngủ](art-reference/style-reference.png). Hai góc hành lang, bếp và phòng khách trong bộ tham chiếu bổ sung giúp đối chiếu gạch, gỗ và ánh sáng giữa phòng.
+Hà Nội năm 2004. Tranh gouache hoặc sơn dầu bán 2D với camera tĩnh ngang tầm mắt. Giữ góc nhìn ngay tầm người, chiều sâu từ các mặt phẳng kiến trúc, nét cọ mềm và hạt vải nhỏ. [Ảnh phòng ngủ tham chiếu](art-reference/style-reference.png) vẫn là nguồn về kết cấu, chất liệu gỗ, tường và gạch. Quy tắc ánh sáng và dàn đồ dưới đây áp dụng cho vòng sửa mới.
 
-## Màu và nguồn sáng
-
-Các mã là mẫu điểm từ ảnh phòng ngủ PRESENT và ảnh tham chiếu chiếu nghỉ PAST. Chúng định hướng từng chất liệu và vùng sáng. Màu đỏ của quả bóng trong phòng bé lấy từ mẫu vật phẩm của dự án khi đối chiếu cặp ảnh.
-
-| Chất liệu hoặc vùng sáng | PRESENT | PAST |
-| --- | --- | --- |
-| Tường rêu ở vùng trung gian | `#606443` | `#384236` |
-| Ánh sáng trên tường hoặc sàn | `#B58638` | `#524A2F` |
-| Gỗ nâu ở vùng giữa | `#65330E` | `#362B19` |
-| Lối đi và bóng sâu | `#303F42` | `#202B23` |
-| Gạch và nền chuyển tiếp | `#4B5147` | `#484935` |
-| Viền tối | `#5E300F` ở gỗ | `#1F251C` ở sàn |
-
-- PRESENT phòng MC. Đèn bàn phía phải tạo quầng vàng trên mặt bàn và tường. Hành lang qua cửa xanh nhận ánh lạnh. Bóng các vật trên bàn hướng ra xa chân đèn.
-- PAST phòng bé. Giữ ánh lạnh ở ngưỡng cửa. Ánh vàng yếu trong phòng lướt qua mặt tủ và vùng tranh để người chơi nhận ra điểm cần quan sát. Giữ bóng xanh rêu ở chân tường và gầm giường. So ảnh nguồn với ảnh render thực tế vì runtime đã có lớp phủ PAST.
-- Vùng sáng và bóng có nét cọ ở biên. Tránh tô một lớp màu đồng đều lên cả khung. Hạt vải mịn và kích cỡ tương đương ảnh tham chiếu khi xem 100%. Nét sơn to hơn ở tường và nền, nhỏ hơn ở vân gỗ, giấy, hoa vải và mép đồ vật. Vân gạch thu nhỏ theo độ sâu.
-
-## Kết cấu và tỷ lệ
+## Mặt bằng và kết cấu
 
 | Không gian tầng 2 | PRESENT | PAST |
 | --- | --- | --- |
-| Cửa xanh, góc đối diện phòng thờ | Phòng ngủ 1 của MC, giường tầng | Phòng ngủ 1 của bé, giường gỗ thấp có thành chắn |
-| Cửa gỗ cạnh WC | Phòng ngủ 2 của nhóm sinh viên | Phòng ngủ 2 kiêm nơi làm việc của vợ chồng, gồm hiện trường và góc ký ức |
-| WC | Cùng một phòng vệ sinh | Giữ kết cấu và công năng, đổi nội thất |
-| Phòng thờ | Cùng một phòng thờ | Giữ kết cấu và công năng, đổi nội thất |
+| Phòng ngủ 1, cửa xanh | Phòng MC, giường tầng | Phòng bé |
+| Phòng ngủ 2, cửa gỗ cạnh WC | Phòng sinh viên thứ hai, hai chỗ ngủ | Phòng ngủ kiêm chỗ làm việc của vợ chồng, cùng hiện trường và cảnh ký ức |
+| WC | WC | Cùng công năng, nội thất cũ của gia đình |
+| Phòng thờ | Phòng thờ | Cùng công năng, nội thất cũ của gia đình |
 
-Hành lang giữ hai điểm nhìn đã có. Một mặt có cửa gỗ phòng 2 bên trái WC và đầu cầu thang. Mặt ngược có cửa phòng thờ bên trái cửa xanh phòng 1. Giữ bản lề, hướng mở, ngưỡng, viền cửa, tay vịn, dây điện, công tắc, tường và đường ghép sàn khi chuyển thời kỳ. Tầng 1 giữ các lối hiện có nối phòng khách, bếp, cửa ra vào và cầu thang.
+Giữ vị trí camera, điểm tụ, thước ảnh, tường, sàn, trần, gờ, cửa ra vào và cửa sổ đã có, tay nắm, hướng mở, tủ cố định, công tắc và ống dây. Một mặt hành lang vẫn có cửa gỗ phòng 2 bên trái WC và đầu cầu thang. Mặt ngược có cửa phòng thờ bên trái cửa xanh phòng 1. Tầng 1 theo các lối đi đang có.
 
-- Dùng cửa và mặt phẳng gạch của ảnh gốc để đo. Tỷ lệ tham khảo ở cùng độ sâu gồm bàn người lớn cao khoảng 35–38% chiều cao cửa, bàn bé 25–30%, nóc tủ khoảng 85–100%, giường tầng khoảng 75–90%. Căn lại theo điểm tụ và độ sâu thực tế trước khi xuất.
-- Hộp sơn hoa chỉ chiếm khoảng một phần tư đến một phần ba chiều rộng nóc tủ khi nhìn từ camera. Chân hộp nằm trên mặt tủ, dùng bóng tiếp xúc ngắn và mép sáng theo hướng đèn. Tranh bút sáp nằm phẳng trên lớp tường bong. Đồ chơi dùng vân cọ và cạnh mềm như đồ gỗ, không dựng theo kích thước icon.
-- Bản nền chính phòng MC và phòng bé dùng `1672 × 941`. Các trạng thái cũ có thể lệch một pixel về chiều rộng, cần đo từng file trước khi thay. Hotspot dùng phần trăm ngang/dọc. Kiểm tra vị trí sprite, bóng, che khuất và vùng bấm độc lập ở độ phân giải gốc và trong Unity. Giữ tỷ lệ vật thể theo nội thất, không phóng vật chỉ để làm hotspot dễ bấm.
-- Khóa khung bằng vùng bảo vệ lấy từ ảnh PRESENT đã duyệt khi chỉnh sang PAST. Chồng hai ảnh để kiểm mép ngưỡng, viền cửa, công tắc, đường sàn và vị trí tủ trước khi vào Unity. Chừa vùng sạch cho vật phẩm tương tác và sprite sự kiện. Các lớp nền và sprite cần tiếp tục dùng đúng GUID hoặc ghi lại tham chiếu đã đổi.
+Mỗi bản PAST đi từ chính ảnh PRESENT của cùng góc quay. Khóa mép tường, ngưỡng, khuôn cửa, mặt ngoài tủ cố định và công tắc bằng mặt nạ. Đo chênh tọa độ trên ảnh chồng trước và sau, kiểm toàn bộ đường biên và những chỗ tủ/cửa bị đồ nội thất che. Chi tiết bẩn có thể đổi độ sáng của cạnh, còn vị trí của cạnh phải khớp. Không vẽ thêm cửa sổ vào khung khi cảnh gốc không có cửa sổ nhìn thấy. Nếu cần, diễn tả khe sáng phát từ cửa sổ ngoài khuôn hình hoặc hành lang đã có.
 
-## Mẫu chỉ dẫn vẽ
+Giữ kích thước PNG theo từng nguồn. Hai nền chính phòng 1 và 2 dùng `1672 × 941`. Các biến thể M1 giữ kích thước gốc của từng file. Hotspot dùng phần trăm khung hình. So vị trí hình, bóng và vùng bấm riêng. Phối cảnh đúng trước, vùng bấm dễ dùng sau. Không đổi script, văn bản, audio, ID, thời điểm tương tác hoặc cấu trúc nhà trong vòng sửa art.
 
-**PRESENT phòng ngủ 1.** Dùng ảnh nguồn làm khung chính diện, giữ cửa xanh mở và phần hành lang qua cửa, tủ, công tắc, dây và đường chân tường. Thay giường cũ bằng giường tầng hai chỗ ngủ trong cùng vùng bên trái, không che tủ. Mảng tường nhạt dán băng keo vẫn ở bên phải cửa. Cho hai chỗ ngủ có đồ dùng phân biệt. Giữ ánh đèn bàn hơi hổ phách, gỗ nâu đỏ, tường rêu và gạch hành lang xanh lạnh. Thể hiện trạng thái đồ trên giường, đồ trong tủ và sách trên bàn theo từng nền của puzzle M1.
+## Ánh sáng và màu sắc
 
-**PAST phòng ngủ 1.** Chỉnh ảnh PRESENT đã duyệt với vùng kiến trúc được khóa. Trong vùng được chỉnh, đổi giường tầng thành giường trẻ em có thanh chắn, chăn hoa nhỏ bạc, thỏ bông và khung màn cũ. Dùng bàn nhỏ, bút sáp, giấy vẽ và truyện tranh. Trên sàn có đồ chơi vải, khối gỗ và vùng sàn rõ để đặt bóng đỏ cùng bát nhỏ theo đúng dữ liệu gameplay. Chừa nóc tủ cho sprite hộp có bóng tiếp xúc. Giữ tủ cùng vị trí và chỉnh cánh hé đủ thấy vạt váy nhỏ. Dùng mảng tường nhạt làm chỗ tranh bút sáp liền tường lộ ra dưới sơn bong, khớp lớp sự kiện của game. Ưu tiên bụi trên bề mặt ngang, ố ẩm lan từ góc trần, sơn bong, mốc chân tường và bóng góc phòng.
+| Chất liệu | PRESENT | PAST |
+| --- | --- | --- |
+| Bóng sâu | Xanh lạnh, xám rêu sẫm | Xanh đen hoặc xám gần đen |
+| Tường | Rêu đục, ố nước và lớp sơn cũ | Rêu xám, mốc đen, vữa tróc, vệt nước |
+| Gỗ | Nâu trầm, cạnh sáng theo nguồn đèn thật | Nâu gỉ xỉn, bụi xám, cong vênh |
+| Vùng sáng | Một vũng đèn vàng yếu, phần còn lại xanh tối | Ánh xám xanh yếu và lệch từ khe cửa sổ hoặc hành lang |
+| Hiện trường | Mảng sơn sửa lệch màu | Máu khô nâu đen trầm trong riêng phòng 2, làm việc như sắc độ vật liệu |
 
-## Giới hạn hình ảnh
+PAST tắt toàn bộ đèn điện. Ánh vàng chỉ xuất hiện rất cục bộ từ nến hoặc nhang nhỏ ở phòng thờ. Không có ánh vàng bên trong hai phòng ngủ. Hành lang qua cửa phải tối sâu. Tách rõ một dải sáng lệch khỏi phần nền gần đen. Bóng đổ dài theo nguồn duy nhất. Để các điểm tương tác đọc được qua cạnh sáng lạnh mỏng và tương phản cục bộ. Tránh phủ màu tối đều, tăng bão hòa, thêm nguồn sáng phụ, dùng đen phẳng hoặc làm cả phòng sáng vì một món đồ.
 
-- Không vector phẳng, viền đen cứng, 3D render, ảnh chụp, đổi góc máy, giãn ảnh để ép khớp hotspot hoặc mất điểm tựa của vật thể.
-- Không để lại đồ sinh viên trong PAST. Không vẽ sẵn vong, bóng người, đồ sự kiện một lần hoặc dấu hiệu gợi đáp án twist vào nền.
-- Chỉ phòng ngủ 2 PAST là hiện trường có dấu máu khô gợi tả. Để cặp ảnh của phòng này qua cổng duyệt riêng. Các phòng còn lại giữ dấu cũ theo công năng của chúng.
+PRESENT vẫn có người ở. Vũng sáng của đèn bàn hoặc đèn tuýp nhỏ, phần xa chìm trong xanh lạnh. Gầm giường tầng và lối ra sâu tối. Dùng sơn sửa vá, tường nứt và vệt ẩm để gợi cảm giác căn nhà có lịch sử. Không vẽ vong, vật lạ rõ ràng hoặc vết máu.
+
+### Cách đo tối và khả năng nhìn
+
+- Quy ước gần đen của bản thử là `Y′ ≤ 32/255` với `Y′ = 0.2126 R′ + 0.7152 G′ + 0.0722 B′`, từ màu sRGB 8 bit. Tính trên toàn bộ vùng hình cảnh, loại HUD và viền màn hình. Báo riêng nền xuất và khung render Unity sau lớp PAST, lấy bản trong game làm kết quả cần duyệt. Tỷ lệ trong game phải ít nhất 55%.
+- Kiểm ảnh xám ở kích thước đầy đủ và thu nhỏ. Trong ba giây, phải định vị được cửa ra và các silhouette bắt buộc của lượt chơi tương ứng. Kiểm thêm sổ và bút chì sau khi mở hộp, cả trạng thái đóng và mở của sprite hộp. Không dùng màu duy nhất để phân biệt vật.
+- Giữ nguyên lớp PAST hiện tại trong `CaseFileAdventureUI.Art.cs`. Ghi phần trăm thay đổi và vật nào mất tương phản sau lớp phủ. Không sửa code trong vòng art.
+- Mỗi bản có bảng đếm riêng. Một dấu hiệu cần nhìn ra trên ảnh, cùng một vết ẩm không tính thành ba mục. Một cụm là nhóm đồ cùng công dụng, ví dụ cụm thuốc bên giường. Đếm tối thiểu 6 dấu hiệu bỏ hoang thực tế và tối đa 3 cụm đồ có chủ ý.
+
+## PAST · quy tắc bỏ hoang
+
+Dùng ít nhất sáu dấu hiệu có hướng và trọng lực. Bụi xám bám dày trên mặt ngang, mạng nhện nối các góc hoặc chân đồ, mốc đen ở chân tường và góc trần, vệt nước dọc, sơn phồng tróc lộ vữa, gỗ cong nứt và vải mục rách. Dùng kính bẩn/nứt, lá khô hoặc côn trùng chết chỉ khi vị trí cửa sổ hiện có cho phép. Vật liệu cũ cả ở vùng đón sáng, không trông vừa lau.
+
+Bố cục bất đối xứng. Chừa một khoảng tối sâu sát mép, đọc được khe cửa nhưng không đọc hết phía sau, một vật lệch nhẹ với lý do vật lý. Mỗi phòng có hai hoặc ba cụm đồ gắn với người từng ở. Bóng đỏ, bát nhỏ của sự kiện, dấu tay và bóng người không nằm trong nền. Chừa vị trí và phối cảnh cho sprite tương ứng. Không tự thêm lệnh xuất hiện vật phẩm hoặc tạo hiệu ứng kinh dị bằng code.
+
+## Cặp phòng 1
+
+**PRESENT.** Giữ giường tầng, đồ của hai sinh viên theo bốn trạng thái tủ và sách. Gỗ, giường và tủ còn sử dụng được. Vệt sáng bàn nhỏ hơn bản đầu. Có mốc trần, sơn sửa, cánh tủ hơi lệch, khoảng tối sâu dưới giường và hành lang tối quanh cửa xanh.
+
+**PAST.** Giường gỗ trẻ em có thành chắn, đầu nệm lõm, chăn xô, ga loang nâu cũ và màn muỗi rách. Ghế đẩu kê sát giường đỡ chén sứ sắc thuốc mẻ và cặn khô, thìa, gói giấy thuốc nhàu và khăn khô trên thành. Giữ một món đồ chơi mềm độc lập dựa chân giường, hướng ra cửa. Có thể chừa bàn nhỏ phủ vải ố ở vị trí cũ để đặt sổ và bút chì khi cần. Không còn bàn học đầy đồ, thảm hoa đẹp, sách sinh viên hay đồ chơi rải sàn. Tranh thấp và nhỏ, vẽ trực tiếp lên tường. Ba người que nét đã phai, hình bé giữa bị gạch bằng nét đen, chỉ lộ một phần dưới chỗ sơn và mốc. Tủ cùng vị trí, hé khe tối thấy vạt váy.
+
+**Hộp sơn hoa.** Dùng lại dáng và hoa văn gốc. Vẽ lại hai sprite đóng/mở từ góc mắt thấp hơn nóc tủ, ưu tiên công sức vào mặt trước và cạnh nhìn lên, giấu bớt dưới vải mục nhưng thấy điểm chạm và bóng dài trên tường. Giữ điểm tựa trên mép. Nếu góc này vẫn trông lép hoặc lơ lửng, nộp hai đề xuất gầm giường hoặc khoang dưới tủ cùng trích dòng nhiệm vụ đang nói “trên tủ” để nhóm duyệt. Không tự đổi lời hoặc địa điểm.
+
+**Ba bản PAST để duyệt.** A nhấn dải sáng lạnh cắt qua ghế thuốc, cửa tối sâu. B để viền sáng từ mép cửa rơi lên hộp và đường sàn, cụm thuốc chỉ đủ thấy. C ưu tiên ánh xiên thấp lên bức vẽ và thành giường. Cả ba dùng cùng kiến trúc, đồ, gameplay và số cụm. Mục đích là so khả năng đọc và cảm giác vào phòng, không thêm biến thể sự kiện.
+
+## Cặp phòng 2
+
+**PRESENT.** Hai chỗ ngủ giữ theo cùng quy ước của nhà, bàn và tủ thấp đúng footprint hiện tại. Đèn yếu trong một vũng nhỏ, góc buồng và hành lang xanh tối. Cùng tọa độ với vết tường PAST có một mảng sơn lệch tông. Mọi bề mặt không có máu.
+
+**PAST.** Phòng ngủ kiêm nơi làm việc của vợ chồng, chỉ nơi này có máu khô. Tủ thấp cố định và bàn giấy giữ được mặt kê chứng cứ. Tường có mảng vết ngang vai–đầu người cỡ khoảng một mét, hướng lệch nhất quán, giọt đuôi nhọn và vài vệt chảy bên dưới. Chèn mảng sơn đè đã phồng và tróc, dấu chà sáng bạc, một quầng nâu quanh vết sẫm. Sàn gạch bông có mạch vữa thấm đen, một đường kéo về phía cửa và vài viên bị tẩy bạc màu. Vết dừng bên trong ngưỡng. Nệm trần bị loang tối và còn một gối. Ghế đã dựng lệch, ngăn hé, tranh Hồ Gươm nghiêng kính nứt có vệt nhỏ. Giấy niêm phong rách nửa dấu nằm ngay khung cửa về phía trong. Cụm thờ nhỏ trong góc dùng bát hương mẻ, nhang tàn, hoa khô và tro vàng mã, không phát ánh. Vẽ gợi tả, không người, xác, vũ khí hay máu tươi.
+
+**Ba bản PAST để duyệt.** A hướng khe sáng vào mảng tường bị sơn đè và vệt chà. B đặt dải xám lên mạch gạch và mép giấy niêm phong, bức tường đọc qua tương phản thấp. C dùng ánh lướt từ mép khung qua nệm và cạnh bàn, mảng máu vẫn nằm cùng vị trí. Cả ba giữ tọa độ hiện trường và kết cấu.
+
+## Tích hợp và duyệt
+
+1. Đối chiếu tài sản đã có, vẽ lại những sprite không còn bám đúng phối cảnh, rồi ghép vào Unity theo GUID và hotspot hiện hữu. Giữ vật phẩm tương tác và mốc xuất hiện sổ, bút chì, reveal tranh và trạng thái nắp hộp. Cất âm thanh, thoại và các cuộc gặp ngoài phạm vi sửa.
+2. Với mỗi phương án PAST, lưu hình scene, ảnh xám, tỷ lệ pixel gần đen, sáu dấu hiệu bỏ hoang, cụm đồ, ảnh chồng kiến trúc và checklist tự chấm. Ảnh chồng rà riêng ngưỡng cửa, tủ, mép sàn, khuôn tường và công tắc. Với phòng 2 kiểm đủ hướng bắn, vệt chảy, thấm, dấu chà/sơn và vệt sàn. Với phòng 1 kiểm đúng góc nhìn, bụi và bóng của hộp.
+3. Tích hợp một đề xuất tốt nhất của mỗi phòng để chụp Play Mode cạnh PRESENT. Nộp cả ba phương án mỗi phòng cùng lý do chọn, trong khi chờ người dùng duyệt. Phòng 2 PRESENT hiện chỉ có thể kiểm góc nhìn qua preview art, vì campaign chưa có lối vào trạng thái đó. Không tự thêm lối.
+4. Chạy SceneArtVerification và các kiểm tra vùng bấm trên bản sao cách ly. Chỉ một tiến trình Unity batchmode mỗi lượt. Nộp ảnh, commit riêng theo nhóm và dừng trước khi triển khai phòng khác.
 
 ## Quy ước ID phòng
 

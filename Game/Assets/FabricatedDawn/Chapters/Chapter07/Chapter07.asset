@@ -55,9 +55,9 @@ MonoBehaviour:
       artworkBounds:
         serializedVersion: 2
         x: 0.347
-        y: 0.048
+        y: 0.069
         width: 0.054
-        height: 0.077
+        height: 0.057
       contactShadow: 1
       artworkContact:
         serializedVersion: 2
@@ -74,9 +74,9 @@ MonoBehaviour:
       alternateArtworkBounds:
         serializedVersion: 2
         x: 0.347
-        y: 0.023
+        y: 0.037
         width: 0.054
-        height: 0.103
+        height: 0.089
       stickFigure: 0
       characterTag: 
       requiredClues: []
@@ -592,26 +592,26 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.161
-        y: 0.714
-        width: 0.068
-        height: 0.104
+        x: 0.076
+        y: 0.616
+        width: 0.072
+        height: 0.115
       visualClass: 
-      artwork: {fileID: 21300000, guid: 2c1188c621ab4b108b4b05567172214f, type: 3}
+      artwork: {fileID: 21300000, guid: 8f06fa9bd474439f9fbbfa2081b6668f, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.16549999
-        y: 0.7121668
-        width: 0.059
-        height: 0.104833156
+        x: 0.086
+        y: 0.637
+        width: 0.05
+        height: 0.086
       contactShadow: 1
       artworkContact:
         serializedVersion: 2
-        x: 0.174
-        y: 0.795
-        width: 0.044
-        height: 0.024
-      artworkTint: {r: 0.8666667, g: 0.8392157, b: 0.75686276, a: 1}
+        x: 0.093
+        y: 0.71
+        width: 0.039
+        height: 0.014
+      artworkTint: {r: 0.47, g: 0.54, b: 0.62, a: 1}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -2336,7 +2336,7 @@ MonoBehaviour:
     nightScene: 0
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
-    presentBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    presentBackground: {fileID: 21300000, guid: a5664d64378a4610b2a02aee12fc72d4, type: 3}
     pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
     changedPastBackground: {fileID: 0}
     pastBackgroundAfterPuzzle: 
