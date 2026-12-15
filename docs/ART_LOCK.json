@@ -74,17 +74,22 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-locked.png",
-      "sha256": "79668ac82879a7df8ce308d4a86bd62383121a44d67ff5c832f888f51d071c7d",
+      "sha256": "446de0e9392a8f1bef2a64c32b3a0d118a68c88ddac92c554ce32b0a94e18638",
       "metaSha256": "1b9b8dfb1e72aa60f8da2bddb98b275ea4b10050f58d243a97d27e9d9727104a"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-unlocked.png",
-      "sha256": "0d341706a2f127c87adaa64b945a31e7473a05f8ca9adb4a7d1ba22306216105",
+      "sha256": "457be708d05005565f5b2c171d28cb9b32b9477c9452edc723d70d93db2f8f20",
       "metaSha256": "d35da8e752fc03ff79ca9162b8de6f2a2d9505b7d17cd8f9a42019b7d153940e"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-past.png",
+      "sha256": "412b7d559a2fa82029c2828826eac9c49d8bbd33947224eb0d09f0cc21aab3f4",
+      "metaSha256": "ce96c498e187264bb1e323dcee984ba226e578a18c376e097590d48552d86e7d"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen.png",
-      "sha256": "c210d567ac90315a0b7e59825a3ee077c6505596333780535f94d0579970eedf",
+      "sha256": "33cca5fdf9258c4551134cd4f37be34c630ddfff6d475c18725112186a9e86d1",
       "metaSha256": "d5d7a8e1981b663d2ed766a21e2c57f778d8dd9e16a902a40f5c8d4ee206a21b"
     },
     {
