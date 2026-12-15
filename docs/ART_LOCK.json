@@ -89,12 +89,12 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/living-past.png",
-      "sha256": "67cd23239b7a0de77ace36345dd04bc03a4e7351054a7e2d2f742dcbccaf674c",
+      "sha256": "fd5de67aba18e77a8ec8e2b43ae503c88fb6d1a7a8915f6c1303da755441ea8a",
       "metaSha256": "394b197e2300b4f2e4dd81bbfefeee98d04ebda2d18491231636a41e3d44859e"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/living.png",
-      "sha256": "49367cc1f5a6fdd076cca514563043700d67eec1f77c01108653f726e82234c8",
+      "sha256": "a59903c68e4aecc6aa12c0ba7eebe2c7eabbae9e5ae94d494c301ac5b4e7bb34",
       "metaSha256": "bdd38eb77d250174f484334594b526d3a1f8fd431ca9df4720f2d91a17c9d79a"
     },
     {

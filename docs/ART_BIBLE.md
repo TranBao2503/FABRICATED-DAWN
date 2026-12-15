@@ -40,6 +40,8 @@ PRESENT vẫn có người ở. Vũng sáng của đèn bàn hoặc đèn tuýp 
 
 ## PAST · quy tắc bỏ hoang
 
+Ưu tiên tường còn nguyên mảng. Tạo cảm giác cũ vừa phải bằng mốc tụ ở chân tường và góc khuất, vệt ẩm có hướng, bụi mỏng, gỗ mất bóng, kim loại xỉn và gạch mòn. Chỉ dùng giấy rách hoặc bong sơn nổi bật khi chi tiết đó đã có lý do riêng trong cảnh. Giữ các bề mặt quanh vật tương tác đủ trống để người chơi đọc được hình.
+
 Dùng ít nhất sáu dấu hiệu có hướng và trọng lực. Bụi xám bám dày trên mặt ngang, mạng nhện nối các góc hoặc chân đồ, mốc đen ở chân tường và góc trần, vệt nước dọc, sơn phồng tróc lộ vữa, gỗ cong nứt và vải mục rách. Dùng kính bẩn/nứt, lá khô hoặc côn trùng chết chỉ khi vị trí cửa sổ hiện có cho phép. Vật liệu cũ cả ở vùng đón sáng, không trông vừa lau.
 
 Bố cục bất đối xứng. Chừa một khoảng tối sâu sát mép, đọc được khe cửa nhưng không đọc hết phía sau, một vật lệch nhẹ với lý do vật lý. Mỗi phòng có hai hoặc ba cụm đồ gắn với người từng ở. Bóng đỏ, bát nhỏ của sự kiện, dấu tay và bóng người không nằm trong nền. Chừa vị trí và phối cảnh cho sprite tương ứng. Không tự thêm lệnh xuất hiện vật phẩm hoặc tạo hiệu ứng kinh dị bằng code.
