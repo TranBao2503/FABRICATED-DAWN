@@ -1627,7 +1627,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.23, g: 0.24, b: 0.21, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -2645,7 +2645,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.23, g: 0.24, b: 0.21, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -4843,7 +4843,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}

@@ -9,8 +9,13 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bathroom.png",
-      "sha256": "b9b7c9d94d59fda125901379b9b403411b700840494ec2447a8b6cd4e9a1394b",
+      "sha256": "c4094fc23f4b37f6a9e6265fc963b41d14586422f40bc8a2c00c1f3759303354",
       "metaSha256": "19d6774d54166a971685d5e51c2cae37a91ff2823bafc667a2f784400382f327"
+    },
+    {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/bathroom-past.png",
+      "sha256": "37914b9d38875e2ff62333e566609ef8c7f403c5e21e647957bc84c137633c85",
+      "metaSha256": "0472a03ec9e2c6aae7e29e50e39cffa326f5742e01cd5dfa24f66c39f97af69f"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-clothes-stored.png",
