@@ -707,7 +707,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.24, g: 0.18, b: 0.12, a: 1}
     presentBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
-    pastBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+    pastBackground: {fileID: 21300000, guid: 255db5dee6b641078d5c7ef418543ff0, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}

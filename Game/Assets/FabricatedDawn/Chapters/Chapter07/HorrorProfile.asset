@@ -654,7 +654,7 @@ MonoBehaviour:
       volume: 0.6
       pitch: 1
       caption: "Que nhang g\xE3y n\u1EB1m v\u1EAFt tr\xEAn mi\u1EC7ng b\xE1t h\u01B0\u01A1ng."
-      cutaway: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+      cutaway: {fileID: 21300000, guid: 255db5dee6b641078d5c7ef418543ff0, type: 3}
       image: {fileID: 21300000, guid: d6032ec3979b0254cb2ea597febe64ba, type: 3}
       bounds:
         serializedVersion: 2
