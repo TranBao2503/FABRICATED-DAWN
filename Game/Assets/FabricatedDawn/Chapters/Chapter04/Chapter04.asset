@@ -707,10 +707,10 @@ MonoBehaviour:
       kind: 3
       bounds:
         serializedVersion: 2
-        x: 0.02
-        y: 0.53
-        width: 0.2
-        height: 0.13
+        x: 0.176
+        y: 0.535
+        width: 0.071
+        height: 0.127
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
