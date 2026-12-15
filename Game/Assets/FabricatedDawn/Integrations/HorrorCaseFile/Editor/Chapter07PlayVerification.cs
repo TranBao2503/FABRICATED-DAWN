@@ -146,7 +146,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Pass("The Unity scene, controllers, UI templates, room sprites and item icons resolve.");
                         ui.UseVerificationCheckpointDirectory(directory);
                         Click(root, "menu-item-02");
-                        Require(ui.Session.CurrentRoom.id == "M7_CARE_CORNER" &&
+                        Require(ui.Session.CurrentRoom.id == "M7_BEDROOM_1_PAST" &&
                             ui.Session.Story.State.world == WorldPhase.PastEnclosed &&
                             ui.Session.Story.State.sanctuary == SanctuaryPhase.Broken && ui.Session.Story.State.dread == 5 &&
                             ui.Session.Story.State.choices.Count == 0 &&
@@ -316,7 +316,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(!session.Horror.Has("horror:H7_LETTER_WARP"), "The letter started a scare inside the reader.");
                         Click(root, "fd-observation-close");
                         Click(root, "M7_STUDY_EXIT");
-                        Require(session.CurrentRoom.id == "M7_STUDY" && session.Horror.Has("horror:H7_WRONG_DOOR_USED"),
+                        Require(session.CurrentRoom.id == "M7_BEDROOM_2_PAST" && session.Horror.Has("horror:H7_WRONG_DOOR_USED"),
                             "The letter did not alter the next doorway.");
                         Click(root, "M7_STUDY_EXIT");
                         Click(root, "M7_LANDING_DOWN");
@@ -360,9 +360,14 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(!story.solvedPuzzles.Contains("M7_COMPLICITY_RECONCILED"), "Wrong conclusion opened the memory room.");
                         Answer(root, "complicity");
                         Click(root, "M7_STUDY_EXIT");
+                        Require(root.Q("M7_TO_STUDY") == null, "The same door still exposes the pre-memory version.");
+                        Require(root.Q("M7_TO_MEMORY") != null, "The wooden door near the bathroom lost its memory entry.");
+                        Click(root, "fd-turn-view");
+                        Require(root.Q("M7_TO_MEMORY") == null, "The green door still leads to the memory version.");
+                        Require(root.Q("M7_LANDING_CARE") != null, "The green door no longer leads to the child room after reconciliation.");
                         Click(root, "fd-turn-view");
                         Click(root, "M7_TO_MEMORY");
-                        Require(session.CurrentRoom.id == "M7_MEMORY", "The revealed memory room did not open.");
+                        Require(session.CurrentRoom.id == "M7_BEDROOM_2_MEMORY_PAST", "The revealed memory room did not open.");
                         Click(root, "M7_TIMELINE_BOARD");
                         Require(root.Q<Button>("fd-evidence-submit") == null, "The timeline opened without inspecting the fragments.");
                         Click(root, "M7_TIMELINE_CLUE");
@@ -406,7 +411,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "M7_PRACTICE");
                         Require(story.solvedPuzzles.Contains("M7_KNIFE_LEARNED"), "Knife practice did not complete.");
                         Click(root, "M7_LEAVE_MEMORY");
-                        Require(session.CurrentRoom.id == "M7_MEMORY", "Leaving skipped the knife memory.");
+                        Require(session.CurrentRoom.id == "M7_BEDROOM_2_MEMORY_PAST", "Leaving skipped the knife memory.");
                         Dialogue(root, "M7_KNIFE_MEMORY");
                         Require(ui.ApparitionPlaying, "The wife's recollection lacked its staged shadow and sound.");
                         Shot("m7-memory-knife");
@@ -485,7 +490,7 @@ namespace FabricatedDawn.CaseFile.Editor
                         }
                         ui.Show(CaseFileScreen.MainMenu);
                         Click(root, "menu-item-02");
-                        Require(ui.Session.CurrentRoom.id == "M7_CARE_CORNER" &&
+                        Require(ui.Session.CurrentRoom.id == "M7_BEDROOM_1_PAST" &&
                             ui.Session.Story.State.world == WorldPhase.PastEnclosed &&
                             ui.Session.Story.State.inventory.Count == 0, "New game after Continue did not reset correctly.");
                         Pass("Unity scene reload can Continue; New Game resets to the standalone Chapter07 entry.");

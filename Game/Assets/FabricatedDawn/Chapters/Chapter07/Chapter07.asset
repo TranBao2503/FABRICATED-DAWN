@@ -15,9 +15,9 @@ MonoBehaviour:
   number: 7
   title: "S\u1EF1 th\u1EADt b\u1ECB ch\xF4n gi\u1EA5u"
   scenePath: Assets/FabricatedDawn/Chapters/Chapter07/Chapter07.unity
-  entryRoomId: M7_CARE_CORNER
+  entryRoomId: M7_BEDROOM_1_PAST
   rooms:
-  - id: M7_CARE_CORNER
+  - id: M7_BEDROOM_1_PAST
     title: "G\xF3c ch\u0103m b\xE9"
     subtitle: 
     chapter: 7
@@ -752,7 +752,7 @@ MonoBehaviour:
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M7_COMPLICITY_RECONCILED
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
@@ -771,7 +771,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M7_STUDY
+      destinationRoom: M7_BEDROOM_2_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -834,7 +834,7 @@ MonoBehaviour:
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: M7_COMPLICITY_RECONCILED
+      hiddenAfterPuzzle:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
@@ -853,7 +853,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M7_CARE_CORNER
+      destinationRoom: M7_BEDROOM_1_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -876,10 +876,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.429
-        y: 0.1
-        width: 0.142
-        height: 0.66
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
       visualClass: investigation-target
       artwork: {fileID: 0}
       artworkBounds:
@@ -935,7 +935,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M7_MEMORY
+      destinationRoom: M7_BEDROOM_2_MEMORY_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -944,7 +944,7 @@ MonoBehaviour:
       lockedResponse: 
       checkpointAfter: 0
       sceneHotspot: 1
-      reverseView: 1
+      reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
       apparitionRecedes: 0
@@ -2323,7 +2323,7 @@ MonoBehaviour:
       y: 0
       width: 0
       height: 0
-  - id: M7_STUDY
+  - id: M7_BEDROOM_2_PAST
     title: "Ph\xF2ng c\xF3 b\xE0n gi\u1EA5y"
     subtitle: 
     chapter: 7
@@ -3363,7 +3363,7 @@ MonoBehaviour:
       y: 0
       width: 0
       height: 0
-  - id: M7_MEMORY
+  - id: M7_BEDROOM_2_MEMORY_PAST
     title: "C\u0103n ph\xF2ng nh\u1ECF"
     subtitle: 
     chapter: 7
@@ -5114,4 +5114,4 @@ MonoBehaviour:
     illustrations:
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 7,\n    \"roomId\": \"M7_CARE_CORNER\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [],\n    \"clues\": [],\n    \"solvedPuzzles\": [],\n    \"completedEvents\": [],\n    \"unlockedRooms\": [\n        \"M7_CARE_CORNER\"\n    ],\n    \"choices\": [],\n    \"dread\": 5,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 7,\n    \"roomId\": \"M7_BEDROOM_1_PAST\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [],\n    \"clues\": [],\n    \"solvedPuzzles\": [],\n    \"completedEvents\": [],\n    \"unlockedRooms\": [\n        \"M7_BEDROOM_1_PAST\"\n    ],\n    \"choices\": [],\n    \"dread\": 5,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"

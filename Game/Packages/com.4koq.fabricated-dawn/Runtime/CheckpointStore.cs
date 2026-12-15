@@ -32,7 +32,7 @@ namespace FabricatedDawn
         {
             if (session.Content.contentId != ContentId) throw new ArgumentException("Wrong content ID.");
             session.ValidateContentState(session.Story.State);
-            string payload = session.CaptureCheckpoint();
+            string payload = session.CapturePersistentCheckpoint();
             var envelope = new SaveEnvelope { contentId = ContentId, savedUtc = DateTime.UtcNow.ToString("O"),
                 payload = payload, checksum = Hash(ContentId + "\n" + payload) };
             Directory.CreateDirectory(Path.GetDirectoryName(FilePath));

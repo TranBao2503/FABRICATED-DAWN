@@ -19,7 +19,7 @@ MonoBehaviour:
   initialItems:
   - {fileID: 11400000, guid: 47570f2c060d48f44bc2edd20d1c8ba0, type: 2}
   initiallyUnlockedRooms:
-  - M1_BEDROOM
+  - M1_BEDROOM_1
   - M1_HALL
   - M1_LIVING
   - M1_KITCHEN
@@ -28,7 +28,7 @@ MonoBehaviour:
   - M1_SHRINE
   - M1_YARD
   - M1_ALLEY
-  - M1_BED_NIGHT
+  - M1_BEDROOM_1_NIGHT
   - M1_HALL_NIGHT
   - M1_WC_NIGHT
   - M1_HALL_RETURN
@@ -45,15 +45,15 @@ MonoBehaviour:
   - M3_STREET
   - M3_SHOP
   - M3_BOARD
-  - M3_PACK_ROOM
+  - M3_BEDROOM_1
   - M4_LOOP_A
   - M4_LOOP_B
   - M4_SIDE
   - M4_PAST_ENTRY
   - M4_PAST_HALL
-  - M4_HIDDEN
+  - M4_BEDROOM_2_PAST
   - M4_MILESTONE
-  - M1_DAY_BEDROOM
+  - M1_DAY_BEDROOM_1
   - M1_DAY_HALL
   - M1_DAY_LIVING
   - M1_DAY_KITCHEN

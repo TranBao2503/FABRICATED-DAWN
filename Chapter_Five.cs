@@ -141,8 +141,8 @@ namespace FabricatedDawn.CaseFile.Editor
                 shard1, shard2, shard3, mergeShards,
                 Read("M5_PAST_BOWL_BALL", "Bát nhỏ trên chạn & bóng đỏ", "M5_PAST_TRACES_CLUE", "M5_PAST_TRACES", .22f, .25f, .16f, .16f, Art("fd-004")),
                 Inspect("M5_PAST_COUGH", "Lắng nghe tiếng ho", .52f, .20f, .18f, .12f, "[Phụ đề âm thanh] Tiếng ho khan vang rõ từ phía sau hành lang, kèm tiếng ghế dịch chuyển."),
-                Go("M5_TO_CHILD_ROOM", "Vào phòng nhỏ của bé →", "M5_CHILD_ROOM", .78f, .28f, .18f, .42f),
-                Go("M5_TO_STUDY", "Sang phòng làm việc của chồng →", "M5_HUSBAND_STUDY", .02f, .32f, .14f, .40f),
+                Go("M5_TO_CHILD_ROOM", "Vào phòng nhỏ của bé →", "M5_BEDROOM_1_PAST", .78f, .28f, .18f, .42f),
+                Go("M5_TO_STUDY", "Sang phòng làm việc của chồng →", "M5_BEDROOM_2_PAST", .02f, .32f, .14f, .40f),
                 Go("M5_TO_SHRINE_SAFE", "Về phòng thờ →", "M5_SHRINE_M5", .40f, .78f, .22f, .12f));
 
             // ---- Phòng của bé ----
@@ -177,7 +177,7 @@ namespace FabricatedDawn.CaseFile.Editor
             var readToyBox = Read("M5_READ_TOY_BOX", "Xem sổ sốt, vỏ thuốc & mảnh ảnh", "M5_CHILD_BOX_CLUE", "M5_CHILD_BOX_READ", .54f, .54f, .16f, .14f, Art("fd-070"));
             readToyBox.visibleAfterPuzzle = "M5_TOY_BOX_OPENED";
 
-            Room("M5_CHILD_ROOM", "Phòng nhỏ của bé · Góc ngủ", "bedroom",
+            Room("M5_BEDROOM_1_PAST", "Phòng nhỏ của bé · Góc ngủ", "bedroom",
                 pickBoxKey, openToyBox, toyReturn, toyLeave, toyHarm, readToyBox, talkChild,
                 Go("M5_CHILD_BACK", "← Ra khu chạn gỗ & bàn ăn", "M5_PAST_DINING", .02f, .32f, .13f, .38f));
 
@@ -225,7 +225,7 @@ namespace FabricatedDawn.CaseFile.Editor
             var talkHusband = Talk("M5_HUSBAND_GHOST", "Vong nam hiện ra khi nhắc mẹ ruột", "M5_GHOST_HUSBAND_WARN", .18f, .46f, .18f, .14f);
             talkHusband.visibleAfterPuzzle = "M5_GOT_LETTER";
 
-            Room("M5_HUSBAND_STUDY", "Phòng làm việc & Ngăn tủ của người chồng", "hall",
+            Room("M5_BEDROOM_2_PAST", "Phòng làm việc & Ngăn tủ của người chồng", "hall",
                 checkCalendar, checkOldPhoto, unlockDrawer, takeLetter, takeCassette, readHusbandSecret, hideAndFlee, enterShrineFromChase,
                 talkHusband,
                 Go("M5_STUDY_BACK", "← Quay lại khu chạn gỗ & bàn ăn", "M5_PAST_DINING", .02f, .32f, .13f, .38f));
@@ -404,9 +404,9 @@ namespace FabricatedDawn.CaseFile.Editor
                 Require(s.CurrentRoom.id == "M5_SHRINE_M5");
                 var restored = new AdventureSession(c);
                 restored.Restore(cpDrawer);
-                Require(restored.CurrentRoom.id == "M5_HUSBAND_STUDY");
+                Require(restored.CurrentRoom.id == "M5_BEDROOM_2_PAST");
                 restored.Restore(cpChase);
-                Require(restored.CurrentRoom.id == "M5_HUSBAND_STUDY");
+                Require(restored.CurrentRoom.id == "M5_BEDROOM_2_PAST");
             });
 
             Check(report, "M5 cannot be skipped from the shrine", () =>

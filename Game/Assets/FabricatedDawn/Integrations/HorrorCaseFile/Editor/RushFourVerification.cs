@@ -42,7 +42,7 @@ namespace FabricatedDawn.CaseFile.Editor
             });
             Check(report,"Ordinary day has no note or scare and requires the meal before WC",()=>{
                 Require(c.rooms.SelectMany(r=>r.hotspots).All(h=>h.id!="M1_NOTE_READ"&&h.id!="M1_DAY_NOTE_READ"));
-                var s=new AdventureSession(c);Act(s,"RUSH_INTRO_NEXT");Require(s.CurrentRoom.id=="M1_DAY_BEDROOM");
+                var s=new AdventureSession(c);Act(s,"RUSH_INTRO_NEXT");Require(s.CurrentRoom.id==c.ResolveCheckpointRoomId("M1_DAY_BEDROOM"));
                 Require(!s.Interact("M1_DAY_BED_OUT").succeeded);
                 Act(s,"M1_DAY_KEY_PICK");s.SelectItem("M1_KEY");Act(s,"M1_DAY_CABINET_USE");
                 Require(!s.Interact("M1_DAY_BED_OUT").succeeded);Act(s,"M1_DAY_PUT_CLOTHES");Act(s,"M1_DAY_PACK");Act(s,"M1_DAY_BED_OUT");
@@ -90,7 +90,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 s.SelectItem("M1_KEY");Act(s,"M1_DAY_CABINET_USE");Require(s.BackgroundForView()==opened);
                 Require(!s.Interact("M1_DAY_CABINET_USE").succeeded,"Opened cabinet reuses locked action");
                 Act(s,"M1_DAY_PUT_CLOTHES");Act(s,"M1_DAY_PACK");Act(s,"M1_DAY_BED_OUT");Act(s,"M1_DAY_HALL_BED");
-                var tidy=c.Room("M1_DAY_BEDROOM").backgroundStates.Last().background;
+                var tidy=c.Room(c.ResolveCheckpointRoomId("M1_DAY_BEDROOM")).backgroundStates.Last().background;
                 Require(s.BackgroundForView()==tidy,"Revisit lost unpacked room art");
                 var loaded=new AdventureSession(c);loaded.Restore(s.Story.CaptureCheckpoint());
                 Require(loaded.BackgroundForView()==tidy,"Save lost unpacked room art");
@@ -171,7 +171,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 var s=Loop(c);Act(s,"M4_STAIRS_A");Act(s,"M4_FATHER_GLIMPSE");
                 Act(s,"M4_STAIRS_B");Act(s,"M4_STAIRS_A");
                 Require(!s.Interact("M4_FATHER_GLIMPSE").succeeded);
-                Require(!s.IsVisible(c.Room("M1_BEDROOM").hotspots.Single(h=>h.id=="M1_SLEEP")));
+                Require(!s.IsVisible(c.Room(c.ResolveCheckpointRoomId("M1_BEDROOM")).hotspots.Single(h=>h.id=="M1_SLEEP")));
             });
             Check(report,"M2 first wrong turn spends exactly one amulet charge; second produces Bad End",()=>{
                 var s=BeforeChase(c);var room=s.CurrentRoom.id;

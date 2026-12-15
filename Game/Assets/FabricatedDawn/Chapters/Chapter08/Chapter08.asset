@@ -1384,7 +1384,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M8_PHOTO_ROOM
+      destinationRoom: M8_BEDROOM_2_PHOTO_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -1491,7 +1491,7 @@ MonoBehaviour:
       y: 0.274
       width: 0.076
       height: 0.376
-  - id: M8_PHOTO_ROOM
+  - id: M8_BEDROOM_2_PHOTO_PAST
     title: "Ph\xF2ng \u1EA3nh"
     subtitle: 
     chapter: 8
@@ -2387,7 +2387,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M8_CHILD_ROOM
+      destinationRoom: M8_BEDROOM_1_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -2685,7 +2685,7 @@ MonoBehaviour:
       y: 0.265
       width: 0.062
       height: 0.464
-  - id: M8_CHILD_ROOM
+  - id: M8_BEDROOM_1_PAST
     title: "G\xF3c \u0111\u1ED3 c\u1EE7a b\xE9"
     subtitle: 
     chapter: 8
@@ -3382,7 +3382,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M8_PHOTO_ROOM
+      destinationRoom: M8_BEDROOM_2_PHOTO_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -4712,7 +4712,7 @@ MonoBehaviour:
         introduction: 
         surfaces: []
       cue: {fileID: 0}
-      destinationRoom: M8_CHILD_ROOM
+      destinationRoom: M8_BEDROOM_1_PAST
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -5236,4 +5236,4 @@ MonoBehaviour:
     title: "Nh\u1EEFng trang Nam \u0111\xE3 x\u1EBFp"
     body: "T\u1EADp gi\u1EA5y c\xF3 ba ph\u1EA7n: nguy\xEAn l\u1EDDi b\xE0, \u0111\u1ECBa ch\u1EC9 \u0111\u1EC3 t\xECm l\u1EA1i t\u1EADp 24 v\xE0 ph\u1EA7n Nam ch\xE9p t\u1EEB b\u0103ng."
   dialogues: []
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 8,\n    \"roomId\": \"M8_LOOP_A\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"ITEM_PENCIL\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M7_STUDY_KEY\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"ITEM_CASSETTE\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"ITEM_MEMORY_KNIFE\",\n            \"origin\": 2,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M7_FEVER_LOG\",\n        \"M7_FILING_TAG\",\n        \"M7_HOSPITAL_ACCOUNT\",\n        \"M7_MEDICINE\",\n        \"M7_MED_KEY_SPOT\",\n        \"M7_RECORD_STAMP\",\n        \"M7_VISIT_RECORD\",\n        \"M7_FEVER_CONCLUSION\",\n        \"M7_TAPE_SLACK\",\n        \"M7_LETTER\",\n        \"M7_CACHE_ORDER\",\n        \"M7_DIVORCE_NOTE\",\n        \"M7_TAPE_EVIDENCE\",\n        \"M7_COMPLICITY_CONCLUSION\",\n        \"M7_DISCOVERY_TRACE\",\n        \"M7_TIMELINE_EVIDENCE\",\n        \"M7_TIMELINE_CONCLUSION\",\n        \"M7_CACHE_MARK\"\n    ],\n    \"solvedPuzzles\": [\n        \"M7_ARCHIVE_UNLOCKED\",\n        \"M7_ARCHIVE_INDEXED\",\n        \"M7_FEVER_RECONCILED\",\n        \"M7_TAPE_REPAIRED\",\n        \"M7_TAPE_LOADED\",\n        \"M7_COMPLICITY_RECONCILED\",\n        \"M7_THREE_DEATHS\",\n        \"M7_CACHE_OPEN\",\n        \"M7_KNIFE_LEARNED\",\n        \"M7_CHASE_STARTED\",\n        \"M7_MOTHER_HELD\",\n        \"M7_COMPLETE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:ITEM_PENCIL\",\n        \"interaction:M7_PENCIL\",\n        \"interaction:M7_CARE_EXIT\",\n        \"interaction:M7_LANDING_DOWN\",\n        \"interaction:M7_LIVING_KITCHEN\",\n        \"pickup:M7_STUDY_KEY\",\n        \"interaction:M7_TAKE_KEY\",\n        \"interaction:M7_KITCHEN_EXIT\",\n        \"interaction:M7_LIVING_STAIRS\",\n        \"interaction:M7_TO_STUDY\",\n        \"interaction:M7_ARCHIVE_LOCK\",\n        \"interaction:M7_ARCHIVE_INDEX\",\n        \"interaction:M7_STUDY_EXIT\",\n        \"interaction:M7_FEVER_BOARD\",\n        \"interaction:M7_CARE_SHADOW\",\n        \"pickup:ITEM_CASSETTE\",\n        \"interaction:M7_CASSETTE\",\n        \"interaction:M7_TAPE_REPAIR\",\n        \"interaction:M7_TAPE_LOAD\",\n        \"interaction:M7_TAPE_PLAY\",\n        \"dialogue:M7_TAPE_TRANSCRIPT\",\n        \"interaction:M7_CHAIR_SHADOW\",\n        \"interaction:M7_TAPE_BOARD\",\n        \"interaction:M7_TO_MEMORY\",\n        \"interaction:M7_TIMELINE_BOARD\",\n        \"interaction:M7_SEQUENCE\",\n        \"dialogue:M7_MEMORY_SEQUENCE\",\n        \"interaction:M7_CACHE_BOARD\",\n        \"pickup:ITEM_MEMORY_KNIFE\",\n        \"interaction:M7_KNIFE\",\n        \"interaction:M7_FATHER\",\n        \"interaction:M7_PRACTICE\",\n        \"interaction:M7_KNIFE_MEMORY\",\n        \"dialogue:M7_KNIFE_LINK\",\n        \"interaction:M7_LEAVE_MEMORY\",\n        \"interaction:M7_MOTHER\",\n        \"interaction:M7_RUSH_PAST\",\n        \"interaction:M7_TRY_AGAIN\",\n        \"interaction:M7_HOLD_MOTHER\",\n        \"interaction:M7_CROSS_THRESHOLD\",\n        \"interaction:M7_TO_M8\"\n    ],\n    \"unlockedRooms\": [\n        \"M7_CARE_CORNER\",\n        \"M7_LANDING\",\n        \"M7_LIVING\",\n        \"M7_KITCHEN\",\n        \"M7_STUDY\",\n        \"M7_MEMORY\",\n        \"M7_CHASE\",\n        \"M7_RETREAT\",\n        \"M7_MILESTONE\",\n        \"M8_LOOP_A\"\n    ],\n    \"choices\": [],\n    \"dread\": 7,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 8,\n    \"roomId\": \"M8_LOOP_A\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"ITEM_PENCIL\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M7_STUDY_KEY\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"ITEM_CASSETTE\",\n            \"origin\": 1,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"ITEM_MEMORY_KNIFE\",\n            \"origin\": 2,\n            \"pastOnly\": true,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M7_FEVER_LOG\",\n        \"M7_FILING_TAG\",\n        \"M7_HOSPITAL_ACCOUNT\",\n        \"M7_MEDICINE\",\n        \"M7_MED_KEY_SPOT\",\n        \"M7_RECORD_STAMP\",\n        \"M7_VISIT_RECORD\",\n        \"M7_FEVER_CONCLUSION\",\n        \"M7_TAPE_SLACK\",\n        \"M7_LETTER\",\n        \"M7_CACHE_ORDER\",\n        \"M7_DIVORCE_NOTE\",\n        \"M7_TAPE_EVIDENCE\",\n        \"M7_COMPLICITY_CONCLUSION\",\n        \"M7_DISCOVERY_TRACE\",\n        \"M7_TIMELINE_EVIDENCE\",\n        \"M7_TIMELINE_CONCLUSION\",\n        \"M7_CACHE_MARK\"\n    ],\n    \"solvedPuzzles\": [\n        \"M7_ARCHIVE_UNLOCKED\",\n        \"M7_ARCHIVE_INDEXED\",\n        \"M7_FEVER_RECONCILED\",\n        \"M7_TAPE_REPAIRED\",\n        \"M7_TAPE_LOADED\",\n        \"M7_COMPLICITY_RECONCILED\",\n        \"M7_THREE_DEATHS\",\n        \"M7_CACHE_OPEN\",\n        \"M7_KNIFE_LEARNED\",\n        \"M7_CHASE_STARTED\",\n        \"M7_MOTHER_HELD\",\n        \"M7_COMPLETE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:ITEM_PENCIL\",\n        \"interaction:M7_PENCIL\",\n        \"interaction:M7_CARE_EXIT\",\n        \"interaction:M7_LANDING_DOWN\",\n        \"interaction:M7_LIVING_KITCHEN\",\n        \"pickup:M7_STUDY_KEY\",\n        \"interaction:M7_TAKE_KEY\",\n        \"interaction:M7_KITCHEN_EXIT\",\n        \"interaction:M7_LIVING_STAIRS\",\n        \"interaction:M7_TO_STUDY\",\n        \"interaction:M7_ARCHIVE_LOCK\",\n        \"interaction:M7_ARCHIVE_INDEX\",\n        \"interaction:M7_STUDY_EXIT\",\n        \"interaction:M7_FEVER_BOARD\",\n        \"interaction:M7_CARE_SHADOW\",\n        \"pickup:ITEM_CASSETTE\",\n        \"interaction:M7_CASSETTE\",\n        \"interaction:M7_TAPE_REPAIR\",\n        \"interaction:M7_TAPE_LOAD\",\n        \"interaction:M7_TAPE_PLAY\",\n        \"dialogue:M7_TAPE_TRANSCRIPT\",\n        \"interaction:M7_CHAIR_SHADOW\",\n        \"interaction:M7_TAPE_BOARD\",\n        \"interaction:M7_TO_MEMORY\",\n        \"interaction:M7_TIMELINE_BOARD\",\n        \"interaction:M7_SEQUENCE\",\n        \"dialogue:M7_MEMORY_SEQUENCE\",\n        \"interaction:M7_CACHE_BOARD\",\n        \"pickup:ITEM_MEMORY_KNIFE\",\n        \"interaction:M7_KNIFE\",\n        \"interaction:M7_FATHER\",\n        \"interaction:M7_PRACTICE\",\n        \"interaction:M7_KNIFE_MEMORY\",\n        \"dialogue:M7_KNIFE_LINK\",\n        \"interaction:M7_LEAVE_MEMORY\",\n        \"interaction:M7_MOTHER\",\n        \"interaction:M7_RUSH_PAST\",\n        \"interaction:M7_TRY_AGAIN\",\n        \"interaction:M7_HOLD_MOTHER\",\n        \"interaction:M7_CROSS_THRESHOLD\",\n        \"interaction:M7_TO_M8\"\n    ],\n    \"unlockedRooms\": [\n        \"M7_BEDROOM_1_PAST\",\n        \"M7_LANDING\",\n        \"M7_LIVING\",\n        \"M7_KITCHEN\",\n        \"M7_BEDROOM_2_PAST\",\n        \"M7_BEDROOM_2_MEMORY_PAST\",\n        \"M7_CHASE\",\n        \"M7_RETREAT\",\n        \"M7_MILESTONE\",\n        \"M8_LOOP_A\"\n    ],\n    \"choices\": [],\n    \"dread\": 7,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"

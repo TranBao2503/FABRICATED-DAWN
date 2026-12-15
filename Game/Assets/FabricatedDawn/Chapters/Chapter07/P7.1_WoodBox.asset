@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P7.1_WoodBox
   m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.WoodBoxDefinition
   puzzleId: P7_1_WOOD_BOX
-  roomId: M7_CARE_CORNER
+  roomId: M7_BEDROOM_1_PAST
   hotspotId: M7_WOOD_BOX
   sourceClue: M7_BOX_NOTE
   rewardHotspot: M7_LOG

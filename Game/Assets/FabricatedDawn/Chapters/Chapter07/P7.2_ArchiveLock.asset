@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: P7.2_ArchiveLock
   m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.LockPickDefinition
   puzzleId: M7_ARCHIVE_UNLOCKED
-  roomId: M7_STUDY
+  roomId: M7_BEDROOM_2_PAST
   hotspotId: M7_ARCHIVE_LOCK
   pins:
   - lane: 0.27

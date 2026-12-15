@@ -25,17 +25,17 @@ namespace FabricatedDawn.CaseFile.Editor
                     Require(game.settings.rooms.Length==0&&game.settings.clues.Length==0&&game.settings.dialogues.Length==0);
                     Require(content.rooms.Length==source.rooms.Length);
                     foreach(var room in source.rooms) {
-                        var owners=game.chapters.Where(c=>c.rooms.Any(r=>r.id==room.id)).ToArray();
+                        var owners=game.chapters.Where(c=>c.rooms.Any(r=>r.id==content.ResolveCheckpointRoomId(room.id))).ToArray();
                         Require(owners.Length==1);
                         Require(owners[0].number==(room.id=="RUSH_INTRO"?0:room.chapter));
                     }
                 });
                 Check(report,"Stable room/hotspot IDs and story/save identity survive production fixes",()=>{
-                    Require(source.rooms.Select(r=>r.id).OrderBy(id=>id).SequenceEqual(content.rooms.Select(r=>r.id).OrderBy(id=>id)));
-                    foreach(var room in source.rooms) Require(room.hotspots.Select(h=>h.id).OrderBy(id=>id).SequenceEqual(content.Room(room.id).hotspots.Select(h=>h.id).OrderBy(id=>id)),"Hotspot identity changed: "+room.id);
+                    Require(source.rooms.Select(r=>content.ResolveCheckpointRoomId(r.id)).OrderBy(id=>id).SequenceEqual(content.rooms.Select(r=>r.id).OrderBy(id=>id)));
+                    foreach(var room in source.rooms) Require(room.hotspots.Select(h=>h.id).OrderBy(id=>id).SequenceEqual(content.Room(content.ResolveCheckpointRoomId(room.id)).hotspots.Select(h=>h.id).OrderBy(id=>id)),"Hotspot identity changed: "+room.id);
                     Same(source.clues,content.clues,c=>c.id);Same(source.dialogues,content.dialogues,d=>d.id);
                     Require(source.items.SequenceEqual(content.items)&&source.initialItems.SequenceEqual(content.initialItems));
-                    Require(source.initiallyUnlockedRooms.SequenceEqual(content.initiallyUnlockedRooms));
+                    Require(source.initiallyUnlockedRooms.Select(content.ResolveCheckpointRoomId).SequenceEqual(content.initiallyUnlockedRooms));
                     Require(source.objectiveUpdates.Select(o=>JsonUtility.ToJson(o)).SequenceEqual(content.objectiveUpdates.Select(o=>JsonUtility.ToJson(o))));
                     Require(source.contentId==content.contentId&&source.startRoomId==content.startRoomId&&source.completionPuzzleId==content.completionPuzzleId);
                     Require(source.initialObjective==content.initialObjective&&source.completedObjective==content.completedObjective);
@@ -58,8 +58,11 @@ namespace FabricatedDawn.CaseFile.Editor
                     var directory=Path.Combine(Path.GetTempPath(),"FabricatedDawn-ChapterChecks",Guid.NewGuid().ToString("N"));
                     var store=new CheckpointStore(Path.Combine(directory,"checkpoint.json"),source.contentId);
                     store.Save(old);var restored=new AdventureSession(content);store.Load(restored);
-                    Require(restored.Story.CaptureCheckpoint()==old.Story.CaptureCheckpoint());
+                    Require(restored.CurrentRoom.id==content.ResolveCheckpointRoomId(old.CurrentRoom.id));
                     Require(game.ChapterForRoom(restored.CurrentRoom.id).number==4);
+                    store.Save(restored);
+                    var roundTrip=new AdventureSession(source);store.Load(roundTrip);
+                    Require(roundTrip.Story.CaptureCheckpoint()==old.Story.CaptureCheckpoint(),"Bedroom rename changed the on-disk checkpoint.");
                 });
                 Check(report,"Only Opening and Chapter01–04 are enabled in build order",()=>{
                     Require(EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).SequenceEqual(game.chapters.Select(c=>c.scenePath)));

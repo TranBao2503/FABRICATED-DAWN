@@ -15,10 +15,10 @@ MonoBehaviour:
   number: 1
   title: "Nh\u1EEFng ng\xE0y \u1EDF tr\u1ECD"
   scenePath: Assets/FabricatedDawn/Chapters/Chapter01/Chapter01.unity
-  entryRoomId: M1_DAY_BEDROOM
+  entryRoomId: M1_DAY_BEDROOM_1
   rooms:
-  - id: M1_BEDROOM
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
+  - id: M1_BEDROOM_1
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
     chapter: 1
     ending: 0
@@ -232,7 +232,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_BED_NIGHT
+      destinationRoom: M1_BEDROOM_1_NIGHT
       solvesPuzzle: M1_NIGHT
       toggleEvent: 
       alternateResponse: 
@@ -352,7 +352,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_BEDROOM
+      destinationRoom: M1_BEDROOM_1
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -2338,8 +2338,8 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
-  - id: M1_BED_NIGHT
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 n\u1EEDa \u0111\xEAm"
+  - id: M1_BEDROOM_1_NIGHT
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 n\u1EEDa \u0111\xEAm"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
     chapter: 1
     ending: 0
@@ -3213,8 +3213,8 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
-  - id: M1_DAY_BEDROOM
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
+  - id: M1_DAY_BEDROOM_1
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
     subtitle: 
     chapter: 1
     ending: 0
@@ -3657,7 +3657,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_DAY_BEDROOM
+      destinationRoom: M1_DAY_BEDROOM_1
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -5503,4 +5503,4 @@ MonoBehaviour:
     lines:
     - "\u0102n xong t\u1EDB ra \u0111\u1EA7u ng\xF5 mua \xEDt \u0111\u1ED3. C\u1EADu c\u1EA7n g\xEC th\xEC b\u1EA3o."
     - "Th\xF4i \u0103n l\xFAc c\xF2n n\xF3ng, l\xE1t r\u1ED3i t\xEDnh."
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 1,\n    \"roomId\": \"M1_DAY_BEDROOM\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BED_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_PACK_ROOM\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_HIDDEN\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 1,\n    \"roomId\": \"M1_DAY_BEDROOM_1\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM_1\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BEDROOM_1_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_BEDROOM_1\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_BEDROOM_2_PAST\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM_1\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"
