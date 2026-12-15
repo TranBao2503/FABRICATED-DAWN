@@ -148,10 +148,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 3663794791444012a31db6a579ee873c, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.73
-      y: 0.78
-      width: 0.12
-      height: 0.13
+      x: 0.522
+      y: 0.730
+      width: 0.102
+      height: 0.105
     rotation: 0
     opacity: 0.45
     revealCrop:
@@ -184,8 +184,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: dbf1d23ab8f542859702b5813258e836, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.417
-      y: 0.717
+      x: 0.481
+      y: 0.840
       width: 0.068
       height: 0.042
     rotation: 0
@@ -198,8 +198,8 @@ MonoBehaviour:
       height: 1
     contactShadow:
       serializedVersion: 2
-      x: 0.423
-      y: 0.75
+      x: 0.487
+      y: 0.873
       width: 0.056
       height: 0.013
     tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
@@ -209,8 +209,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 87843f17f2b4460b93a703374c18fae5, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.493
-      y: 0.704
+      x: 0.621
+      y: 0.846
       width: 0.048
       height: 0.054
     rotation: 0
@@ -223,8 +223,8 @@ MonoBehaviour:
       height: 1
     contactShadow:
       serializedVersion: 2
-      x: 0.499
-      y: 0.749
+      x: 0.627
+      y: 0.891
       width: 0.036
       height: 0.013
     tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
@@ -234,8 +234,8 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 91c2d8ac57852fe46bbb80ac2aad06fd, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.213
-      y: 0.771
+      x: 0.348
+      y: 0.860
       width: 0.051
       height: 0.04
     rotation: 0

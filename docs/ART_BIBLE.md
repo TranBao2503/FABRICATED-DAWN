@@ -31,6 +31,8 @@ PAST tắt toàn bộ đèn điện. Ánh vàng chỉ xuất hiện rất cục 
 
 PRESENT vẫn có người ở. Vũng sáng của đèn bàn hoặc đèn tuýp nhỏ, phần xa chìm trong xanh lạnh. Gầm giường tầng và lối ra sâu tối. Dùng sơn sửa vá, tường nứt và vệt ẩm để gợi cảm giác căn nhà có lịch sử. Không vẽ vong, vật lạ rõ ràng hoặc vết máu.
 
+PRESENT NIGHT dùng cùng nền PRESENT, cùng đồ sinh hoạt và kiến trúc. Renderer áp dụng lớp tối Night và giữ nguồn đèn cục bộ có sẵn trong nền. PAST dùng nền riêng đã thay vật dụng, chất liệu và dấu ẩm của ký ức.
+
 ### Cách đo tối và khả năng nhìn
 
 - Quy ước gần đen của bản thử là `Y′ ≤ 32/255` với `Y′ = 0.2126 R′ + 0.7152 G′ + 0.0722 B′`, từ màu sRGB 8 bit. Tính trên toàn bộ vùng hình cảnh, loại HUD và viền màn hình. Báo riêng nền xuất và khung render Unity sau lớp PAST, lấy bản trong game làm kết quả cần duyệt. Tỷ lệ trong game phải ít nhất 55%.
@@ -83,6 +85,6 @@ Dùng `BEDROOM_1` cho cửa xanh, `BEDROOM_2` cho cửa gỗ cạnh WC. Tiền t
 | M5 | `M5_BEDROOM_1_PAST`, `M5_BEDROOM_2_PAST` | Phòng bé và phòng vợ chồng trong generator ở ngoài project Unity |
 | M7 | `M7_BEDROOM_1_PAST` | Phòng bé, cửa xanh |
 | M7 | `M7_BEDROOM_2_PAST`, `M7_BEDROOM_2_MEMORY_PAST` | Cùng cửa gỗ. Hành lang dùng chung ô tương tác và đổi đích sau đối chiếu |
-| M8 | `M8_BEDROOM_1_PAST`, `M8_BEDROOM_2_PHOTO_PAST` | Phòng bé và góc ảnh dùng nền phòng 2. Nền phòng bé M8 hiện vẫn mượn ảnh hành lang, cần sửa ở nhóm art M8 |
+| M8 | `M8_BEDROOM_1_PAST`, `M8_BEDROOM_2_PHOTO_PAST` | Phòng bé dùng lại nền M7. Góc ảnh dùng nền phòng 2 |
 
 Dữ liệu M2 và generator M6 không có scene phòng ngủ để đổi. Phòng 2 PRESENT hiện chưa có scene riêng. `M8_STUDY` dùng nền phòng khách PAST và có điểm neo riêng. Giữ ID đó đến khi xác định lớp không gian M8 của điểm neo.
