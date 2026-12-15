@@ -54,17 +54,17 @@ MonoBehaviour:
       artwork: {fileID: 21300000, guid: a3f08824dceb58d44a92e2248b5c3200, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.3433594
-        y: 0.039019644
-        width: 0.06128123
-        height: 0.08698036
+        x: 0.347
+        y: 0.048
+        width: 0.054
+        height: 0.077
       contactShadow: 1
       artworkContact:
         serializedVersion: 2
-        x: 0.342
-        y: 0.111
-        width: 0.072
-        height: 0.022
+        x: 0.343
+        y: 0.113
+        width: 0.062
+        height: 0.018
       artworkTint: {r: 0.9254902, g: 0.90588236, b: 0.84313726, a: 1}
       artworkRotation: 0
       artworkDepth: 0
@@ -73,10 +73,10 @@ MonoBehaviour:
       alternateArtwork: {fileID: 21300000, guid: 76ba028e5ddbcce43bdb531ec6ce0dac, type: 3}
       alternateArtworkBounds:
         serializedVersion: 2
-        x: 0.3433594
-        y: 0.009000003
-        width: 0.06128123
-        height: 0.117
+        x: 0.347
+        y: 0.023
+        width: 0.054
+        height: 0.103
       stickFigure: 0
       characterTag: 
       requiredClues: []
@@ -503,25 +503,25 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.487
-        y: 0.824
-        width: 0.065
-        height: 0.076
+        x: 0.493
+        y: 0.834
+        width: 0.051
+        height: 0.064
       visualClass: 
       artwork: {fileID: 21300000, guid: 355766f7c6d7f5c4787f905ce96e1e56, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.4935
-        y: 0.82812184
-        width: 0.051
-        height: 0.061878137
+        x: 0.4985
+        y: 0.84
+        width: 0.041
+        height: 0.05
       contactShadow: 1
       artworkContact:
         serializedVersion: 2
-        x: 0.494
-        y: 0.875
-        width: 0.053
-        height: 0.024
+        x: 0.4985
+        y: 0.88
+        width: 0.041
+        height: 0.018
       artworkTint: {r: 0.85882354, g: 0.85490197, b: 0.76862746, a: 1}
       artworkRotation: 0
       artworkDepth: 0
