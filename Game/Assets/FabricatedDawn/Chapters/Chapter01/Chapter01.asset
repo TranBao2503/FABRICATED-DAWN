@@ -2076,10 +2076,10 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.25
-        y: 0.35
-        width: 0.28
-        height: 0.25
+        x: 0.069
+        y: 0.202
+        width: 0.183
+        height: 0.27
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -2125,10 +2125,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.79
+        x: 0.86
         y: 0.39
-        width: 0.18
-        height: 0.18
+        width: 0.132
+        height: 0.19
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -5145,10 +5145,10 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.25
-        y: 0.35
-        width: 0.28
-        height: 0.25
+        x: 0.069
+        y: 0.202
+        width: 0.183
+        height: 0.27
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -5194,10 +5194,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.79
+        x: 0.86
         y: 0.39
-        width: 0.18
-        height: 0.18
+        width: 0.132
+        height: 0.19
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:

@@ -3,8 +3,13 @@
   "reference": "Game/Assets/FabricatedDawn/Art/RushFour/living.png",
   "files": [
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/alley-shop.png",
+      "sha256": "8b9bfefe42182d19560bc4fc5fe3b58dcbeac7879a31c4a6340a9ca573322d50",
+      "metaSha256": "b75a87913e5cf2d3e73898d6b75f32e12f7c84e885103c102e02f6804d2ec9fa"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/alley.png",
-      "sha256": "1bc5c51fa71395f13e3238d6cbf31931f289bff6616e6ea6d0e5de7484a95a52",
+      "sha256": "4ccf87a897bed60612747920b3ec0266f36cc7ac3456ae5b45af64f5e7c0db1a",
       "metaSha256": "0e99b27f95e54cb5b10b9354e434e0cdbcc465a555849dc7204d6d75973e7193"
     },
     {
@@ -114,7 +119,7 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/yard.png",
-      "sha256": "e27902bb0eb875c40d02afcd6d2c1774e1bb42a505d49cf8dc08eb1b8d7aa77e",
+      "sha256": "133a0cff0a51c7772fa4d41cfc3bc07373b56d6aa0f81e43e151dc3db4eb659c",
       "metaSha256": "5c343fad0c058a13e6632c17b30fbf3a538f3b58041ea2856d88a10029715ad4"
     }
   ]
