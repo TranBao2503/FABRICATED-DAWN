@@ -1,0 +1,13 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "The lock needs the hairpin from the tin liner. The pencil is rejected without being consumed.",
+        "The mechanical cue runs on an unmuted Unity AudioSource.",
+        "No tension, a blocked pin and oversetting each let the pin fall without spending the tool.",
+        "Continue restores seated pins from disk while the lever is released.",
+        "With sound at zero, the shear-line glint is enough to seat all four pins. Horror remains pending while the lock is open.",
+        "Solving the lock opens the existing cabinet once and leaves legacy unlocked saves unlocked.",
+        "The original folder index rejects the wrong file and yields the existing clinic record."
+    ],
+    "failed": []
+}

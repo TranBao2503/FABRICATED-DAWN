@@ -1,0 +1,17 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "Opening scene starts with the unchanged introduction",
+        "Opening → Chapter 1 preserves state and renders the existing interaction",
+        "Chapter 1 → Chapter 2 preserves inventory, clues, events and checkpoint directory",
+        "Chapter 2 → Chapter 3 preserves full story progress",
+        "Chapter 3 → Chapter 4 preserves progress and the existing travel selection rule",
+        "Existing Chapter 4 door transition retains the enclosed world",
+        "Continue from another chapter loads its correct scene and full checkpoint",
+        "Backup restore returns to Chapter 4 with its previous world and progress",
+        "New game after cross-chapter Continue resets to Opening, not an Editor preview",
+        "Opening Chapter 3 directly in the Editor previews its earned entry state",
+        "New game returns to Opening without leaking the previous chapter state"
+    ],
+    "failed": []
+}

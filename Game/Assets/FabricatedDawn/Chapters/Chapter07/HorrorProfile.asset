@@ -1,0 +1,2058 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4317407afc75e46b02114094eb36d2, type: 3}
+  m_Name: HorrorProfile
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureHorrorProfile
+  cooldownSeconds: 45
+  layers:
+  - layer: 1
+    clip: {fileID: 8300000, guid: 4aea9eabd5336e343aee77a413f3f2a4, type: 3}
+    volume: 0.18
+  - layer: 2
+    clip: {fileID: 8300000, guid: d098286d126a3b149a2e3a105110787c, type: 3}
+    volume: 0.18
+  - layer: 4
+    clip: {fileID: 8300000, guid: 5422ee0466ef63e468d19643c1435604, type: 3}
+    volume: 0.052
+  - layer: 8
+    clip: {fileID: 8300000, guid: c6af6d78fb299394f81b9c3607a88005, type: 3}
+    volume: 0.115
+  - layer: 16
+    clip: {fileID: 8300000, guid: cfec5f2b48b8ff34ebef92b03d49d19e, type: 3}
+    volume: 0.19
+  props:
+  - sceneId: M7_CARE_CORNER
+    after: horror:H7_FEVER_CHILD
+    until:
+    sprite: {fileID: 21300000, guid: ed7035dbb6f68a2419edd938821af2af, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.770933014
+      y: 0.495217853
+      width: 0.069976077
+      height: 0.108395324
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+  - sceneId: M7_STUDY
+    after: puzzle:M7_ARCHIVE_UNLOCKED
+    until: 
+    sprite: {fileID: 21300000, guid: d2a8b269d2b731e4ab2f6a8775b58c24, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.448
+      y: 0.516
+      width: 0.145
+      height: 0.062
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.452
+      y: 0.561
+      width: 0.137
+      height: 0.012
+    tint: {r: 0.6313726, g: 0.72156864, b: 0.70980394, a: 1}
+  - sceneId: M7_LIVING
+    after: 
+    until: horror:H7_RETURN_PHOTO
+    sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.424
+      y: 0.28
+      width: 0.065
+      height: 0.1
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    tint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
+  - sceneId: M7_LIVING
+    after: horror:H7_RETURN_PHOTO
+    until: 
+    sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.45
+      y: 0.442
+      width: 0.055
+      height: 0.092
+    rotation: -12
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.457
+      y: 0.52
+      width: 0.046
+      height: 0.01
+    tint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
+  - sceneId: M8_CHILD_ROOM
+    after: encounter:child-decoy
+    until: 
+    sprite: {fileID: 21300000, guid: 3663794791444012a31db6a579ee873c, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.73
+      y: 0.78
+      width: 0.12
+      height: 0.13
+    rotation: 0
+    opacity: 0.45
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+  - sceneId: M7_MEMORY
+    after: puzzle:M7_CACHE_OPEN
+    until: 
+    sprite: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.443
+      y: 0.518
+      width: 0.16
+      height: 0.05
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+  - sceneId: M8_CHILD_ROOM
+    after: 
+    until: 
+    sprite: {fileID: 21300000, guid: dbf1d23ab8f542859702b5813258e836, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.417
+      y: 0.717
+      width: 0.068
+      height: 0.042
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.423
+      y: 0.75
+      width: 0.056
+      height: 0.013
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+  - sceneId: M8_CHILD_ROOM
+    after: 
+    until: 
+    sprite: {fileID: 21300000, guid: 87843f17f2b4460b93a703374c18fae5, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.493
+      y: 0.704
+      width: 0.048
+      height: 0.054
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.499
+      y: 0.749
+      width: 0.036
+      height: 0.013
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+  - sceneId: M8_CHILD_ROOM
+    after: 
+    until: puzzle:M8_ANCHOR_CHILD
+    sprite: {fileID: 21300000, guid: 91c2d8ac57852fe46bbb80ac2aad06fd, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.213
+      y: 0.771
+      width: 0.051
+      height: 0.04
+    rotation: 0
+    opacity: 0.72
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+  - sceneId: M8_FOYER
+    after:
+    until: interaction:M8_NOISE_HALL
+    sprite: {fileID: 21300000, guid: c50e3e98987444547a79eef77e9bafb9, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.278
+      y: 0.664
+      width: 0.095
+      height: 0.142
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.295
+      y: 0.778
+      width: 0.065
+      height: 0.024
+    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+  - sceneId: M8_FOYER
+    after: interaction:M8_NOISE_HALL
+    until:
+    sprite: {fileID: 21300000, guid: c50e3e98987444547a79eef77e9bafb9, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.260
+      y: 0.676
+      width: 0.095
+      height: 0.142
+    rotation: -4
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.277
+      y: 0.79
+      width: 0.065
+      height: 0.024
+    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+  events:
+  - eventId: H7_WOOD_BOX_OPEN
+    spirit: 3
+    sceneId: M7_CARE_CORNER
+    trigger: 3
+    key: P7_1_WOOD_BOX
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 5
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 1b857655915333c49b87bfe27d911503, type: 3}
+      volume: 0.36
+      pitch: 1
+      caption: "Hai ti\u1EBFng ch\xE2n nh\u1ECF ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.2
+      sound: {fileID: 0}
+      volume: 1
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_FEVER_CHILD
+    spirit: 3
+    sceneId: M7_CARE_CORNER
+    trigger: 2
+    key: M7_FEVER_LOG
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 5
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Qu\u1EA1t v\u1EEBa t\u1EAFt. B\u1EE9c v\u1EBD tr\xEAn t\u01B0\u1EDDng c\xF3 th\xEAm m\u1ED9t n\xE9t."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 10
+      setFlag: 
+    - delay: 1.6
+      sound: {fileID: 8300000, guid: 1a86fca53d253674fae1142b18c9af3f, type: 3}
+      volume: 0.55
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng ho nh\u1ECF ngay sau l\u01B0ng."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.9
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_WRAPPER_QUIET
+    spirit: 3
+    sceneId: M7_KITCHEN
+    trigger: 2
+    key: M7_MEDICINE
+    requires: []
+    forbids: []
+    storyCue: 0
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 5
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ngo\xE0i b\u1EBFp im h\u1EB3n."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 1.45
+      sound: {fileID: 8300000, guid: bf34daf34294683478cf85f8204a5a21, type: 3}
+      volume: 0.42
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng s\xE1p c\u1ECD v\xE0o g\u1ED7."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.85
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_ARCHIVE_DRAWER
+    spirit: 2
+    sceneId: M7_STUDY
+    trigger: 3
+    key: M7_ARCHIVE_UNLOCKED
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 9fd46b65e7519fb4cb5efc64f9b55583, type: 3}
+      volume: 0.44
+      pitch: 1
+      caption: "\u0110\xE8n v\u1EEBa ch\u1EDBp. Ng\u0103n d\u01B0\u1EDBi m\u1EB7t t\u1EE7 h\xE9 ra."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.25
+      flash: 1
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 0.46
+      sound: {fileID: 8300000, guid: cb3b727ff8e7b5d4aaf11708a6fcf3ff, type: 3}
+      volume: 0.45
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng ho s\xE1t c\xE1nh t\u1EE7."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.71
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_WRONG_INFERENCE
+    spirit: 1
+    sceneId: M7_LIVING
+    trigger: 5
+    key: M7_FEVER_BOARD
+    requires: []
+    forbids:
+    - puzzle:M7_FEVER_RECONCILED
+    storyCue: 0
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 5
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: dcdddbe2e2a13214596b47fb382147e5, type: 3}
+      volume: 0.49
+      pitch: 1
+      caption: "D\xE9p l\xEA k\xE9o ngang c\u1EEDa r\u1ED3i im."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.4
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_FEVER_VERDICT
+    spirit: 1
+    sceneId: M7_LIVING
+    trigger: 6
+    key: M7_FEVER_BOARD
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng \u0111i\u1EC7n c\u0169ng t\u1EAFt r\u1ED3i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: interaction:M7_CARE_SHADOW
+    - delay: 0.55
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Que nhang g\xE3y n\u1EB1m v\u1EAFt tr\xEAn mi\u1EC7ng b\xE1t h\u01B0\u01A1ng."
+      cutaway: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+      image: {fileID: 21300000, guid: d6032ec3979b0254cb2ea597febe64ba, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.451
+        y: 0.54
+        width: 0.132
+        height: 0.165
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 1.18
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_RETURN_PHOTO
+    spirit: 1
+    sceneId: M7_LIVING
+    trigger: 1
+    key: M7_LIVING
+    requires:
+    - puzzle:M7_FEVER_RECONCILED
+    forbids: []
+    storyCue: 0
+    blocksInput: 1
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}
+      volume: 0.36
+      pitch: 1
+      caption: "Ti\u1EBFng ru v\u1ECDng ra t\u1EEB ph\xEDa khung k\xEDnh."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.45
+        y: 0.29
+        width: 0.035
+        height: 0.102
+      withdraw: 0
+      light: 0.18
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 0.98
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_TAPE_CROSSTALK
+    spirit: 4
+    sceneId: M7_LIVING
+    trigger: 4
+    key: M7_TAPE_TRANSCRIPT
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: a639ea8b2b330aa409031a8e380702fa, type: 3}
+      volume: 0.62
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng ru chen v\xE0o ti\u1EBFng r\xE8."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: interaction:M7_CHAIR_SHADOW
+    - delay: 3.7
+      sound: {fileID: 8300000, guid: 97165d534f633e444a72719e287d7817, type: 3}
+      volume: 0.55
+      pitch: 1
+      caption: "B\u0103ng t\u1EAFt r\u1ED3i. Sau l\u01B0ng v\u1EABn c\xF3 ti\u1EBFng k\xE9o gh\u1EBF."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 1.02
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_LETTER_WARP
+    spirit: 2
+    sceneId: M7_STUDY
+    trigger: 2
+    key: M7_LETTER
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: e40cffa95a954694ca95865ebbd95e06, type: 3}
+      volume: 0.48
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC ngo\xE0i c\u1EEDa. B\xF3ng \xE1o vest v\u1EEBa l\xF9i khu\u1EA5t."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.905
+        y: 0.25
+        width: 0.075
+        height: 0.495
+      depthWindow:
+        serializedVersion: 2
+        x: 0.883
+        y: 0.155
+        width: 0.092
+        height: 0.614
+      withdraw: 1
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 0.89
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_WALL_FOLDS
+    spirit: 2
+    sceneId: M7_STUDY
+    trigger: 7
+    key: M7_STUDY_EXIT
+    requires:
+    - horror:H7_WRONG_DOOR_USED
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: cb3b727ff8e7b5d4aaf11708a6fcf3ff, type: 3}
+      volume: 0.36
+      pitch: 1
+      caption: "\u01A0, l\u1EA1i c\xE1i t\u1EE7 n\xE0y. M\xECnh v\u1EEBa \u0111i qua m\xE0."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.19
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.64
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_TIMELINE_MEMORY
+    spirit: 5
+    sceneId: M7_MEMORY
+    trigger: 3
+    key: M7_THREE_DEATHS
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "M\xE9 b\xE0n v\u1EEBa nh\xF2e \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.19
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 0.32
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "C\xE1i gh\u1EBF d\u1EF1ng b\xEAn b\xE0n\u2026 B\xE0 l\u1EA1i k\u1EC3 n\xF3 \u0111\u1ED5 s\xE1t c\u1EEDa."
+      cutaway: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.92
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_KNIFE_RECOIL
+    spirit: 4
+    sceneId: M7_MEMORY
+    trigger: 7
+    key: M7_KNIFE
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 7
+    finishFlag: interaction:M7_FATHER
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 164bc40bcbd6101409189ff8fc4fbd08, type: 3}
+      volume: 0.4
+      pitch: 1
+      caption: "Ti\u1EBFng ru \u1EDF s\xE1t c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 0.68
+      sound: {fileID: 8300000, guid: 2de36ae5d59214e4d8f9e3cf57bcc168, type: 3}
+      volume: 0.58
+      pitch: 1
+      caption: "Ti\u1EBFng ru t\u1EAFt gi\u1EEFa c\xE2u. B\xF3ng b\xEAn c\u1EEDa l\xF9i l\u1EA1i."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.908
+        y: 0.247
+        width: 0.078
+        height: 0.507
+      depthWindow:
+        serializedVersion: 2
+        x: 0.881
+        y: 0.15
+        width: 0.098
+        height: 0.617
+      withdraw: 1
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.98
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_DAO_LESSON
+    spirit: 2
+    sceneId: M7_MEMORY
+    trigger: 3
+    key: M7_KNIFE_LEARNED
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 2de36ae5d59214e4d8f9e3cf57bcc168, type: 3}
+      volume: 0.43
+      pitch: 1
+      caption: "B\xF3ng v\u1EEBa r\u1EDDi kh\u1ECFi m\xE9p c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.65
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_WIFE_MEMORY
+    spirit: 1
+    sceneId: M7_MEMORY
+    trigger: 4
+    key: M7_KNIFE_LINK
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: dcdddbe2e2a13214596b47fb382147e5, type: 3}
+      volume: 0.37
+      pitch: 1
+      caption: "C\xF3 b\xF3ng tr\xEAn t\u01B0\u1EDDng. Ti\u1EBFng d\xE9p d\u1EEBng khi \u0111\xE8n l\u1ECBm."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.58
+        y: 0.24
+        width: 0.12
+        height: 0.5
+      withdraw: 0
+      light: 0.34
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 0.94
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ph\xF2ng t\u1ED1i h\u1EB3n."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.37
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.57
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_THRESHOLD
+    spirit: 1
+    sceneId: M7_CHASE
+    trigger: 0
+    key: M7_CHASE
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 7
+    finishFlag: interaction:M7_MOTHER
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}
+      volume: 0.52
+      pitch: 1
+      caption: "Ti\u1EBFng ru g\u1EA7n d\u1EA7n sau c\u1EEDa n\xE2u."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.27
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 1.36
+      sound: {fileID: 8300000, guid: dcdddbe2e2a13214596b47fb382147e5, type: 3}
+      volume: 0.6
+      pitch: 1
+      caption: "D\xE9p k\xE9o s\xE1t c\u1EEDa r\u1ED3i d\u1EEBng. \u0110\xE8n t\u1ED1i \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.23
+      sound: {fileID: 8300000, guid: 164bc40bcbd6101409189ff8fc4fbd08, type: 3}
+      volume: 0.41
+      pitch: 1
+      caption: "B\xE0 \u1EA5y \u0111\u1EE9ng ngay c\u1EEDa n\xE2u."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.41
+        y: 0.137
+        width: 0.173
+        height: 0.64
+      withdraw: 0
+      light: 0.22
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.8
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H7_THRESHOLD_DAO
+    spirit: 1
+    sceneId: M7_CHASE
+    trigger: 7
+    key: M7_HOLD_MOTHER
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 8fee750aba4944140bf8d4d4c1718e30, type: 3}
+      volume: 0.52
+      pitch: 1
+      caption: "Ti\u1EBFng ru ngh\u1EB9n l\u1EA1i. C\u1EEDa v\u1EEBa tr\u1ED1ng."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.7
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_LOOP_HUSBAND
+    spirit: 2
+    sceneId: M8_LOOP_B
+    trigger: 0
+    key: M8_LOOP_B
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 1
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: interaction:M8_HUSBAND
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: e40cffa95a954694ca95865ebbd95e06, type: 3}
+      volume: 0.52
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC. B\xF3ng \xE1o vest l\xF9i qua m\xE9p c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.468
+        y: 0.252
+        width: 0.08
+        height: 0.485
+      depthWindow:
+        serializedVersion: 2
+        x: 0.441
+        y: 0.17
+        width: 0.112
+        height: 0.562
+      withdraw: 1
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.85
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_UNMASK_HUSBAND
+    spirit: 2
+    sceneId: M8_LOOP_B
+    trigger: 3
+    key: M8_LOOP_CLEARED
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 2de36ae5d59214e4d8f9e3cf57bcc168, type: 3}
+      volume: 0.55
+      pitch: 1
+      caption: "B\xF3ng v\u1EEBa l\xF9i. C\xE1nh c\u1EEDa \u1EDF ngay \u0111\xE2y."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.88
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_CALL_AT_FOYER
+    spirit: 1
+    sceneId: M8_FOYER
+    trigger: 0
+    key: M8_FOYER
+    requires: []
+    forbids: []
+    storyCue: 0
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: fdc8ccd81f5f4c541a3ffd0783452798, type: 3}
+      volume: 0.43
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng g\u1ECDi ph\xEDa c\u1EEDa. H\xECnh nh\u01B0 c\xF3 b\xF3ng sau k\xEDnh."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.558
+        y: 0.265
+        width: 0.083
+        height: 0.399
+      depthWindow:
+        serializedVersion: 2
+        x: 0.535
+        y: 0.245
+        width: 0.109
+        height: 0.411
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.98
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_WARNING_FOYER
+    spirit: 1
+    sceneId: M8_FOYER
+    trigger: 8
+    key: Warning
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 8
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng ru b\xEAn ngo\xE0i c\u1EEDa. \u0110\xE8n \u0111ang t\u1ED1i \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.12
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 1.4
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p d\u1EEBng ngay ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.24
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.33
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_WARNING_PHOTO_ROOM
+    spirit: 1
+    sceneId: M8_PHOTO_ROOM
+    trigger: 8
+    key: Warning
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 8
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng ru b\xEAn ngo\xE0i c\u1EEDa. \u0110\xE8n \u0111ang t\u1ED1i \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.12
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 1.4
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p d\u1EEBng ngay ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.24
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.33
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_WARNING_CHILD_ROOM
+    spirit: 1
+    sceneId: M8_CHILD_ROOM
+    trigger: 8
+    key: Warning
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 8
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng ru b\xEAn ngo\xE0i c\u1EEDa. \u0110\xE8n \u0111ang t\u1ED1i \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.12
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 1.4
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p d\u1EEBng ngay ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.24
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.33
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_WARNING_STUDY
+    spirit: 1
+    sceneId: M8_STUDY
+    trigger: 8
+    key: Warning
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 8
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng ru b\xEAn ngo\xE0i c\u1EEDa. \u0110\xE8n \u0111ang t\u1ED1i \u0111i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.12
+      flash: 0
+      changeAmbience: 1
+      ambience: 8
+      setFlag: 
+    - delay: 1.4
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p d\u1EEBng ngay ngo\xE0i c\u1EEDa."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0.24
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 2.33
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_PHOTO_PURSUIT
+    spirit: 1
+    sceneId: M8_PHOTO_ROOM
+    trigger: 8
+    key: Pursue
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 1
+    dread: 9
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 164bc40bcbd6101409189ff8fc4fbd08, type: 3}
+      volume: 0.82
+      pitch: 1
+      caption: "Ti\u1EBFng ru s\xE1t b\xEAn. B\xE0 \u1EA5y th\u1EA5y m\xECnh r\u1ED3i."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.837
+        y: 0.185
+        width: 0.143
+        height: 0.546
+      withdraw: 0
+      light: 0.26
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.49
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_DAO_RESPITE
+    spirit: 1
+    sceneId: M8_*
+    trigger: 8
+    key: Dao
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 8fee750aba4944140bf8d4d4c1718e30, type: 3}
+      volume: 0.61
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p ng\u1EEBng. B\xE0 kh\u1EF1ng l\u1EA1i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 0.89
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_CHILD_DECOY
+    spirit: 3
+    sceneId: M8_CHILD_ROOM
+    trigger: 8
+    key: ChildHelp
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: 1b857655915333c49b87bfe27d911503, type: 3}
+      volume: 0.56
+      pitch: 1
+      caption: "Ti\u1EBFng ch\xE2n tr\u1EA7n ch\u1EA1y sang b\xEAn. B\xF3ng quay theo."
+      cutaway: {fileID: 0}
+      image: {fileID: 21300000, guid: 3663794791444012a31db6a579ee873c, type: 3}
+      bounds:
+        serializedVersion: 2
+        x: 0.68
+        y: 0.72
+        width: 0.19
+        height: 0.17
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.78
+      sound: {fileID: 8300000, guid: da8b7b89fc6fd894b916c295f796010c, type: 3}
+      volume: 0.38
+      pitch: 1
+      caption: "C\xF3 ti\u1EBFng g\u1ECDi m\u1EB9 t\u1EEB ph\xF2ng b\xEAn."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.97
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_CHARM_USED
+    spirit: 0
+    sceneId: M8_*
+    trigger: 8
+    key: Protection
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 0
+    jumpScare: 0
+    dread: 7
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 8300000, guid: c96b4525e14679a4084389a3e0d778b5, type: 3}
+      volume: 0.51
+      pitch: 1
+      caption: "V\u1EADt h\u1ED9 th\xE2n \u0111\xE3 ngu\u1ED9i. N\xF3 v\u1EEBa c\u1EE9u Nam."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+    - delay: 0.84
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  - eventId: H8_FACING
+    spirit: 1
+    sceneId: M8_RELEASE
+    trigger: 0
+    key: M8_RELEASE
+    requires: []
+    forbids: []
+    storyCue: 1
+    blocksInput: 0
+    checkpointAfter: 1
+    jumpScare: 0
+    dread: 6
+    finishFlag: 
+    steps:
+    - delay: 0
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: "Ti\u1EBFng d\xE9p im r\u1ED3i."
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 1
+      ambience: 0
+      setFlag: 
+    - delay: 0.85
+      sound: {fileID: 0}
+      volume: 0.6
+      pitch: 1
+      caption: 
+      cutaway: {fileID: 0}
+      image: {fileID: 0}
+      bounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      withdraw: 0
+      light: 0
+      flash: 0
+      changeAmbience: 0
+      ambience: 0
+      setFlag: 
+  quietRoom: M8_RELEASE
+  detour:
+    travelId: M7_STUDY_EXIT
+    when: horror:H7_LETTER_WARP
+    redirectedTo: M7_STUDY
+    spentFlag: horror:H7_WRONG_DOOR_USED
+    response: "\u01A0, v\u1EABn c\xE1i t\u1EE7 n\xE0y. C\u1EEDa ngay b\xEAn c\u1EA1nh v\u1EABn h\xE9."
+  journalFlag: horror:H7_JOURNAL_HAND
+  journalAfter: horror:H7_FEVER_CHILD
+  journalLine: "\u0110\u1EEBng g\u1EADp trang."
+  marginalClues:
+  - M1_MIRROR_CLUE
+  - M1_DOG_CLUE
+  - M2_COUNT_CLUE
+  - M2_EXTRA_CLUE

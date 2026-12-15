@@ -221,6 +221,14 @@ Lỗi vừa sửa: ảnh cất đồ trước đây tự sinh cả tủ đầy q
 - Ảnh gia đình chỉ ở không gian ma M4, **treo trên tường**, các khuôn mặt bị bôi đen. Asset `family-photo-obscured.png`. Nội dung inspect đúng: `1 bức ảnh gia đình (?) nhưng tất cả các thành viên đều bị bôi đen mặt nhìn không rõ`.
 - Thỏ bông ở phòng ma đã thu nhỏ, đặt trên mặt tủ thấp; không to bằng tủ, không lơ lửng.
 - Hành lang hiện tại có `hall.png`, `hall-reverse.png`; không gian ma có `hall-past.png`, `hall-reverse-past.png`. `hidden-room.png` đã bỏ cửa sổ/lối hành lang không đúng sơ đồ.
+- Sơ đồ nhà chuẩn (không đổi ở M1–4): upstairs gồm 2 phòng ngủ + phòng thờ + WC; phòng ngủ cạnh WC **khóa ở hiện tại**, chính là phòng kín của M4 (`hidden-room.png`: giường phụ + bàn + tủ thấp). M7 phải khớp sơ đồ này:
+  - `M7_CARE_CORNER` (góc chăm bé = phòng của bé thời quá khứ) dùng `bedroom.png`; hộp gỗ đặt **trên nóc tủ quần áo**, sổ và bút chì trên bàn; cửa ra là cửa xanh.
+  - `M7_STUDY` (phòng có bàn giấy = phòng ngủ thứ hai) dùng `hidden-room.png`; ổ khóa tủ giấy nằm ở **tủ thấp**, giấy/băng/thư trên bàn nhỏ; cửa ra bên phải. Không còn `changedPastBackground` (không có ảnh tủ thấp mở; trạng thái mở thể hiện bằng hotspot index/ngăn hé).
+  - `M7_MEMORY` vẫn `hidden-room.png` — cùng phòng vừa đổi sau `M7_COMPLICITY_RECONCILED`, không phải phòng thứ ba.
+  - `M7_LANDING` nhìn chính = `hall-past.png` (cửa nâu giữa = phòng bàn giấy, cửa kem kính mờ = WC, cầu thang phải); `reverseBackground` = `hall-reverse-past.png` (cửa xanh mở = góc chăm bé, cửa nâu dán giấy đỏ = phòng thờ). Hotspot cửa góc chăm bé/phòng ký ức nằm ở góc đảo (`reverseView: 1`); tour phải bấm `fd-turn-view` trước khi vào hai cửa đó.
+  - Hotspot và prop bóng ma của M7 đã khớp lại theo furniture của nền mới; đừng dời nền mà không dời bounds/artworkBounds/alternateArtworkBounds và prop trong `HorrorProfile.asset`.
+- Hộp gỗ: khi tấm khóa đồng từ chối, message phải nêu đúng điều kiện thiếu (xem mũi tên đáy hộp / ghi mảnh giấy vào sổ / xoay về mặt trước) — không dùng câu chung chung gây kẹt truyện.
+- Lock pick: đáy chốt khi seated phải nằm **đúng vạch shear** (`seam: 0.515`, RestTop = seam + seat*liftRange − pinHeight); lane chốt theo tâm buồng trong cutaway: 0.27 / 0.4225 / 0.575 / 0.7275; pivot cán đồng 0.924/0.844. Palette modal theo shade Past (xanh trầm), không brass chói.
 
 Prompt và lịch sử sửa art: `plan-layout-prompts.json`, `upstairs-ghost-art.provenance.json`, `family-photo-obscured.provenance.json`, `m1-pacing.provenance.json`, `book-desk-guidance.provenance.json`, `cabinet-lock-switch.provenance.json`, `unpack-visible-states.provenance.json`, `clothes-count-match.provenance.json`.
 
@@ -328,3 +336,26 @@ Lớp sáng chung ở lượt trước chưa xử lý sắc vàng/cam trong PNG 
 ## Mốc Git ngày 06/12/2026
 
 Bản bàn giao này đi kèm commit **Sửa 1 tỷ bug**, gồm tổ chức thư mục Game/tools/references/archive, tách Opening và Chapter 1–4, sửa lỗi gameplay/hình và hiệu chỉnh ánh sáng/màu phòng ngủ. Các ghi chú “chưa commit/push” trong báo cáo từng lượt phía trên mô tả thời điểm kiểm tra của lượt đó; xem git log/status để xác định trạng thái hiện tại. Mốc hash ngày 05/12 trong bảng đầu là mốc lịch sử trước các thay đổi này.
+
+## Màn 7–8 trên nhánh man7-8
+
+Unity 6000.6.6f1 mở project từ `Game/`. Bản thử Màn 7–8 chạy trong Editor, qua đường dẫn checkpoint riêng. Campaign đưa vào build gồm Mở đầu và Màn 1–4. Các báo cáo ở mốc bàn giao `292b709` ghi 0 lỗi trong các bộ sau.
+
+| Bộ kiểm tra | Đạt | Báo cáo |
+| --- | --- | --- |
+| Hộp gỗ P7.1 | 7/7 | [WoodBox Play](../Game/Assets/FabricatedDawn/Reports/wood-box-play-checks.json) |
+| Màn 7 riêng | 17/17 | [Chapter07 Play](../Game/Assets/FabricatedDawn/Reports/chapter07-play-checks.json) |
+| Màn 8 riêng | 12/12 | [Chapter08 Play](../Game/Assets/FabricatedDawn/Reports/chapter08-play-checks.json) |
+| Quy tắc kinh dị | 31/31 | [Horror rules](../Game/Assets/FabricatedDawn/Reports/horror-rules.json) |
+| Màn 7 → Màn 8 → Good Ending | 29/29 | [Integration Play](../Game/Assets/FabricatedDawn/Reports/chapter07-08-integration.json) |
+
+Chạy một Unity batchmode tại một thời điểm. Đọc dòng `UNITY_EXIT=` của từng lượt. Tour Play dùng `UseVerificationCheckpointDirectory` để cách ly khỏi save người chơi. Mục tiêu thời lượng lần chơi đầu và chất lượng nghe trên thiết bị người chơi cần kiểm riêng.
+
+### Các bẫy khi sửa Màn 7–8
+
+1. `SceneArtVerification` băm byte thô. `.gitattributes` giữ nguyên byte của đúng 19 meta trong `ART_LOCK.json` bằng `-text`. Nếu báo sai hash, kiểm CRLF và GUID trước khi sửa khóa art.
+2. `storyCue: 1` cho phép cue bắt buộc chạy qua cooldown. `AdventureHorror.Commit` vẫn cập nhật `lastExplorationHorror` cho mọi trigger ngoài Encounter. Giữ quy ước này để Retry Màn 8 còn khớp checkpoint đã lưu.
+3. Với `checkpointAfter: 0`, cờ cue nằm trong bộ nhớ đến lần lưu kế tiếp. Khi kiểm Retry, lấy mốc so sánh từ checkpoint thực tế.
+4. Đặt một bước chờ cuối có `delay > 0` sau caption. Nếu các bước chạy hết trong cùng frame, `FinishHorror` dọn caption ngay. `H7_WOOD_BOX_OPEN` có khoảng thở 2,2 giây.
+
+Selector USS của màn dùng tiền tố `.fd-rush`. Viết giá trị scale dạng `0.69`.
