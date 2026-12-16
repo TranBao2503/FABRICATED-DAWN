@@ -2,6 +2,17 @@
 
 Game kinh dị giải đố point-and-click, bối cảnh Hà Nội năm 2004. Mở duy nhất project **Game/** bằng Unity **6000.6.6f1**.
 
+## Full Game Integration
+
+Nhánh `fullgame/integration-review` tập hợp code và bộ art unified của Màn 1–8 trong một project Unity. Luồng chính đi từ **Main Menu → Opening → Màn 1–8 → Good Ending** và giữ inventory, manh mối, lựa chọn cùng checkpoint khi chuyển màn.
+
+- **Chơi toàn tuyến.** Mở `Game/` bằng Unity **6000.6.6f1**, rồi mở `Assets/FabricatedDawn/Chapters/Opening/Opening.unity` và chọn **Play → Bắt đầu**.
+- **Test riêng từng màn.** Chọn **Tools → Fabricated Dawn → Game → Mở Chapter 1–8**. Mỗi màn dùng checkpoint Editor riêng.
+- **Kết quả kiểm thử tích hợp.** Tour toàn tuyến đạt **33/33** đến Good Ending. Kiểm tra mở riêng từng chapter và chuyển scene đạt **19/19**. Kiểm tra art đạt **4/4**. Quầng sáng mới của ba vong chưa được kiểm lại trong Play Mode.
+- **Ưu tiên tiếp theo.** Tái hiện điểm kẹt M1–4 và lỗi lặp phòng thờ M6, chuẩn hóa đường đi giữa các tầng, rà công dụng vật phẩm, và tách chứng cứ M5 khỏi chuỗi điều tra M7. Xem [feedback QA chi tiết Màn 1–6](docs/FEEDBACK_CHAPTER01_06.md).
+
+Dùng nhánh này làm mốc chung để team tiếp tục chỉnh và kiểm thử. Nhánh chưa merge vào `main`.
+
 ## Chơi và mở từng chapter
 
 - Chơi nối tiếp từ **Assets/FabricatedDawn/Chapters/Opening/Opening.unity**. Bấm **Play → Bắt đầu**. Main Menu nằm trong scene Opening. **Tiếp tục** nạp checkpoint campaign và đưa người chơi về đúng chapter.
