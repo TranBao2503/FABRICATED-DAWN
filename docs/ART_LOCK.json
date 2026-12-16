@@ -3,33 +3,43 @@
   "reference": "Game/Assets/FabricatedDawn/Art/RushFour/living.png",
   "files": [
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/alley-shop.png",
+      "sha256": "8b9bfefe42182d19560bc4fc5fe3b58dcbeac7879a31c4a6340a9ca573322d50",
+      "metaSha256": "b75a87913e5cf2d3e73898d6b75f32e12f7c84e885103c102e02f6804d2ec9fa"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/alley.png",
-      "sha256": "1bc5c51fa71395f13e3238d6cbf31931f289bff6616e6ea6d0e5de7484a95a52",
+      "sha256": "4ccf87a897bed60612747920b3ec0266f36cc7ac3456ae5b45af64f5e7c0db1a",
       "metaSha256": "0e99b27f95e54cb5b10b9354e434e0cdbcc465a555849dc7204d6d75973e7193"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bathroom.png",
-      "sha256": "b9b7c9d94d59fda125901379b9b403411b700840494ec2447a8b6cd4e9a1394b",
+      "sha256": "c4094fc23f4b37f6a9e6265fc963b41d14586422f40bc8a2c00c1f3759303354",
       "metaSha256": "19d6774d54166a971685d5e51c2cae37a91ff2823bafc667a2f784400382f327"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/bathroom-past.png",
+      "sha256": "37914b9d38875e2ff62333e566609ef8c7f403c5e21e647957bc84c137633c85",
+      "metaSha256": "0472a03ec9e2c6aae7e29e50e39cffa326f5742e01cd5dfa24f66c39f97af69f"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-clothes-stored.png",
-      "sha256": "e1f860265c825c4e900816ce2ed98ee96d6e05b37322c2e21802b3a0061525f3",
+      "sha256": "0c797a819ad64b312a5e21b73d8881668c4b844e3e2d16216047d090a999f271",
       "metaSha256": "2a6de711f73bf3a905c3458199140a370f17b438e9bfa5a07db94e1c1cbe063f"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-open.png",
-      "sha256": "6c4c501b8e8e784af4683d118927c01dc138b778bcd602bf6edb46b78fc17a88",
+      "sha256": "fd98d001aa5075a65773d90160afaa0049bcaa23d13fd76c18ea2a40353565d0",
       "metaSha256": "05297040bd188835632c89f7fd841c3f58f7831cbf879266fea7c98712339e40"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom-tidy.png",
-      "sha256": "8c1c77f476ee1a6bf0b08d291937029f877804d5c34c6cdeba0069e4970b82fe",
+      "sha256": "ac28fdaa06d3f20d97d02bb6aaef46cae40a4b9632a3661ec6c4ce0774656890",
       "metaSha256": "3d1d32b8ed3ebec48817d1b03b6827b48a3e6fef481dd98b7af61925b18f2193"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/bedroom.png",
-      "sha256": "39ec9662a83b7bb3aebbc6fb9afc319c8bf07b471c727f10788a6adf2a8992b9",
+      "sha256": "cfbd71a465d988ec5fe2bac6f5fa9bfefaea7620789b6f422e316093edd7af8d",
       "metaSha256": "0f66e4b4cb9236d3ad6f553bcd6bb0dd5557557148342c0275dd0bc2835a10e2"
     },
     {
@@ -39,62 +49,77 @@
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hall-past.png",
-      "sha256": "7f214e0ed2ddda00d7524f6474e6b6f9e5b2507680011c3aeb54e40bf0767155",
+      "sha256": "d08f9fdfe5cdf18942363bd76b862cea4a205696fd830857615dc0138944b7fa",
       "metaSha256": "cc9c005944aa519c8164fdc6056c1de475482cc6d4f625d6b47e9dfa13dd89ff"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hall-reverse-past.png",
-      "sha256": "1916259653ba76f981f7a24d1c9e6e80c8089a457b59dc299b6c2c08414ae8fe",
+      "sha256": "800743414666a2cf160372cbe634fbb358150b8f2c12cd52ca74f7c071799b85",
       "metaSha256": "42ece85299dc24569749d79f6f4e386720cfc7961e727f458792a1e63da759d2"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hall-reverse.png",
-      "sha256": "596570bd39b0befbe40622a873d042d68d57d7f80cd1ba6e6e037b28425a2f96",
+      "sha256": "440b06e3023cb0fa4fdb875c711a04ba04859f5b490c1eb7f683a248a956ab02",
       "metaSha256": "65d41f3b68c03e75c2f88d63b70227c3789876cfddebd7c3bf8e77afe5a8255b"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hall.png",
-      "sha256": "80ed67dacac36347296a508a2f2868008c1b3adc19f2b1928b972cc44ed1ee8c",
+      "sha256": "85f744b05402e0d1421d56e44cdcb4a47b210120aafaa33ff53c4c2dcdc9f1be",
       "metaSha256": "75bae23ea4a4e5bf4132943459c12c2e6571b58d3091370014135b286e1f534d"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/hidden-room-present.png",
+      "sha256": "20fbcd526a121c6dcdd64e79d0c5194606f6cdb91ca324eb3e36db1f8d1b40d2",
+      "metaSha256": "69bdc4237a81c291186771f3b75bf83db6142e66b85b0623a7c721713cb861d6"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/hidden-room.png",
-      "sha256": "95d5999f3a2b601ce7a57bb013da1e52f63cb4bf578c0ee4ef19245036a93fcb",
+      "sha256": "8add6191e64892b26de5fdff35d58dc908fd927b056fe56ef8b102b0e480f87e",
       "metaSha256": "6cb357d27abcbdf8997bc4c84a4c787541f140a4ab8fb57cc3735b120132650d"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-locked.png",
-      "sha256": "79668ac82879a7df8ce308d4a86bd62383121a44d67ff5c832f888f51d071c7d",
+      "sha256": "446de0e9392a8f1bef2a64c32b3a0d118a68c88ddac92c554ce32b0a94e18638",
       "metaSha256": "1b9b8dfb1e72aa60f8da2bddb98b275ea4b10050f58d243a97d27e9d9727104a"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-side-unlocked.png",
-      "sha256": "0d341706a2f127c87adaa64b945a31e7473a05f8ca9adb4a7d1ba22306216105",
+      "sha256": "457be708d05005565f5b2c171d28cb9b32b9477c9452edc723d70d93db2f8f20",
       "metaSha256": "d35da8e752fc03ff79ca9162b8de6f2a2d9505b7d17cd8f9a42019b7d153940e"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen-past.png",
+      "sha256": "412b7d559a2fa82029c2828826eac9c49d8bbd33947224eb0d09f0cc21aab3f4",
+      "metaSha256": "ce96c498e187264bb1e323dcee984ba226e578a18c376e097590d48552d86e7d"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/kitchen.png",
-      "sha256": "c210d567ac90315a0b7e59825a3ee077c6505596333780535f94d0579970eedf",
+      "sha256": "33cca5fdf9258c4551134cd4f37be34c630ddfff6d475c18725112186a9e86d1",
       "metaSha256": "d5d7a8e1981b663d2ed766a21e2c57f778d8dd9e16a902a40f5c8d4ee206a21b"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/living-past.png",
-      "sha256": "67cd23239b7a0de77ace36345dd04bc03a4e7351054a7e2d2f742dcbccaf674c",
+      "sha256": "1cc92373e9ed04a5dfcebe4aedd2d18b8a0a0ae96a9110882e67bf7feaa6f89b",
       "metaSha256": "394b197e2300b4f2e4dd81bbfefeee98d04ebda2d18491231636a41e3d44859e"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/living.png",
-      "sha256": "49367cc1f5a6fdd076cca514563043700d67eec1f77c01108653f726e82234c8",
+      "sha256": "a59903c68e4aecc6aa12c0ba7eebe2c7eabbae9e5ae94d494c301ac5b4e7bb34",
       "metaSha256": "bdd38eb77d250174f484334594b526d3a1f8fd431ca9df4720f2d91a17c9d79a"
     },
     {
+      "path": "Game/Assets/FabricatedDawn/Art/RushFour/shrine-past.png",
+      "sha256": "77c16e0afe1dd642170f80cad3132b71fa85f2d1e0b8962aa4eee9a73564fb75",
+      "metaSha256": "bfc869ca15cd33034c58a9f9029a3586cf38c0c793c8faec21353f828fff4074"
+    },
+    {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/shrine.png",
-      "sha256": "c01d57ddfdd551f2e9a96b82d286a60efe58f159aa675de1a05cc4a51b565f7c",
+      "sha256": "b931d4b2513f58527a504e04387967fd838f488aa80b9391ae05374d79dadf83",
       "metaSha256": "b39049058b44f45c612daa693684a8a233a5fc5bf00334e3f03e779fad5caf2d"
     },
     {
       "path": "Game/Assets/FabricatedDawn/Art/RushFour/yard.png",
-      "sha256": "e27902bb0eb875c40d02afcd6d2c1774e1bb42a505d49cf8dc08eb1b8d7aa77e",
+      "sha256": "133a0cff0a51c7772fa4d41cfc3bc07373b56d6aa0f81e43e151dc3db4eb659c",
       "metaSha256": "5c343fad0c058a13e6632c17b30fbf3a538f3b58041ea2856d88a10029715ad4"
     }
   ]

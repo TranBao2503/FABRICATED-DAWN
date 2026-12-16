@@ -18,6 +18,7 @@ namespace FabricatedDawn.CaseFile
         private HorrorEvent playingHorror;
         private float horrorDelay, flashTime;
         private int horrorStepIndex;
+        private GhostPresentation horrorGhostPresentation, encounterGhostPresentation;
 #if UNITY_EDITOR
         private System.Collections.Generic.Dictionary<string, float> isolatedHorrorSettings;
 #endif
@@ -168,6 +169,18 @@ namespace FabricatedDawn.CaseFile
             horrorImage.name = "fd-horror-figure";
             horrorImage.AddToClassList("fd-horror-figure");
             (horrorImageWindow ?? horrorStage).Add(horrorImage);
+            horrorGhostPresentation?.Dispose();
+            horrorGhostPresentation = step.image.name.StartsWith("uncanny-", StringComparison.Ordinal)
+                ? GhostPresentation.Attach(
+                    horrorImage,
+                    horrorImageWindow ?? horrorStage,
+                    step.image,
+                    new GhostPresentationOptions
+                    {
+                        reducedMotion = ReducedHorror,
+                        onDismissed = () => horrorImage = null
+                    })
+                : null;
             if (step.withdraw && !ReducedHorror)
             {
                 var figure = horrorImage;
@@ -189,6 +202,10 @@ namespace FabricatedDawn.CaseFile
         private void ClearHorrorPresentation(bool stopSound = true)
         {
             if (stopSound && horrorCue != null) horrorCue.Stop();
+            horrorGhostPresentation?.Dispose();
+            horrorGhostPresentation = null;
+            encounterGhostPresentation?.Dispose();
+            encounterGhostPresentation = null;
             horrorImage?.RemoveFromHierarchy();
             horrorImageWindow?.RemoveFromHierarchy();
             horrorLight?.RemoveFromHierarchy();

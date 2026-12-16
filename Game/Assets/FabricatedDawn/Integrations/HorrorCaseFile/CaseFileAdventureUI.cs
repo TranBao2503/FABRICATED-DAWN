@@ -213,7 +213,7 @@ namespace FabricatedDawn.CaseFile
             }
             Hide("vitals"); Hide("ammo"); Hide("torch"); Hide("crosshair"); Hide("notifications");
             Hide("hints"); Hide("gear"); Hide("vignette");
-            if (session.CurrentRoom.id == "M7_CARE_CORNER") screen.AddToClassList("fd-care-room");
+            if (session.CurrentRoom.id == "M7_BEDROOM_1_PAST") screen.AddToClassList("fd-care-room");
             SetClass("s07-objective__kicker", session.CurrentRoom.title.ToUpperInvariant());
             Set("objective-title", ObjectiveForView());
             var stage = screen.Q<VisualElement>("gameplay-view");
@@ -382,14 +382,14 @@ namespace FabricatedDawn.CaseFile
         {
             if (!content.contentId.StartsWith("fabricated-dawn-rush-four") || session.CurrentRoom.chapter != 1)
                 return session.Objective;
-            var id = session.CurrentRoom.id;
+            var id = AdventureDefinition.AuthoringRoomId(session.CurrentRoom.id);
             var done = session.Story.State.solvedPuzzles;
             if (id == "M1_READY")
                 return session.Story.State.completedEvents.Contains("dialogue:M1_END_TALK")
                     ? "Đã nghe xong. Chọn Chơi Vỗ Vai Ma để bắt đầu."
                     : "Nghe các bạn nhắc lại những chuyện lạ trước khi chơi.";
             if (id.StartsWith("M1_DAY_")) {
-                if (id == "M1_DAY_BEDROOM" && !done.Contains("M1_DAY_UNPACK")) {
+                if (id == "M1_DAY_BEDROOM_1" && !done.Contains("M1_DAY_UNPACK")) {
                     if (!done.Contains("M1_CABINET")) return session.Objective;
                     return !done.Contains("M1_DAY_CLOTHES")
                         ? "Bấm chồng quần áo trên giường để cất vào tủ."
@@ -406,7 +406,7 @@ namespace FabricatedDawn.CaseFile
                     if (id == "M1_DAY_HALL") return reverseView ? "Chọn Quay người để nhìn về cửa WC." : "Vào cửa WC màu kem bên phải.";
                 } else if (!done.Contains("M1_ROUTE") && id == "M1_DAY_HALL")
                     return reverseView ? "Vào cửa phòng thờ màu nâu bên trái, xem ký hiệu trên bàn thờ." : "Chọn Quay người để nhìn về phòng thờ.";
-                if (id == "M1_DAY_BEDROOM" && done.Contains("M1_ROUTE")) return "Chọn Xong việc, nghỉ ngơi để kết thúc buổi sinh hoạt.";
+                if (id == "M1_DAY_BEDROOM_1" && done.Contains("M1_ROUTE")) return "Chọn Xong việc, nghỉ ngơi để kết thúc buổi sinh hoạt.";
             }
             if (id == "M1_LIVING" && !done.Contains("M1_BOWL")) {
                 int talked = 0; foreach (var tag in new[] { "BIA", "BANG", "BAO" }) if (done.Contains("M1_SIGNS_" + tag)) talked++;
@@ -418,18 +418,18 @@ namespace FabricatedDawn.CaseFile
                     if (!done.Contains("M1_TURNED")) return "Chọn Quay lại nhìn phía sau để kiểm tra bóng trong gương.";
                     return "Bấm dấu bàn tay nhỏ sát mép dưới gương để xem kỹ.";
                 }
-                if (id == "M1_BEDROOM") return "Ra cửa phòng, trở lại WC tầng 2 để kiểm tra gương.";
+                if (id == "M1_BEDROOM_1") return "Ra cửa phòng, trở lại WC tầng 2 để kiểm tra gương.";
                 if (id == "M1_HALL") return reverseView ? "Chọn Quay người để nhìn về cửa WC." : "Vào cửa WC màu kem bên phải để kiểm tra gương.";
                 if (id == "M1_LIVING") return "Lên cầu thang bên phải, trở lại WC tầng 2 để kiểm tra gương.";
             }
             if (done.Contains("M1_HAND") && !done.Contains("M1_NIGHT")) {
                 if (!done.Contains("M1_ROUTE")) {
-                    if (id == "M1_BEDROOM") return "Ra hành lang, ghé phòng thờ để nhớ đường trước khi nghỉ.";
+                    if (id == "M1_BEDROOM_1") return "Ra hành lang, ghé phòng thờ để nhớ đường trước khi nghỉ.";
                     if (id == "M1_HALL") return reverseView ? "Vào cửa phòng thờ màu nâu bên trái." : "Chọn Quay người để nhìn về phòng thờ.";
                 }
                 if (id == "M1_WC2") return "Ra hành lang rồi quay về phòng ngủ.";
                 if (id == "M1_HALL") return reverseView ? "Vào cửa phòng ngủ màu xanh." : "Chọn Quay người, rồi vào cửa phòng ngủ màu xanh.";
-                if (id == "M1_BEDROOM") return "Chọn Nghỉ tới khuya để đi ngủ.";
+                if (id == "M1_BEDROOM_1") return "Chọn Nghỉ tới khuya để đi ngủ.";
             }
             if (id == "M1_HALL_NIGHT" && !done.Contains("M1_FLOAT")) return "Quan sát quả bóng đỏ giữa hành lang.";
             if (id == "M1_WC_NIGHT" && !done.Contains("M1_NIGHT_WC")) return "Bấm vòi nước để rửa tay sau khi đi vệ sinh.";

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace FabricatedDawn
@@ -225,6 +226,39 @@ namespace FabricatedDawn
         public DialogueDefinition[] dialogues = Array.Empty<DialogueDefinition>();
 
         public AdventureRoom Room(string id) => Array.Find(rooms, x => x != null && x.id == id);
+
+        // Art review names for the two bedrooms. The original keys remain the on-disk save format.
+        private static readonly Dictionary<string, string> BedroomRoomIds = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            { "M1_BEDROOM", "M1_BEDROOM_1" },
+            { "M1_DAY_BEDROOM", "M1_DAY_BEDROOM_1" },
+            { "M1_BED_NIGHT", "M1_BEDROOM_1_NIGHT" },
+            { "M3_PACK_ROOM", "M3_BEDROOM_1" },
+            { "M4_HIDDEN", "M4_BEDROOM_2_PAST" },
+            { "M5_CHILD_ROOM", "M5_BEDROOM_1_PAST" },
+            { "M5_HUSBAND_STUDY", "M5_BEDROOM_2_PAST" },
+            { "M7_CARE_CORNER", "M7_BEDROOM_1_PAST" },
+            { "M7_STUDY", "M7_BEDROOM_2_PAST" },
+            { "M7_MEMORY", "M7_BEDROOM_2_MEMORY_PAST" },
+            { "M8_PHOTO_ROOM", "M8_BEDROOM_2_PHOTO_PAST" },
+            { "M8_CHILD_ROOM", "M8_BEDROOM_1_PAST" },
+        };
+
+        public string ResolveCheckpointRoomId(string id)
+        {
+            if (string.IsNullOrEmpty(id) || !BedroomRoomIds.TryGetValue(id, out var authoringId)) return id;
+            return Room(id) == null && Room(authoringId) != null ? authoringId : id;
+        }
+
+        public static string AuthoringRoomId(string id) =>
+            !string.IsNullOrEmpty(id) && BedroomRoomIds.TryGetValue(id, out var authoringId) ? authoringId : id;
+
+        internal static string PersistentRoomId(string id)
+        {
+            foreach (var entry in BedroomRoomIds)
+                if (entry.Value == id) return entry.Key;
+            return id;
+        }
         public ItemDefinition Item(string id) => Array.Find(items, x => x != null && x.id == id);
         public ClueDefinition Clue(string id) => Array.Find(clues, x => x != null && x.id == id);
         public DialogueDefinition Dialogue(string id) => Array.Find(dialogues, x => x != null && x.id == id);

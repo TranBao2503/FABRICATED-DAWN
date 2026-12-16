@@ -174,6 +174,8 @@
 .fd-good-falling .fd-good-dim { opacity: 1; }
 .fd-encounter-art, .fd-apparition-art { -unity-background-scale-mode: scale-to-fit; }
 .fd-encounter-art.fd-shadow-near { scale: 1.14 1.14; transform-origin: 50% 100%; }
+.fd-rush .fd-encounter-art { -unity-background-image-tint-color: #c6d5d3; }
+.fd-rush .fd-encounter-art.fd-shadow-near { -unity-background-image-tint-color: #e0e9e4; }
 
 .fd-investigation-target.fd-quiet-hotspot:hover, .fd-investigation-target.fd-quiet-hotspot:focus {
     background-color: rgba(221, 199, 151, .10); border-width: 1px; border-color: rgba(239, 217, 161, .65);
@@ -366,3 +368,195 @@
 .fd-rush .fd-lock-pin-binding { -unity-background-image-tint-color: #b3a08c; }
 .fd-rush .fd-lock-pin-seated { -unity-background-image-tint-color: #d9c084; }
 .fd-rush .fd-lock-pin-springback { transition-property: translate; transition-duration: 0.16s; }
+
+
+/* Painted inventory and HUD */
+.fd-rush .fd-nav > .fd-nav-button {
+    background-color: #bdad86;
+    color: #2e291e;
+    border-width: 1px;
+    border-color: #7b6c4f;
+    border-top-color: #d8c8a0;
+    border-bottom-width: 3px;
+    border-bottom-color: #695439;
+    border-radius: 2px;
+}
+.fd-rush .fd-nav > .fd-nav-button:hover,
+.fd-rush .fd-nav > .fd-nav-button:focus {
+    background-color: #e2cf9f;
+    border-color: #b9a575;
+}
+.fd-rush .s07-objective {
+    background-color: rgba(32, 34, 26, .94);
+    border-width: 1px;
+    border-color: #535447;
+    border-left-width: 4px;
+    border-left-color: #b29a6d;
+}
+.fd-rush .s07-objective__kicker { color: #d3bb85; }
+.fd-rush #objective-title { color: #f3e6c5; }
+.fd-rush .fd-feedback {
+    background-color: rgba(26, 28, 21, .94);
+    border-left-color: #9c865a;
+    color: #f1e6c9;
+}
+.fd-rush .fd-quick-tray > .fd-caption {
+    background-color: #39382b;
+    color: #ecddba;
+    border-left-width: 2px;
+    border-left-color: #a89163;
+}
+.fd-rush .fd-quick-scroll {
+    min-height: 111px;
+    max-height: 129px;
+}
+.fd-rush .fd-quick {
+    margin-right: 7px;
+    background-color: #a99873;
+    border-width: 1px;
+    border-color: #6d6149;
+    border-top-color: #c5b68e;
+    border-bottom-width: 3px;
+    border-bottom-color: #645137;
+    border-radius: 2px;
+    color: #2d281f;
+}
+.fd-rush .fd-quick:hover, .fd-rush .fd-quick:focus {
+    background-color: #c7b58a;
+    border-color: #c9b382;
+}
+.fd-rush .fd-quick.is-selected {
+    background-color: #e3c998;
+    border-width: 2px;
+    border-color: #e1c58c;
+    border-bottom-width: 4px;
+    border-bottom-color: #896638;
+    color: #271f16;
+}
+.fd-rush .fd-quick-with-art { min-width: 107px; padding: 5px 6px; }
+.fd-rush .fd-quick-image { width: 91px; height: 87px; margin: 0; flex-shrink: 0; }
+.fd-rush.fd-investigation-edition .fd-quick-image { width: 94px; height: 87px; }
+
+.fd-rush .s11-detail {
+    padding: 16px 20px 18px;
+    background-color: #2a3025;
+    border-left-width: 3px;
+    border-left-color: #716747;
+}
+.fd-rush .s11-detail-title { color: #eddfb9; font-size: 42px; }
+.fd-rush .s11-detail-kicker { color: #bcaa77; }
+.fd-rush .s11-detail-body { width: auto; color: #ddd1b0; }
+.fd-rush .fd-item.s11-cell {
+    width: 196px;
+    height: 225px;
+    padding: 8px 10px 6px;
+    background-color: #b6a582;
+    border-width: 1px;
+    border-color: #766547;
+    border-top-color: #cbb991;
+    border-bottom-width: 3px;
+    border-bottom-color: #716044;
+    border-radius: 2px;
+}
+.fd-rush .fd-item.s11-cell:hover,
+.fd-rush .fd-item.s11-cell:focus { background-color: #cab891; border-color: #b3a079; }
+.fd-rush .fd-item.s11-cell.is-active {
+    background-color: #dfcca2;
+    border-width: 2px;
+    border-color: #e8d2a1;
+    border-bottom-width: 4px;
+    border-bottom-color: #a27d45;
+}
+.fd-rush .fd-item-image {
+    height: 139px;
+    flex-shrink: 0;
+    background-color: rgba(230, 211, 166, .45);
+    border-bottom-width: 1px;
+    border-bottom-color: #a18e64;
+}
+.fd-rush .fd-item-name { color: #32291d; font-size: 23px; }
+.fd-rush #fd-item-preview {
+    background-color: #bda97e;
+    border-width: 1px;
+    border-color: #81714f;
+    border-bottom-width: 3px;
+    border-bottom-color: #6a5b40;
+}
+.fd-rush .fd-item-tooltip {
+    background-color: #e7d6ab;
+    color: #30281b;
+    border-color: #967c52;
+}
+
+/* House palette for quick access, inventory and encounter controls. */
+.fd-rush .fd-nav > .fd-nav-button,
+.fd-rush .fd-quick,
+.fd-rush .fd-item.s11-cell,
+.fd-rush #btn-equip {
+    background-image: url("HudArt/paper.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: #d6c9a5;
+}
+.fd-rush .fd-nav > .fd-nav-button:hover,
+.fd-rush .fd-nav > .fd-nav-button:focus,
+.fd-rush .fd-quick:hover,
+.fd-rush .fd-quick:focus,
+.fd-rush .fd-quick.is-selected,
+.fd-rush .fd-item.s11-cell:hover,
+.fd-rush .fd-item.s11-cell:focus,
+.fd-rush .fd-item.s11-cell.is-active,
+.fd-rush #btn-equip:hover,
+.fd-rush #btn-equip:focus {
+    -unity-background-image-tint-color: #fff0c7;
+}
+.fd-rush .fd-quick-tray {
+    width: 464px;
+}
+.fd-rush.fd-investigation-edition .fd-quick-tray {
+    width: 480px;
+}
+.fd-rush .fd-quick-scroll .unity-scroller--horizontal {
+    background-color: #302f25;
+    border-radius: 2px;
+}
+.fd-rush .fd-quick-scroll .unity-base-slider__tracker {
+    background-color: #302f25;
+}
+.fd-rush .fd-quick-scroll .unity-base-slider__dragger {
+    background-color: #a5956e;
+    border-color: #74654a;
+}
+.fd-rush .fd-quick-scroll .unity-scroller__low-button,
+.fd-rush .fd-quick-scroll .unity-scroller__high-button {
+    background-color: #a5956e;
+    border-color: #74654a;
+    -unity-background-image-tint-color: #332c20;
+}
+.fd-rush .s11-title {
+    color: #f1e3bc;
+}
+.fd-rush .fd-item-image {
+    background-color: rgba(234, 217, 175, .38);
+    margin-bottom: 5px;
+}
+.fd-rush #btn-equip {
+    color: #29251b;
+    background-color: #bbac85;
+    border-color: #7c6c48;
+}
+.fd-rush #btn-examine {
+    color: #e9dcba;
+    background-color: #363c2f;
+    border-color: #847551;
+}
+.fd-rush .fd-encounter-status {
+    border-left-width: 2px;
+    border-left-color: #a79569;
+}
+
+.fd-rush .fd-quick-tray > .fd-caption {
+    max-width: none;
+}
+.fd-rush .fd-item-tooltip {
+    translate: 0 -74px;
+}

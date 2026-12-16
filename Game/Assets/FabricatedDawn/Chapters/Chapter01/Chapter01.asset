@@ -15,10 +15,10 @@ MonoBehaviour:
   number: 1
   title: "Nh\u1EEFng ng\xE0y \u1EDF tr\u1ECD"
   scenePath: Assets/FabricatedDawn/Chapters/Chapter01/Chapter01.unity
-  entryRoomId: M1_DAY_BEDROOM
+  entryRoomId: M1_DAY_BEDROOM_1
   rooms:
-  - id: M1_BEDROOM
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
+  - id: M1_BEDROOM_1
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
     chapter: 1
     ending: 0
@@ -232,7 +232,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_BED_NIGHT
+      destinationRoom: M1_BEDROOM_1_NIGHT
       solvesPuzzle: M1_NIGHT
       toggleEvent: 
       alternateResponse: 
@@ -352,7 +352,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_BEDROOM
+      destinationRoom: M1_BEDROOM_1
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -885,19 +885,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.245
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.339
+        y: 0.356
+        width: 0.06
+        height: 0.303
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 7fba3943ada34995808975272b508f20, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.22
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.2955
+        y: 0.338
+        width: 0.147
+        height: 0.357
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.3385
+        y: 0.684
+        width: 0.061
+        height: 0.022
+      stickFigure: 0
       characterTag: Bia
       requiredClues: []
       opensPastDoor: 0
@@ -934,19 +941,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.44500002
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.477
+        y: 0.302
+        width: 0.066
+        height: 0.36
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: bdaa2198780f4f5b883ed1d4736e98a9, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.42000002
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.4375
+        y: 0.284
+        width: 0.145
+        height: 0.414
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.48
+        y: 0.687
+        width: 0.06
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u0103ng"
       requiredClues: []
       opensPastDoor: 0
@@ -983,19 +997,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.645
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.6225
+        y: 0.318
+        width: 0.071
+        height: 0.351
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 41eca81d8cd44802b187106eb554262a, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.62
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.575
+        y: 0.3
+        width: 0.166
+        height: 0.405
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.6245
+        y: 0.694
+        width: 0.067
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u1EA3o"
       requiredClues: []
       opensPastDoor: 0
@@ -1627,7 +1648,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.23, g: 0.24, b: 0.21, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -1894,7 +1915,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.23, g: 0.24, b: 0.21, a: 1}
     presentBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
-    pastBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+    pastBackground: {fileID: 21300000, guid: 255db5dee6b641078d5c7ef418543ff0, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -2076,10 +2097,10 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.25
-        y: 0.35
-        width: 0.28
-        height: 0.25
+        x: 0.069
+        y: 0.202
+        width: 0.183
+        height: 0.27
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -2125,10 +2146,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.79
+        x: 0.86
         y: 0.39
-        width: 0.18
-        height: 0.18
+        width: 0.132
+        height: 0.19
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -2338,8 +2359,8 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
-  - id: M1_BED_NIGHT
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 n\u1EEDa \u0111\xEAm"
+  - id: M1_BEDROOM_1_NIGHT
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 n\u1EEDa \u0111\xEAm"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
     chapter: 1
     ending: 0
@@ -2645,7 +2666,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.23, g: 0.24, b: 0.21, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -3022,19 +3043,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.245
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.339
+        y: 0.356
+        width: 0.06
+        height: 0.303
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 7fba3943ada34995808975272b508f20, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.22
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.2955
+        y: 0.338
+        width: 0.147
+        height: 0.357
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.3385
+        y: 0.684
+        width: 0.061
+        height: 0.022
+      stickFigure: 0
       characterTag: Bia
       requiredClues: []
       opensPastDoor: 0
@@ -3120,19 +3148,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.44500002
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.477
+        y: 0.302
+        width: 0.066
+        height: 0.36
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: bdaa2198780f4f5b883ed1d4736e98a9, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.42000002
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.4375
+        y: 0.284
+        width: 0.145
+        height: 0.414
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.48
+        y: 0.687
+        width: 0.06
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u0103ng"
       requiredClues: []
       opensPastDoor: 0
@@ -3169,19 +3204,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.645
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.6225
+        y: 0.318
+        width: 0.071
+        height: 0.351
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 41eca81d8cd44802b187106eb554262a, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.62
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.575
+        y: 0.3
+        width: 0.166
+        height: 0.405
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.6245
+        y: 0.694
+        width: 0.067
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u1EA3o"
       requiredClues: []
       opensPastDoor: 0
@@ -3213,8 +3255,8 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
-  - id: M1_DAY_BEDROOM
-    title: "Ph\xF2ng ng\u1EE7 2 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
+  - id: M1_DAY_BEDROOM_1
+    title: "Ph\xF2ng ng\u1EE7 1 \xB7 ph\xF2ng c\u1EE7a nh\xF3m"
     subtitle: 
     chapter: 1
     ending: 0
@@ -3657,7 +3699,7 @@ MonoBehaviour:
       consumeItem: 0
       clueId: 
       dialogueId: 
-      destinationRoom: M1_DAY_BEDROOM
+      destinationRoom: M1_DAY_BEDROOM_1
       solvesPuzzle: 
       toggleEvent: 
       alternateResponse: 
@@ -4141,19 +4183,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.245
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.339
+        y: 0.356
+        width: 0.06
+        height: 0.303
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 7fba3943ada34995808975272b508f20, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.22
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.2955
+        y: 0.338
+        width: 0.147
+        height: 0.357
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.3385
+        y: 0.684
+        width: 0.061
+        height: 0.022
+      stickFigure: 0
       characterTag: Bia
       requiredClues: []
       opensPastDoor: 0
@@ -4190,19 +4239,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.44500002
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.477
+        y: 0.302
+        width: 0.066
+        height: 0.36
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: bdaa2198780f4f5b883ed1d4736e98a9, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.42000002
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.4375
+        y: 0.284
+        width: 0.145
+        height: 0.414
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.48
+        y: 0.687
+        width: 0.06
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u0103ng"
       requiredClues: []
       opensPastDoor: 0
@@ -4239,19 +4295,26 @@ MonoBehaviour:
       kind: 4
       bounds:
         serializedVersion: 2
-        x: 0.645
-        y: 0.27
-        width: 0.14
-        height: 0.44
+        x: 0.6225
+        y: 0.318
+        width: 0.071
+        height: 0.351
       visualClass: 
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 41eca81d8cd44802b187106eb554262a, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.62
-        y: 0.26
-        width: 0.19
-        height: 0.47
-      stickFigure: 1
+        x: 0.575
+        y: 0.3
+        width: 0.166
+        height: 0.405
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.6245
+        y: 0.694
+        width: 0.067
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u1EA3o"
       requiredClues: []
       opensPastDoor: 0
@@ -4843,7 +4906,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
     presentBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
-    pastBackground: {fileID: 21300000, guid: 5061a84462447d0419c260b8e2260a1d, type: 3}
+    pastBackground: {fileID: 21300000, guid: 397e35c1ba8d47b983b1cf545e78aa9c, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -4963,7 +5026,7 @@ MonoBehaviour:
     introCard: 0
     placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
     presentBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
-    pastBackground: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+    pastBackground: {fileID: 21300000, guid: 255db5dee6b641078d5c7ef418543ff0, type: 3}
     reverseBackground: {fileID: 0}
     backgroundAfterPuzzle: 
     changedBackground: {fileID: 0}
@@ -5145,10 +5208,10 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.25
-        y: 0.35
-        width: 0.28
-        height: 0.25
+        x: 0.069
+        y: 0.202
+        width: 0.183
+        height: 0.27
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -5194,10 +5257,10 @@ MonoBehaviour:
       kind: 5
       bounds:
         serializedVersion: 2
-        x: 0.79
+        x: 0.86
         y: 0.39
-        width: 0.18
-        height: 0.18
+        width: 0.132
+        height: 0.19
       visualClass: 
       artwork: {fileID: 0}
       artworkBounds:
@@ -5503,4 +5566,4 @@ MonoBehaviour:
     lines:
     - "\u0102n xong t\u1EDB ra \u0111\u1EA7u ng\xF5 mua \xEDt \u0111\u1ED3. C\u1EADu c\u1EA7n g\xEC th\xEC b\u1EA3o."
     - "Th\xF4i \u0103n l\xFAc c\xF2n n\xF3ng, l\xE1t r\u1ED3i t\xEDnh."
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 1,\n    \"roomId\": \"M1_DAY_BEDROOM\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BED_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_PACK_ROOM\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_HIDDEN\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 1,\n    \"roomId\": \"M1_DAY_BEDROOM_1\",\n    \"world\": 0,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM_1\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BEDROOM_1_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_BEDROOM_1\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_BEDROOM_2_PAST\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM_1\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\"\n    ],\n    \"choices\": []\n}"

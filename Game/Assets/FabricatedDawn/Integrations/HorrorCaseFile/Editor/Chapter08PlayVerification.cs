@@ -402,7 +402,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 simulation.Story.State.dread == 7 && !simulation.Encounter.HasProtection, "Trust, attitude, dread or the spent item did not persist.");
 
             var aid = CheckpointCodec.Restore(snapshot);
-            aid.roomId = "M8_CHILD_ROOM";
+            aid.roomId = "M8_BEDROOM_1_PAST";
             if (!aid.unlockedRooms.Contains(aid.roomId)) aid.unlockedRooms.Add(aid.roomId);
             if (!aid.clues.Contains("M8_BOWL_MARK")) aid.clues.Add("M8_BOWL_MARK");
             aid.childTrust = ui.content.encounter.helpfulTrust;

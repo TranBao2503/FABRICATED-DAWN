@@ -367,6 +367,7 @@ namespace FabricatedDawn
         public void Restore(string json)
         {
             var candidate = CheckpointCodec.Restore(json);
+            if (RemapRoomIds(candidate, Content.ResolveCheckpointRoomId)) json = CheckpointCodec.Capture(candidate);
             ValidateContentState(candidate);
             _ = new AdventureEncounter(Content.encounter, candidate.roomId, new StorySession(candidate));
             Story.RestoreCheckpoint(json);
@@ -380,6 +381,38 @@ namespace FabricatedDawn
         {
             Story.State.encounterCheckpoint = Encounter.Capture();
             return Story.CaptureCheckpoint();
+        }
+
+        internal string CapturePersistentCheckpoint()
+        {
+            string json = CaptureCheckpoint();
+            var snapshot = CheckpointCodec.Restore(json);
+            return RemapRoomIds(snapshot, AdventureDefinition.PersistentRoomId) ? CheckpointCodec.Capture(snapshot) : json;
+        }
+
+        private static bool RemapRoomIds(StoryState snapshot, Func<string, string> resolve)
+        {
+            bool changed = Remap(ref snapshot.roomId);
+            for (int i = 0; i < snapshot.unlockedRooms.Count; i++)
+            {
+                var id = snapshot.unlockedRooms[i];
+                if (Remap(ref id))
+                {
+                    snapshot.unlockedRooms[i] = id;
+                    changed = true;
+                }
+            }
+            if (snapshot.encounterCheckpoint != null)
+                changed = Remap(ref snapshot.encounterCheckpoint.room) || changed;
+            return changed;
+
+            bool Remap(ref string id)
+            {
+                string resolved = resolve(id);
+                if (resolved == id) return false;
+                id = resolved;
+                return true;
+            }
         }
 
         public bool AdvanceEncounterClock(float elapsed)

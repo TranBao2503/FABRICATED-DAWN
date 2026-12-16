@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: PreviewSettings
   m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureDefinition
   contentId: fabricated-dawn-rush-four-v1
-  startRoomId: M7_CARE_CORNER
+  startRoomId: M7_BEDROOM_1_PAST
   isStoryDemo: 1
   plannedChapterCount: 8
   journalPortrait: {fileID: 21300000, guid: 09cbacaf40e2fe049a0cc278109bb981, type: 3}
@@ -39,12 +39,12 @@ MonoBehaviour:
   - afterPuzzle: 
     afterEvent: 
     afterClue: M7_FEVER_LOG
-    roomId: M7_STUDY
+    roomId: M7_BEDROOM_2_PAST
     text: "T\xECm gi\u1EA5y t\u1EDD \u0111\u1EC3 bi\u1EBFt b\xE9 c\xF3 \u0111\u01B0\u1EE3c \u0111\u01B0a \u0111i kh\xE1m."
   - afterPuzzle: M7_ARCHIVE_UNLOCKED
     afterEvent: 
     afterClue: 
-    roomId: M7_STUDY
+    roomId: M7_BEDROOM_2_PAST
     text: "T\xECm t\u1EADp gi\u1EA5y mang t\xEAn b\xE9 trong t\u1EE7 v\u1EEBa m\u1EDF."
   - afterPuzzle: M7_ARCHIVE_INDEXED
     afterEvent: 
@@ -144,12 +144,12 @@ MonoBehaviour:
   - afterPuzzle: 
     afterEvent: 
     afterClue: 
-    roomId: M8_PHOTO_ROOM
+    roomId: M8_BEDROOM_2_PHOTO_PAST
     text: "T\xECm ph\u1EA7n \u1EA3nh c\xF2n thi\u1EBFu \u0111\u1EC3 tr\u1EA3 l\u1EA1i cho chi\u1EBFc khung."
   - afterPuzzle: 
     afterEvent: 
     afterClue: 
-    roomId: M8_CHILD_ROOM
+    roomId: M8_BEDROOM_1_PAST
     text: "T\xECm m\xF3n \u0111\u1ED3 b\xE9 t\u1EEBng \u0111\u1EC3 b\xEAn con th\u1ECF b\xF4ng."
   - afterPuzzle: 
     afterEvent: 
@@ -159,12 +159,12 @@ MonoBehaviour:
   - afterPuzzle: M8_ANCHOR_PHOTO
     afterEvent: 
     afterClue: 
-    roomId: M8_PHOTO_ROOM
+    roomId: M8_BEDROOM_2_PHOTO_PAST
     text: "T\xECm ti\u1EBFp nh\u1EEFng th\u1EE9 hai m\u1EB9 con \u0111\u1EC3 l\u1EA1i \u1EDF ph\xF2ng b\xEAn."
   - afterPuzzle: M8_ANCHOR_CHILD
     afterEvent: 
     afterClue: 
-    roomId: M8_CHILD_ROOM
+    roomId: M8_BEDROOM_1_PAST
     text: "Qua ph\xF2ng b\xEAn \u0111\u1EC3 t\xECm nh\u1EEFng g\xEC c\xF2n thi\u1EBFu."
   - afterPuzzle: M8_ANCHOR_RECORD
     afterEvent: 
@@ -192,12 +192,12 @@ MonoBehaviour:
   encounter:
     route:
     - M8_FOYER
-    - M8_PHOTO_ROOM
-    - M8_CHILD_ROOM
+    - M8_BEDROOM_2_PHOTO_PAST
+    - M8_BEDROOM_1_PAST
     - M8_STUDY
     knifeItem: ITEM_MEMORY_KNIFE
     protectionItem: M1_AMULET
-    childRoom: M8_CHILD_ROOM
+    childRoom: M8_BEDROOM_1_PAST
     childHelpClue: M8_BOWL_MARK
     helpfulTrust: 2
     warningSeconds: 4
@@ -207,7 +207,7 @@ MonoBehaviour:
     warningLullaby: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}
     warningFootsteps: {fileID: 8300000, guid: dcdddbe2e2a13214596b47fb382147e5, type: 3}
     warningFootstepDelay: 1.4
-    artwork: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+    artwork: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
     investigateCue: {fileID: 8300000, guid: eba2d2c5417099148b78ac99a394f758, type: 3}
     pursuitCue: {fileID: 8300000, guid: 3b4dc434304cbed449a3c61e7b3e97e6, type: 3}
     searchCue: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}

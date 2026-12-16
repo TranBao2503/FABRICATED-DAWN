@@ -30,16 +30,16 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: cfec5f2b48b8ff34ebef92b03d49d19e, type: 3}
     volume: 0.19
   props:
-  - sceneId: M7_CARE_CORNER
+  - sceneId: M7_BEDROOM_1_PAST
     after: horror:H7_FEVER_CHILD
     until:
-    sprite: {fileID: 21300000, guid: ed7035dbb6f68a2419edd938821af2af, type: 3}
+    sprite: {fileID: 21300000, guid: 7db5706479be407ca8b7c4dc7a6e0525, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.770933014
-      y: 0.495217853
-      width: 0.069976077
-      height: 0.108395324
+      x: 0.721
+      y: 0.483
+      width: 0.038
+      height: 0.019
     rotation: 0
     opacity: 1
     revealCrop:
@@ -48,7 +48,32 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
-  - sceneId: M7_STUDY
+  - sceneId: M7_BEDROOM_1_PAST
+    after:
+    until:
+    sprite: {fileID: 21300000, guid: 87dd5ac004d344c5b4b0b4eab3ef31c9, type: 3}
+    bounds:
+      serializedVersion: 2
+      x: 0.247
+      y: 0.64
+      width: 0.024
+      height: 0.045
+    rotation: 0
+    opacity: 1
+    revealCrop:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    contactShadow:
+      serializedVersion: 2
+      x: 0.249
+      y: 0.677
+      width: 0.024
+      height: 0.012
+    tint: {r: 0.7, g: 0.76, b: 0.83, a: 1}
+  - sceneId: M7_BEDROOM_2_PAST
     after: puzzle:M7_ARCHIVE_UNLOCKED
     until: 
     sprite: {fileID: 21300000, guid: d2a8b269d2b731e4ab2f6a8775b58c24, type: 3}
@@ -95,7 +120,7 @@ MonoBehaviour:
   - sceneId: M7_LIVING
     after: horror:H7_RETURN_PHOTO
     until: 
-    sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
+    sprite: {fileID: 21300000, guid: 3a69ee8a1d3b4cba87d4015dfd861205, type: 3}
     bounds:
       serializedVersion: 2
       x: 0.45
@@ -117,16 +142,16 @@ MonoBehaviour:
       width: 0.046
       height: 0.01
     tint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
-  - sceneId: M8_CHILD_ROOM
+  - sceneId: M8_BEDROOM_1_PAST
     after: encounter:child-decoy
     until: 
     sprite: {fileID: 21300000, guid: 3663794791444012a31db6a579ee873c, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.73
-      y: 0.78
-      width: 0.12
-      height: 0.13
+      x: 0.522
+      y: 0.730
+      width: 0.102
+      height: 0.105
     rotation: 0
     opacity: 0.45
     revealCrop:
@@ -135,7 +160,7 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
-  - sceneId: M7_MEMORY
+  - sceneId: M7_BEDROOM_2_MEMORY_PAST
     after: puzzle:M7_CACHE_OPEN
     until: 
     sprite: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
@@ -147,20 +172,21 @@ MonoBehaviour:
       height: 0.05
     rotation: 0
     opacity: 1
+    tint: {r: 0.56, g: 0.69, b: 0.72, a: 1}
     revealCrop:
       serializedVersion: 2
       x: 0
       y: 0
       width: 1
       height: 1
-  - sceneId: M8_CHILD_ROOM
+  - sceneId: M8_BEDROOM_1_PAST
     after: 
     until: 
     sprite: {fileID: 21300000, guid: dbf1d23ab8f542859702b5813258e836, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.417
-      y: 0.717
+      x: 0.481
+      y: 0.840
       width: 0.068
       height: 0.042
     rotation: 0
@@ -173,19 +199,19 @@ MonoBehaviour:
       height: 1
     contactShadow:
       serializedVersion: 2
-      x: 0.423
-      y: 0.75
+      x: 0.487
+      y: 0.873
       width: 0.056
       height: 0.013
     tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
-  - sceneId: M8_CHILD_ROOM
+  - sceneId: M8_BEDROOM_1_PAST
     after: 
     until: 
     sprite: {fileID: 21300000, guid: 87843f17f2b4460b93a703374c18fae5, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.493
-      y: 0.704
+      x: 0.621
+      y: 0.846
       width: 0.048
       height: 0.054
     rotation: 0
@@ -198,19 +224,19 @@ MonoBehaviour:
       height: 1
     contactShadow:
       serializedVersion: 2
-      x: 0.499
-      y: 0.749
+      x: 0.627
+      y: 0.891
       width: 0.036
       height: 0.013
     tint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
-  - sceneId: M8_CHILD_ROOM
+  - sceneId: M8_BEDROOM_1_PAST
     after: 
     until: puzzle:M8_ANCHOR_CHILD
     sprite: {fileID: 21300000, guid: 91c2d8ac57852fe46bbb80ac2aad06fd, type: 3}
     bounds:
       serializedVersion: 2
-      x: 0.213
-      y: 0.771
+      x: 0.348
+      y: 0.860
       width: 0.051
       height: 0.04
     rotation: 0
@@ -246,7 +272,7 @@ MonoBehaviour:
       y: 0.778
       width: 0.065
       height: 0.024
-    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+    tint: {r: 0.51, g: 0.62, b: 0.64, a: 1}
   - sceneId: M8_FOYER
     after: interaction:M8_NOISE_HALL
     until:
@@ -271,11 +297,11 @@ MonoBehaviour:
       y: 0.79
       width: 0.065
       height: 0.024
-    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+    tint: {r: 0.51, g: 0.62, b: 0.64, a: 1}
   events:
   - eventId: H7_WOOD_BOX_OPEN
     spirit: 3
-    sceneId: M7_CARE_CORNER
+    sceneId: M7_BEDROOM_1_PAST
     trigger: 3
     key: P7_1_WOOD_BOX
     requires: []
@@ -327,7 +353,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_FEVER_CHILD
     spirit: 3
-    sceneId: M7_CARE_CORNER
+    sceneId: M7_BEDROOM_1_PAST
     trigger: 2
     key: M7_FEVER_LOG
     requires: []
@@ -364,13 +390,19 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng ho nh\u1ECF ngay sau l\u01B0ng."
       cutaway: {fileID: 0}
-      image: {fileID: 0}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e01, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
+        x: 0.533
+        y: 0.396
+        width: 0.114
+        height: 0.351
+      depthWindow:
+        serializedVersion: 2
+        x: 0.525
+        y: 0.385
+        width: 0.11
+        height: 0.367
       withdraw: 0
       light: 0
       flash: 0
@@ -469,7 +501,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_ARCHIVE_DRAWER
     spirit: 2
-    sceneId: M7_STUDY
+    sceneId: M7_BEDROOM_2_PAST
     trigger: 3
     key: M7_ARCHIVE_UNLOCKED
     requires: []
@@ -629,7 +661,7 @@ MonoBehaviour:
       volume: 0.6
       pitch: 1
       caption: "Que nhang g\xE3y n\u1EB1m v\u1EAFt tr\xEAn mi\u1EC7ng b\xE1t h\u01B0\u01A1ng."
-      cutaway: {fileID: 21300000, guid: b4415c6b5fd06e040b0fd52791e33412, type: 3}
+      cutaway: {fileID: 21300000, guid: 255db5dee6b641078d5c7ef418543ff0, type: 3}
       image: {fileID: 21300000, guid: d6032ec3979b0254cb2ea597febe64ba, type: 3}
       bounds:
         serializedVersion: 2
@@ -683,7 +715,7 @@ MonoBehaviour:
       pitch: 1
       caption: "Ti\u1EBFng ru v\u1ECDng ra t\u1EEB ph\xEDa khung k\xEDnh."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.45
@@ -788,7 +820,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_LETTER_WARP
     spirit: 2
-    sceneId: M7_STUDY
+    sceneId: M7_BEDROOM_2_PAST
     trigger: 2
     key: M7_LETTER
     requires: []
@@ -846,7 +878,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_WALL_FOLDS
     spirit: 2
-    sceneId: M7_STUDY
+    sceneId: M7_BEDROOM_2_PAST
     trigger: 7
     key: M7_STUDY_EXIT
     requires:
@@ -899,7 +931,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_TIMELINE_MEMORY
     spirit: 5
-    sceneId: M7_MEMORY
+    sceneId: M7_BEDROOM_2_MEMORY_PAST
     trigger: 3
     key: M7_THREE_DEATHS
     requires: []
@@ -970,7 +1002,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_KNIFE_RECOIL
     spirit: 4
-    sceneId: M7_MEMORY
+    sceneId: M7_BEDROOM_2_MEMORY_PAST
     trigger: 7
     key: M7_KNIFE
     requires: []
@@ -1047,7 +1079,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_DAO_LESSON
     spirit: 2
-    sceneId: M7_MEMORY
+    sceneId: M7_BEDROOM_2_MEMORY_PAST
     trigger: 3
     key: M7_KNIFE_LEARNED
     requires: []
@@ -1099,7 +1131,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H7_WIFE_MEMORY
     spirit: 1
-    sceneId: M7_MEMORY
+    sceneId: M7_BEDROOM_2_MEMORY_PAST
     trigger: 4
     key: M7_KNIFE_LINK
     requires: []
@@ -1117,13 +1149,19 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 b\xF3ng tr\xEAn t\u01B0\u1EDDng. Ti\u1EBFng d\xE9p d\u1EEBng khi \u0111\xE8n l\u1ECBm."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e03, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.58
-        y: 0.24
-        width: 0.12
-        height: 0.5
+        x: 0.755
+        y: 0.105
+        width: 0.237
+        height: 0.72
+      depthWindow:
+        serializedVersion: 2
+        x: 0.75
+        y: 0.096
+        width: 0.231
+        height: 0.74
       withdraw: 0
       light: 0.34
       flash: 0
@@ -1226,7 +1264,7 @@ MonoBehaviour:
       pitch: 1
       caption: "B\xE0 \u1EA5y \u0111\u1EE9ng ngay c\u1EEDa n\xE2u."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.41
@@ -1330,20 +1368,20 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC. B\xF3ng \xE1o vest l\xF9i qua m\xE9p c\u1EEDa."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e02, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.468
-        y: 0.252
-        width: 0.08
-        height: 0.485
+        x: 0.474
+        y: 0.105
+        width: 0.126
+        height: 0.69
       depthWindow:
         serializedVersion: 2
-        x: 0.441
-        y: 0.17
-        width: 0.112
-        height: 0.562
-      withdraw: 1
+        x: 0.446
+        y: 0.105
+        width: 0.119
+        height: 0.695
+      withdraw: 0
       light: 0
       flash: 0
       changeAmbience: 0
@@ -1440,7 +1478,7 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng g\u1ECDi ph\xEDa c\u1EEDa. H\xECnh nh\u01B0 c\xF3 b\xF3ng sau k\xEDnh."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.558
@@ -1551,7 +1589,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H8_WARNING_PHOTO_ROOM
     spirit: 1
-    sceneId: M8_PHOTO_ROOM
+    sceneId: M8_BEDROOM_2_PHOTO_PAST
     trigger: 8
     key: Warning
     requires: []
@@ -1622,7 +1660,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H8_WARNING_CHILD_ROOM
     spirit: 1
-    sceneId: M8_CHILD_ROOM
+    sceneId: M8_BEDROOM_1_PAST
     trigger: 8
     key: Warning
     requires: []
@@ -1764,7 +1802,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H8_PHOTO_PURSUIT
     spirit: 1
-    sceneId: M8_PHOTO_ROOM
+    sceneId: M8_BEDROOM_2_PHOTO_PAST
     trigger: 8
     key: Pursue
     requires: []
@@ -1772,7 +1810,7 @@ MonoBehaviour:
     storyCue: 1
     blocksInput: 0
     checkpointAfter: 0
-    jumpScare: 1
+    jumpScare: 0
     dread: 9
     finishFlag: 
     steps:
@@ -1782,13 +1820,13 @@ MonoBehaviour:
       pitch: 1
       caption: "Ti\u1EBFng ru s\xE1t b\xEAn. B\xE0 \u1EA5y th\u1EA5y m\xECnh r\u1ED3i."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 0}
       bounds:
         serializedVersion: 2
-        x: 0.837
-        y: 0.185
-        width: 0.143
-        height: 0.546
+        x: 0
+        y: 0
+        width: 0
+        height: 0
       withdraw: 0
       light: 0.26
       flash: 0
@@ -1868,7 +1906,7 @@ MonoBehaviour:
       setFlag: 
   - eventId: H8_CHILD_DECOY
     spirit: 3
-    sceneId: M8_CHILD_ROOM
+    sceneId: M8_BEDROOM_1_PAST
     trigger: 8
     key: ChildHelp
     requires: []
@@ -2045,7 +2083,7 @@ MonoBehaviour:
   detour:
     travelId: M7_STUDY_EXIT
     when: horror:H7_LETTER_WARP
-    redirectedTo: M7_STUDY
+    redirectedTo: M7_BEDROOM_2_PAST
     spentFlag: horror:H7_WRONG_DOOR_USED
     response: "\u01A0, v\u1EABn c\xE1i t\u1EE7 n\xE0y. C\u1EEDa ngay b\xEAn c\u1EA1nh v\u1EABn h\xE9."
   journalFlag: horror:H7_JOURNAL_HAND
