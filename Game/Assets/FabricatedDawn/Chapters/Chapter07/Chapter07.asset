@@ -269,7 +269,7 @@ MonoBehaviour:
         y: 0.729
         width: 0.028
         height: 0.014
-      artworkTint: {r: 0.92156863, g: 0.8666667, b: 0.7490196, a: 1}
+      artworkTint: {r: 0.84, g: 0.87, b: 0.82, a: 1}
       artworkRotation: 8
       artworkDepth: 0.77
       artworkAfterClue: 
@@ -2880,7 +2880,7 @@ MonoBehaviour:
         y: 0.49199998
         width: 0.04198492
         height: 0.013
-      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkTint: {r: 0.88, g: 0.93, b: 0.9, a: 1}
       artworkRotation: -9
       artworkDepth: 0.63
       artworkAfterClue: 
@@ -3411,7 +3411,7 @@ MonoBehaviour:
         y: 0.83500004
         width: 0.044507693
         height: 0.014
-      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkTint: {r: 0.63, g: 0.72, b: 0.73, a: 1}
       artworkRotation: -4
       artworkDepth: 0.49
       artworkAfterClue: 
@@ -3526,7 +3526,7 @@ MonoBehaviour:
         y: 0.778
         width: 0.025718879
         height: 0.014
-      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkTint: {r: 0.63, g: 0.72, b: 0.73, a: 1}
       artworkRotation: 8
       artworkDepth: 0.5
       artworkAfterClue: 
@@ -3727,6 +3727,7 @@ MonoBehaviour:
         width: 0.146
         height: 0.039
       contactShadow: 0
+      artworkTint: {r: 0.56, g: 0.69, b: 0.72, a: 1}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3929,7 +3930,7 @@ MonoBehaviour:
         y: 0.543
         width: 0.0146979755
         height: 0.007
-      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkTint: {r: 0.84, g: 0.91, b: 0.92, a: 1}
       artworkRotation: 3
       artworkDepth: 0.75
       artworkAfterClue: 
@@ -4346,7 +4347,7 @@ MonoBehaviour:
         y: 0.48700002
         width: 0.0438707
         height: 0.014
-      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkTint: {r: 0.63, g: 0.72, b: 0.73, a: 1}
       artworkRotation: 3
       artworkDepth: 0.56
       artworkAfterClue: 

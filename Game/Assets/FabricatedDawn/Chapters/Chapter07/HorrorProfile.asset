@@ -172,6 +172,7 @@ MonoBehaviour:
       height: 0.05
     rotation: 0
     opacity: 1
+    tint: {r: 0.56, g: 0.69, b: 0.72, a: 1}
     revealCrop:
       serializedVersion: 2
       x: 0
@@ -271,7 +272,7 @@ MonoBehaviour:
       y: 0.778
       width: 0.065
       height: 0.024
-    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+    tint: {r: 0.51, g: 0.62, b: 0.64, a: 1}
   - sceneId: M8_FOYER
     after: interaction:M8_NOISE_HALL
     until:
@@ -296,7 +297,7 @@ MonoBehaviour:
       y: 0.79
       width: 0.065
       height: 0.024
-    tint: {r: 0.8784314, g: 0.87058824, b: 0.78039217, a: 1}
+    tint: {r: 0.51, g: 0.62, b: 0.64, a: 1}
   events:
   - eventId: H7_WOOD_BOX_OPEN
     spirit: 3
@@ -708,7 +709,7 @@ MonoBehaviour:
       pitch: 1
       caption: "Ti\u1EBFng ru v\u1ECDng ra t\u1EEB ph\xEDa khung k\xEDnh."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.45
@@ -1142,7 +1143,7 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 b\xF3ng tr\xEAn t\u01B0\u1EDDng. Ti\u1EBFng d\xE9p d\u1EEBng khi \u0111\xE8n l\u1ECBm."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.58
@@ -1251,7 +1252,7 @@ MonoBehaviour:
       pitch: 1
       caption: "B\xE0 \u1EA5y \u0111\u1EE9ng ngay c\u1EEDa n\xE2u."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.41
@@ -1465,7 +1466,7 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng g\u1ECDi ph\xEDa c\u1EEDa. H\xECnh nh\u01B0 c\xF3 b\xF3ng sau k\xEDnh."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.558
@@ -1807,7 +1808,7 @@ MonoBehaviour:
       pitch: 1
       caption: "Ti\u1EBFng ru s\xE1t b\xEAn. B\xE0 \u1EA5y th\u1EA5y m\xECnh r\u1ED3i."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
         x: 0.837

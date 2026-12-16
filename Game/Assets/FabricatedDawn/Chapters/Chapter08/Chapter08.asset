@@ -2531,7 +2531,7 @@ MonoBehaviour:
         y: 0.496
         width: 0.05446125
         height: 0.014
-      artworkTint: {r: 0.95686275, g: 0.88235295, b: 0.7372549, a: 1}
+      artworkTint: {r: 0.86, g: 0.91, b: 0.89, a: 1}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3753,7 +3753,7 @@ MonoBehaviour:
         y: 0.884
         width: 0.0243225
         height: 0.0115
-      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkTint: {r: 0.85, g: 0.91, b: 0.9, a: 1}
       artworkRotation: 0
       artworkDepth: 0.82
       artworkAfterClue: 
@@ -4754,7 +4754,7 @@ MonoBehaviour:
         y: 0.799
         width: 0.0327402
         height: 0.014
-      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkTint: {r: 0.84, g: 0.9, b: 0.89, a: 1}
       artworkRotation: -5
       artworkDepth: 0.51
       artworkAfterClue: 

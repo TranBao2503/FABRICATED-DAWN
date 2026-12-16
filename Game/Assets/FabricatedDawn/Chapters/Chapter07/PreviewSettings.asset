@@ -207,7 +207,7 @@ MonoBehaviour:
     warningLullaby: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}
     warningFootsteps: {fileID: 8300000, guid: dcdddbe2e2a13214596b47fb382147e5, type: 3}
     warningFootstepDelay: 1.4
-    artwork: {fileID: 21300000, guid: 2c73cb96d9cc4ec18c002e482ff4de79, type: 3}
+    artwork: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
     investigateCue: {fileID: 8300000, guid: eba2d2c5417099148b78ac99a394f758, type: 3}
     pursuitCue: {fileID: 8300000, guid: 3b4dc434304cbed449a3c61e7b3e97e6, type: 3}
     searchCue: {fileID: 8300000, guid: f60a2a9cf3e465242b3fef0d7228eb20, type: 3}

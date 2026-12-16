@@ -174,8 +174,8 @@
 .fd-good-falling .fd-good-dim { opacity: 1; }
 .fd-encounter-art, .fd-apparition-art { -unity-background-scale-mode: scale-to-fit; }
 .fd-encounter-art.fd-shadow-near { scale: 1.14 1.14; transform-origin: 50% 100%; }
-.fd-rush .fd-encounter-art { -unity-background-image-tint-color: #b4c6bf; }
-.fd-rush .fd-encounter-art.fd-shadow-near { -unity-background-image-tint-color: #c9d4cd; }
+.fd-rush .fd-encounter-art { -unity-background-image-tint-color: #c6d5d3; }
+.fd-rush .fd-encounter-art.fd-shadow-near { -unity-background-image-tint-color: #e0e9e4; }
 
 .fd-investigation-target.fd-quiet-hotspot:hover, .fd-investigation-target.fd-quiet-hotspot:focus {
     background-color: rgba(221, 199, 151, .10); border-width: 1px; border-color: rgba(239, 217, 161, .65);
@@ -448,7 +448,7 @@
 .fd-rush .s11-detail-body { width: auto; color: #ddd1b0; }
 .fd-rush .fd-item.s11-cell {
     width: 196px;
-    height: 213px;
+    height: 225px;
     padding: 8px 10px 6px;
     background-color: #b6a582;
     border-width: 1px;
@@ -486,4 +486,77 @@
     background-color: #e7d6ab;
     color: #30281b;
     border-color: #967c52;
+}
+
+/* House palette for quick access, inventory and encounter controls. */
+.fd-rush .fd-nav > .fd-nav-button,
+.fd-rush .fd-quick,
+.fd-rush .fd-item.s11-cell,
+.fd-rush #btn-equip {
+    background-image: url("HudArt/paper.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: #d6c9a5;
+}
+.fd-rush .fd-nav > .fd-nav-button:hover,
+.fd-rush .fd-nav > .fd-nav-button:focus,
+.fd-rush .fd-quick:hover,
+.fd-rush .fd-quick:focus,
+.fd-rush .fd-quick.is-selected,
+.fd-rush .fd-item.s11-cell:hover,
+.fd-rush .fd-item.s11-cell:focus,
+.fd-rush .fd-item.s11-cell.is-active,
+.fd-rush #btn-equip:hover,
+.fd-rush #btn-equip:focus {
+    -unity-background-image-tint-color: #fff0c7;
+}
+.fd-rush .fd-quick-tray {
+    width: 464px;
+}
+.fd-rush.fd-investigation-edition .fd-quick-tray {
+    width: 480px;
+}
+.fd-rush .fd-quick-scroll .unity-scroller--horizontal {
+    background-color: #302f25;
+    border-radius: 2px;
+}
+.fd-rush .fd-quick-scroll .unity-base-slider__tracker {
+    background-color: #302f25;
+}
+.fd-rush .fd-quick-scroll .unity-base-slider__dragger {
+    background-color: #a5956e;
+    border-color: #74654a;
+}
+.fd-rush .fd-quick-scroll .unity-scroller__low-button,
+.fd-rush .fd-quick-scroll .unity-scroller__high-button {
+    background-color: #a5956e;
+    border-color: #74654a;
+    -unity-background-image-tint-color: #332c20;
+}
+.fd-rush .s11-title {
+    color: #f1e3bc;
+}
+.fd-rush .fd-item-image {
+    background-color: rgba(234, 217, 175, .38);
+    margin-bottom: 5px;
+}
+.fd-rush #btn-equip {
+    color: #29251b;
+    background-color: #bbac85;
+    border-color: #7c6c48;
+}
+.fd-rush #btn-examine {
+    color: #e9dcba;
+    background-color: #363c2f;
+    border-color: #847551;
+}
+.fd-rush .fd-encounter-status {
+    border-left-width: 2px;
+    border-left-color: #a79569;
+}
+
+.fd-rush .fd-quick-tray > .fd-caption {
+    max-width: none;
+}
+.fd-rush .fd-item-tooltip {
+    translate: 0 -74px;
 }
