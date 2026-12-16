@@ -1,31 +1,28 @@
 # Fabricated Dawn
 
-Game kinh dị giải đố point-and-click Việt Nam, bối cảnh Hà Nội năm 2004. Project chính là **Game/**, Unity **6000.6.6f1**. Nội dung hiện có đã tách thành Mở đầu và Chapter 1–4, mỗi phần có scene và dữ liệu riêng.
+Game kinh dị giải đố point-and-click, bối cảnh Hà Nội năm 2004. Mở duy nhất project **Game/** bằng Unity **6000.6.6f1**.
 
-## Mở game
+## Chơi và mở từng chapter
 
-1. Mở thư mục `Game` trong Unity Hub.
-2. Mở `Assets/FabricatedDawn/Chapters/Opening/Opening.unity`, bấm Play → Bắt đầu/Tiếp tục.
-3. Hoặc menu **Tools → Fabricated Dawn → Game → Mở game**. Các mục Mở Chapter 1–4 cho phép mở từng màn để làm việc.
+- Chơi nối tiếp từ **Assets/FabricatedDawn/Chapters/Opening/Opening.unity**. Bấm **Play → Bắt đầu**. Main Menu nằm trong scene Opening. **Tiếp tục** nạp checkpoint campaign và đưa người chơi về đúng chapter.
+- Để thử riêng, chọn **Tools → Fabricated Dawn → Game → Mở Chapter 1–8** hoặc mở scene tương ứng trong Chapters, rồi bấm **Play → Bắt đầu**. Mỗi chapter dùng trạng thái đầu màn và thư mục checkpoint riêng trong Editor.
+- Sau khi sửa, chạy **Kiểm tra các chapter** và **Kiểm tra chuyển chapter trong Play** trong menu Game. Tour toàn tuyến trong batchmode dùng `FabricatedDawn.CaseFile.Editor.FullGamePlayTour.Run`. Xem [hướng dẫn kiểm thử](docs/CHAPTERS.md).
 
-Trong Editor, mở riêng một chapter rồi Bắt đầu sẽ preview đúng phần đó với trạng thái đầu màn được lấy từ luồng chơi cũ. Khi chơi từ Mở đầu, game tự chuyển scene, giữ inventory, manh mối, lựa chọn và save. Chưa thêm menu chọn chapter cho người chơi.
+## Vị trí trong project
 
-## Tìm đúng thư mục
-
-| Thư mục | Chứa gì |
+| Đường dẫn | Nội dung |
 | --- | --- |
-| `Game/Assets/FabricatedDawn/Chapters/` | Game.asset, Mở đầu, Chapter01–04 và thiết lập dùng chung. |
-| `Game/Assets/FabricatedDawn/Art/` | Art dùng chung, giữ nguyên hình và GUID. |
-| `Game/Assets/FabricatedDawn/Development/LegacyScenes/` | Các scene demo/toolkit cũ, được loại khỏi danh sách build đang bật. |
-| `docs/` | Bàn giao, cách làm việc và bản đồ thư mục. |
-| `tools/` | Plugin Codex, template toolkit và gói phát hành cũ. |
-| `references/` | Ảnh tham khảo. |
-| `tests/` | Kiểm tra plugin/installer. Kiểm tra gameplay và chuyển scene nằm trong Game. |
-| `archive/` | Project scaffold, tài liệu và báo cáo cũ. |
+| `Game/Assets/FabricatedDawn/Chapters/` | Game.asset, Opening, Chapter01–08 và cấu hình trong Shared |
+| `Game/Assets/FabricatedDawn/Integrations/HorrorCaseFile/` | UI, chuyển scene, và công cụ kiểm thử Unity trong Editor |
+| `Game/Packages/com.4koq.fabricated-dawn/Runtime/` | Gameplay, inventory, dialogue, puzzle, trạng thái và checkpoint |
+| `Game/Assets/FabricatedDawn/Art/` | Nền, nhân vật, sprite và hình puzzle |
+| `Game/Assets/FabricatedDawn/Audio/` | Âm thanh dùng chung và cue riêng |
+| `Game/Assets/FabricatedDawn/Data/` và `Dialogue/` | Vật phẩm, puzzle, hồ sơ kinh dị và tài liệu điều tra |
+| `Game/Assets/HorrorCaseFile/` | Thành phần UI và tài nguyên của gói phụ thuộc |
+| `Game/Assets/FabricatedDawn/Development/Fixtures/` | Dữ liệu thử tương thích checkpoint trước khi tách chương |
+| `Reports/Campaign/` và `Game/Assets/FabricatedDawn/Reports/` | Kết quả Unity, kiểm kê art và nhật ký dọn project |
+| `archive/`, `references/`, `tests/` | Nguồn lịch sử, tài nguyên tham khảo và kiểm thử công cụ |
 
-- [Cách mở và sửa từng chapter](docs/CHAPTERS.md)
-- [Bàn giao cho người tiếp tục code](docs/HANDOFF.md)
-- [Bản đồ thư mục](docs/STRUCTURE.md)
-- [Kế hoạch](docs/PROJECT_PLAN.md)
+Các scene tham chiếu chung UI Toolkit (UXML/USS) trong Game/Assets/FabricatedDawn/UI và Game/Assets/HorrorCaseFile/UI. Đối tượng trong scene được nối qua component và asset. Repo hiện không có file .prefab riêng. Main Menu, Opening và tám chapter đều nằm trong cùng project và campaign. ID checkpoint hiện hành là `fabricated-dawn-rush-four-v1`.
 
-Đây là cấu trúc dự án để phát triển game tiếp từ nội dung hiện có; chưa phải game hoàn thiện. Chapter 5–8 chưa được triển khai. Mục tiêu cuối vẫn đủ tám màn, Bad End và ending thường; chưa có âm thanh và nhân vật vẫn là người que. Google Docs gốc chỉ đọc.
+[Hướng dẫn chapter](docs/CHAPTERS.md) · [Bản đồ thư mục](docs/STRUCTURE.md) · [Bàn giao](docs/HANDOFF.md)

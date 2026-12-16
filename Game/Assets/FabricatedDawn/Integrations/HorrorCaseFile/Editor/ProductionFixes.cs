@@ -9,40 +9,9 @@ namespace FabricatedDawn.CaseFile.Editor
 {
     public static class ProductionFixes
     {
-        public const string LockedArt=RushFourSetup.ArtRoot+"/kitchen-side-locked.png";
-        public const string UnlockedArt=RushFourSetup.ArtRoot+"/kitchen-side-unlocked.png";
+        public const string LockedArt=CampaignSetup.UnifiedBackgrounds+"/kitchen-side-locked.png";
+        public const string UnlockedArt=CampaignSetup.UnifiedBackgrounds+"/kitchen-side-unlocked.png";
         public const string EveningEvent="dialogue:M1_END_TALK";
-        public static void Apply()
-        {
-            if(EditorApplication.isPlaying)throw new InvalidOperationException("Dừng Play trước khi sửa dữ liệu.");
-            AssetDatabase.Refresh();
-            foreach(var path in new[]{LockedArt,UnlockedArt}) {
-                var importer=AssetImporter.GetAtPath(path) as TextureImporter;
-                if(importer==null)throw new IOException("Missing door artwork: "+path);
-                importer.textureType=TextureImporterType.Sprite;importer.spriteImportMode=SpriteImportMode.Single;
-                importer.mipmapEnabled=false;importer.alphaIsTransparency=false;importer.maxTextureSize=4096;importer.SaveAndReimport();
-            }
-            var game=AssetDatabase.LoadAssetAtPath<AdventureCampaignDefinition>(CampaignSetup.CampaignPath);
-            var first=game.chapters.Single(c=>c.number==1);
-            var next=first.rooms.Single(r=>r.id=="M1_READY").hotspots.Single(h=>h.id=="M1_TO_M2");
-            next.visibleAfterEvent=EveningEvent;next.requiredEvent=EveningEvent;
-            next.visualClass="action";next.label="Chơi Vỗ Vai Ma ›";next.checkpointAfter=true;
-            var second=game.chapters.Single(c=>c.number==2);
-            var manager=second.rooms.Single(r=>r.id=="DEMO_M2_SHRINE").hotspots.Single(h=>h.id=="RUSH_MANAGER");
-            manager.artworkBounds=new Rect(.12f,.39f,.19f,.50f);
-            manager.bounds=new Rect(.145f,.40f,.14f,.46f);
-            var fourth=game.chapters.Single(c=>c.number==4);
-            var door=fourth.rooms.Single(r=>r.id=="M4_SIDE");
-            door.presentBackground=AssetDatabase.LoadAssetAtPath<Sprite>(LockedArt);door.pastBackground=door.presentBackground;
-            door.backgroundAfterPuzzle="M4_SIDE_DOOR";door.changedBackground=AssetDatabase.LoadAssetAtPath<Sprite>(UnlockedArt);
-            var unlock=door.hotspots.Single(h=>h.id=="M4_UNLOCK");unlock.bounds=new Rect(.64f,.405f,.065f,.13f);unlock.sceneHotspot=true;
-            var open=door.hotspots.Single(h=>h.id=="M4_OPEN_DOOR");open.bounds=new Rect(.51f,.125f,.19f,.58f);open.sceneHotspot=true;
-            foreach(var asset in new[]{first,second,fourth})EditorUtility.SetDirty(asset);
-            AssetDatabase.SaveAssets();
-            Verify();CampaignVerification.Verify();CampaignSetup.Open();
-            Debug.Log("FIVE_FIXES_APPLIED: evening continuation, side door states, reverse plaque, grounded manager and readable narration.");
-        }
-
         [MenuItem("Tools/Fabricated Dawn/Game/Kiểm tra các lỗi vừa sửa")]
         public static void Verify()
         {
@@ -64,7 +33,7 @@ namespace FabricatedDawn.CaseFile.Editor
                     }
                 });
                 Check(report,"An already-completed legacy checkpoint opens the new action without replaying dialogue",()=>{
-                    var old=AssetDatabase.LoadAssetAtPath<AdventureDefinition>(RushFourSetup.ContentPath);
+                    var old=AssetDatabase.LoadAssetAtPath<AdventureDefinition>(CampaignSetup.LegacyCampaignFixture);
                     var legacy=Ready(old);Talk(legacy,"M1_END_GROUP");
                     var store=new CheckpointStore(Path.Combine(Path.GetTempPath(),"FabricatedDawn-FiveFixes",Guid.NewGuid().ToString("N"),"checkpoint.json"),old.contentId);
                     store.Save(legacy);var loaded=new AdventureSession(content);store.Load(loaded);
@@ -80,7 +49,7 @@ namespace FabricatedDawn.CaseFile.Editor
                     Require(loaded.BackgroundForView()==s.BackgroundForView());
                     Require(!loaded.IsVisible(loaded.CurrentRoom.hotspots.Single(h=>h.id=="M4_UNLOCK")));
                     Act(loaded,"M4_OPEN_DOOR");Require(loaded.Story.State.world==WorldPhase.PastEnclosed&&loaded.Story.State.completedEvents.Count(e=>e=="M4_DOOR_OPENED")==1);
-                    Require(AssetDatabase.GetAssetPath(content.Room("M1_DAY_KITCHEN").presentBackground)==RushFourSetup.ArtRoot+"/kitchen.png");
+                    Require(AssetDatabase.GetAssetPath(content.Room("M1_DAY_KITCHEN").presentBackground)==CampaignSetup.UnifiedBackgrounds+"/kitchen.png");
                 });
                 Check(report,"Manager feet and click region are placed on the shrine floor",()=>{
                     var manager=content.Room("DEMO_M2_SHRINE").hotspots.Single(h=>h.id=="RUSH_MANAGER");

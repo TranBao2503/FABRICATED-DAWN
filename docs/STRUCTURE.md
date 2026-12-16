@@ -1,55 +1,21 @@
 # Cấu trúc dự án
 
-Tổ chức lại ngày 05/12/2026 để chỉ còn một project Unity chính dễ nhận diện. Nguồn và các file `.meta` của Game giữ nguyên khi chuyển thư mục; bản cũ được lưu lại.
+Chỉ mở **Game/** trong Unity 6000.6.6f1. Thư mục Opening chứa Main Menu và phần mở đầu. Chapters chứa 8 scene chính thức và Game.asset. Các scene giữ nguyên đường dẫn và GUID để checkpoint, Build Settings và tham chiếu asset tiếp tục dùng được.
 
-```text
-Project Dawn/
-  Game/                     project Unity chính
-    Assets/
-      FabricatedDawn/       Chapters, art và UI/code của nhóm
-      HorrorCaseFile/       gói UI bên thứ ba
-      UI Toolkit/           theme và settings Unity
-    Packages/               package/runtime và dependency
-    ProjectSettings/        cấu hình Unity
-  docs/                     tài liệu đang dùng
-  tools/
-    fabricated-dawn-assistant/  plugin Codex và starter template 0.1.0
-    releases/               gói 0.1.0 cũ
-  references/environment/
-    architecture/
-    furniture/
-    props/
-  tests/                    test plugin/installer
-  archive/
-    toolkit-prototype/      project scaffold 0.1.0 trước đây
-    verification/           báo cáo/log lịch sử
-    docs/                   kế hoạch cũ
-    local/                  cache IDE cũ, không đưa lên Git
-```
-
-## Đường dẫn cũ và mới
-
-| Trước | Sau |
+| Thư mục | Nội dung |
 | --- | --- |
-| `FabricatedDawn/` ở root repo | `Game/` |
-| `UnityProject/` | `archive/toolkit-prototype/` |
-| `fabricated-dawn-assistant/` | `tools/fabricated-dawn-assistant/` |
-| `Environmental_Objects_Reference/` | `references/environment/` |
-| `Enviromental_Architecture`, `Furniture`, `Props` trong kho tham khảo | `architecture`, `furniture`, `props` |
-| `verification/plugin-checks.mjs` | `tests/plugin-checks.mjs` |
-| Các file còn lại trong `verification/` | `archive/verification/initial-toolkit/` |
-| `docs/verification/` | `archive/verification/demo-2026-11-27/` |
+| Game/Assets/FabricatedDawn/Chapters | Opening, Chapter01–08 và manifest Game.asset |
+| Game/Assets/FabricatedDawn/Chapters/Shared | GameSettings, cấu hình Chapter05, Chapter06 và Finale |
+| Game/Assets/FabricatedDawn/Data/Items | Asset vật phẩm dùng chung, giữ nguyên GUID khi gom vào đây |
+| Game/Assets/FabricatedDawn/Development/Fixtures | PreSplitCampaign dùng để kiểm tra tương thích save cũ |
+| Game/Assets/FabricatedDawn/Integrations/HorrorCaseFile | UI, chuyển chapter, editor và kiểm thử |
+| Game/Assets/FabricatedDawn/Art và Audio | Hình ảnh và âm thanh dùng chung |
+| Game/Assets/HorrorCaseFile | Gói giao diện và asset phụ thuộc |
+| Game/Packages | Runtime và dependencies |
+| docs, references, tests, tools | Bàn giao, tài liệu, tham khảo và kiểm thử công cụ |
+| Reports/Campaign | Kết quả Play Mode, bảng art, danh sách di chuyển và loại bỏ |
+| archive | Nguồn lịch sử ngoài Unity. Prototype giữ package để kiểm tra tương thích plugin, ProjectSettings cũ được lưu dưới HistoricalSettings |
 
-Các đường dẫn **bên trong Unity** như `Assets/FabricatedDawn/...` và GUID không đổi; không thay chúng thành `Assets/Game/...`.
+Mỗi chapter sở hữu phòng, manh mối và thoại. Game.asset ghép dữ liệu vào bộ nhớ khi chạy. Cách mở từng chapter và các tour kiểm thử nằm trong [CHAPTERS.md](CHAPTERS.md).
 
-## Bản cũ trong workspace chat
-
-Workspace `C:\Users\Admin\Documents\ChatGPT\Fabricated dawn` trước đây cũng chứa một clone cũ. Các file cũ và lịch sử Git của clone đó nằm cùng nhau trong `archive/previous-workspace/` của workspace này; đó không phải thư mục archive của repo ở ổ F. File bàn giao và hướng dẫn mở game vẫn đặt ở đầu workspace. Các ảnh kiểm tra trước đây nằm trong `archive/previous-workspace/verification/`.
-
-Bản sao trước khi tổ chức, manifest hash và báo cáo đối chiếu nằm ở `worklogs/2026-12-05-folder-reorganization/` trong workspace chat. Hai file ZIP lưu source/evidence trước đổi cấu trúc; không bao gồm cache Unity Library/Temp/Obj. Cache vẫn được chuyển cùng thư mục project và không bị xóa.
-
-## Chapter trong project Unity
-
-`Game/Assets/FabricatedDawn/Chapters/` chứa `Game.asset`, `Opening/`, `Chapter01/`, `Chapter02/`, `Chapter03/`, `Chapter04/` và `Shared/`. Mỗi thư mục màn có scene `.unity` và nội dung `.asset` riêng. Xem [hướng dẫn chapter](CHAPTERS.md).
-
-`Assets/FabricatedDawn/Scenes` cũ đã chuyển nguyên GUID sang `Assets/FabricatedDawn/Development/LegacyScenes`. Các scene đó được giữ để regression, tắt trong build; Opening là scene đầu tiên trong build hiện tại. Art và ID/save không đổi.
+Chapter07 và Chapter08 chỉ giữ scene và asset chapter như Chapter01–06. Asset hỗ trợ ở Art/Chapter07–08, Audio/Chapter07, Data/Items, Data/Puzzles/Chapter07, Data/Horror/Chapter07-08 và Dialogue/Investigation/Chapter07, tính từ Assets/FabricatedDawn.

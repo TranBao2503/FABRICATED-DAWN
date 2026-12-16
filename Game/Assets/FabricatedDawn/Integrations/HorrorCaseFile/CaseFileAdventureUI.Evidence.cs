@@ -53,7 +53,7 @@ namespace FabricatedDawn.CaseFile
             var zoom = Button(footer, "Phóng to", null, "fd-investigation-button");
             zoom.name = "fd-observation-zoom";
             if (documents != null) AddReadingSize(footer, details);
-            Button(footer, "Về phòng", CloseInvestigation, "fd-investigation-button").name = "fd-observation-close";
+            Button(footer, "Quay lại", CloseInvestigation, "fd-investigation-button").name = "fd-observation-close";
 
             var tabsByIndex = new Button[examination.surfaces.Length];
             for (int i = 0; i < tabsByIndex.Length; i++)
@@ -260,7 +260,7 @@ namespace FabricatedDawn.CaseFile
             }
             else if (!string.IsNullOrWhiteSpace(puzzle.hint))
                 Button(footer, "Gợi ý", () => status.text = puzzle.hint, "fd-investigation-button").name = "fd-evidence-hint";
-            Button(footer, "Về phòng", CloseInvestigation, "fd-investigation-button").name = "fd-evidence-close";
+            Button(footer, "Quay lại", CloseInvestigation, "fd-investigation-button").name = "fd-evidence-close";
             Refresh();
 
             void Refresh()

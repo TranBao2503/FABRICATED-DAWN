@@ -270,9 +270,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6e33b685b7b7dd746ab25957deb9429e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: FabricatedDawn.CaseFile::FabricatedDawn.CaseFile.CaseFileAdventureUI
-  campaign: {fileID: 11400000, guid: d1f9c35aa30a16f4595b520494f2c85e, type: 2}
+  campaign: {fileID: 11400000, guid: c4a5e6ec1e464a346ba118ec122b4255, type: 2}
   chapter: {fileID: 11400000, guid: 0aaaaffd50c87a9468e6c0ef07c08f91, type: 2}
-  standaloneChapterPreview: 1
+  standaloneChapterPreview: 0
   content: {fileID: 0}
   mainMenu: {fileID: 9197481963319205126, guid: 3454deec59c164a6a94ce3fc5571a00a, type: 3}
   hud: {fileID: 9197481963319205126, guid: 130fb78b674e94019b73de5a6e5e1827, type: 3}

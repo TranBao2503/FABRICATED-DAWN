@@ -38,9 +38,6 @@ namespace FabricatedDawn.CaseFile.Editor
 
         static Chapter08PlayVerification() => EditorApplication.playModeStateChanged += OnPlay;
 
-        [MenuItem("Tools/Fabricated Dawn/Game/Mở Màn 8 (bản thử)")]
-        public static void Open() => OpenScene(Eight + "Chapter08.unity");
-
         [MenuItem("Tools/Fabricated Dawn/Game/Kiểm tra Màn 8 trong Play")]
         public static void Run()
         {
@@ -145,8 +142,8 @@ namespace FabricatedDawn.CaseFile.Editor
                         new CheckpointStore(ui.CheckpointPath, ui.content.contentId).Load(entryReload);
                         Require(entryReload.Story.CaptureCheckpoint() == transitionCheckpoint,
                             "The M8 entry was not persisted in the same checkpoint.");
-                        Require(!EditorBuildSettings.scenes.Any(scene => scene.path == ui.chapter.scenePath),
-                            "Provisional scene was added to the release.");
+                        Require(EditorBuildSettings.scenes.Any(scene => scene.enabled && scene.path == ui.chapter.scenePath),
+                            "Chapter08 is missing from the campaign.");
                         var errors = AdventureValidator.Errors(ui.content);
                         Require(errors.Count == 0, string.Join("; ", errors));
                         var document = ui.GetComponent<UIDocument>();
@@ -392,7 +389,7 @@ namespace FabricatedDawn.CaseFile.Editor
             warning.husbandAttitude = -2;
             warning.childTrust = 1;
             simulation.Restore(CheckpointCodec.Capture(warning));
-            Require(simulation.Story.Collect(charm) && simulation.Interact("M8_PHOTO_WAIT").succeeded &&
+            Require((Has(simulation, charm.id) || simulation.Story.Collect(charm)) && simulation.Interact("M8_PHOTO_WAIT").succeeded &&
                 simulation.Encounter.Phase == EncounterPhase.Staggered && !Has(simulation, charm.id) &&
                 simulation.Story.State.protectionCharges == 0, "Protection was not spent on the single rescue.");
             var protectedSave = new CheckpointStore(Path.Combine(directory, "protection-verification.json"), ui.content.contentId);
@@ -462,7 +459,8 @@ namespace FabricatedDawn.CaseFile.Editor
             var candidate = CheckpointCodec.Restore(finaleCheckpoint);
             Require(candidate.ending == StoryEnding.None && candidate.world == WorldPhase.PastEnclosed,
                 "Arriving with the requirements triggered Good before confirmation.");
-            Require(candidate.choices.Count == 0, "The route used an imported choice.");
+            if (FullGamePlayTour.Active) FullGamePlayTour.CheckHistory(candidate);
+            else Require(candidate.choices.Count == 0, "The route used an imported choice.");
             Require(choice.requiredPuzzles.ToHashSet().SetEquals(new[] { "M8_ANCHOR_PHOTO", "M8_ANCHOR_CHILD", "M8_ANCHOR_RECORD" }) &&
                 choice.requiredClues.ToHashSet().SetEquals(new[] { "M7_FEVER_CONCLUSION", "M7_COMPLICITY_CONCLUSION",
                     "M7_TIMELINE_CONCLUSION", "M8_CHECKABLE_RECORD" }), "The preview's Good conditions changed.");

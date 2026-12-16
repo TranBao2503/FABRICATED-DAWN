@@ -13,9 +13,16 @@ MonoBehaviour:
   m_Name: Game
   m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureCampaignDefinition
   settings: {fileID: 11400000, guid: 4e75e41abd4a4224f8a11e6fff6bec81, type: 2}
+  middleSettings: {fileID: 11400000, guid: a74bdaf5d0083d7419ef9cec9d6ee439, type: 2}
+  dreamSettings: {fileID: 11400000, guid: a63401742006dfd43ad7237c70b84df9, type: 2}
+  finaleSettings: {fileID: 11400000, guid: e09345d04230fe642ad462e9751b5f21, type: 2}
   chapters:
   - {fileID: 11400000, guid: 0a4d034ba31dda043a292758e2cbd4b7, type: 2}
   - {fileID: 11400000, guid: 76502feed749fea49968492f788230d2, type: 2}
   - {fileID: 11400000, guid: 955db0a2d6015704c9e5ee8accb09bf4, type: 2}
   - {fileID: 11400000, guid: a099cb208371a6043b9e2fe5b5699f64, type: 2}
   - {fileID: 11400000, guid: a903707a88083894ea53a978fe6b116f, type: 2}
+  - {fileID: 11400000, guid: e60c01f5ec326c14b8c9572783902c58, type: 2}
+  - {fileID: 11400000, guid: f0acb6e438f37dd4a98dccb700779ed2, type: 2}
+  - {fileID: 11400000, guid: 0aaaaffd50c87a9468e6c0ef07c08f91, type: 2}
+  - {fileID: 11400000, guid: 0dcf24cbd46161148a51c9432ff31cb1, type: 2}

@@ -4,6 +4,7 @@ using System.Linq;
 using FabricatedDawn.Editor;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 namespace FabricatedDawn.CaseFile.Editor
 {
@@ -15,18 +16,41 @@ namespace FabricatedDawn.CaseFile.Editor
         public static void Run()
         {
             var campaign = AssetDatabase.LoadAssetAtPath<AdventureCampaignDefinition>(
-                CampaignSetup.Root + "/Chapter07/Preview.asset");
+                CampaignSetup.CampaignPath);
             var content = campaign.CreateContent();
             var report = new VerificationReport { unityVersion = Application.unityVersion };
             Check(report, "The profile and asset references are valid", () =>
                 Require(AdventureValidator.Errors(content).Count == 0, string.Join("\n", AdventureValidator.Errors(content))));
+            Check(report, "The three ghost auras render behind their sprites and ignore input", () =>
+            {
+                const string folder = "Assets/FabricatedDawn/Art/Characters/Ghosts/";
+                foreach (string name in new[] { "uncanny-child-door", "uncanny-father-gap", "uncanny-mother-door" })
+                {
+                    var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(folder + name + ".png");
+                    Require(sprite != null, name + " sprite is missing");
+                    var stage = new VisualElement();
+                    var figure = new VisualElement();
+                    stage.Add(figure);
+                    var ghost = GhostPresentation.Attach(figure, stage, sprite, new GhostPresentationOptions { reducedMotion = true });
+                    var aura = stage.Q<VisualElement>("fd-ghost-aura");
+                    Require(aura != null && stage.IndexOf(aura) < stage.IndexOf(figure) &&
+                        aura.pickingMode == PickingMode.Ignore && aura.style.backgroundImage.value.texture != null,
+                        name + " aura is missing, in front of its sprite or intercepting input");
+                    ghost.Dispose();
+                    Require(aura.parent == null, name + " aura outlives its presentation");
+                }
+            });
             foreach (var entry in content.horror.events)
                 Check(report, entry.eventId, () => VerifyEvent(content, entry));
             Check(report, "Exploration cooldown and story signals", () => VerifyCooldown(content));
-            Check(report, "Original campaign remains outside the M7–8 profile", () =>
+            Check(report, "Earlier chapters do not activate the finale horror director", () =>
             {
-                var original = AssetDatabase.LoadAssetAtPath<AdventureCampaignDefinition>(CampaignSetup.Root + "/Game.asset");
-                Require(original.CreateContent().horror == null, "The profile is attached to the original campaign.");
+                var session = new AdventureSession(content);
+                foreach (var chapter in campaign.chapters.Where(chapter => chapter.number < 7))
+                {
+                    session.Restore(chapter.editorPreviewCheckpoint);
+                    Require(!session.Horror.Active, "Finale horror active in " + chapter.name);
+                }
             });
 
             string directory = Path.Combine(Path.GetTempPath(), "FabricatedDawn-HorrorRules", Guid.NewGuid().ToString("N"));

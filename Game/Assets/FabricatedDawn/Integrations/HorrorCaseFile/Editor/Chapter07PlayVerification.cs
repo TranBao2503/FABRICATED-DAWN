@@ -43,9 +43,6 @@ namespace FabricatedDawn.CaseFile.Editor
 
         static Chapter07PlayVerification() => EditorApplication.playModeStateChanged += OnPlay;
 
-        [MenuItem("Tools/Fabricated Dawn/Game/Mở Màn 7 (bản thử)")]
-        public static void Open() => OpenPreview();
-
         [MenuItem("Tools/Fabricated Dawn/Game/Kiểm tra Màn 7 trong Play")]
         public static void Run() => Start(false);
 
@@ -86,7 +83,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 directory = Path.Combine(Path.GetTempPath(), suite, Guid.NewGuid().ToString("N"));
                 Directory.CreateDirectory(directory);
                 report = new VerificationReport { unityVersion = Application.unityVersion };
-                phase = 0;
+                phase = FullGamePlayTour.Begin() ? -1 : 0;
                 woodBoxTour = null;
                 lockPickTour = null;
                 interruptedWarning = false;
@@ -102,6 +99,13 @@ namespace FabricatedDawn.CaseFile.Editor
                 SessionState.SetBool(LockPickOnly, false);
                 EditorApplication.update -= Tick;
             }
+        }
+
+        internal static void StartFullGame()
+        {
+            SessionState.SetBool(Running, true);
+            SessionState.SetBool(Integrated, true);
+            EditorApplication.isPlaying = true;
         }
 
         private static void Tick()
@@ -133,13 +137,20 @@ namespace FabricatedDawn.CaseFile.Editor
                 var story = session.Story.State;
                 switch (phase)
                 {
+                    case -1:
+                        if (!FullGamePlayTour.Advance(ui, directory, Pass)) return;
+                        VerifySceneReferences(ui);
+                        SilenceAndReduce(ui, root);
+                        woodBoxTour = WoodBoxPlayVerification.Tour(ui, root, Pass);
+                        phase = 0;
+                        break;
                     case 0:
                         Require(ui.standaloneChapterPreview && ui.CurrentScreen == CaseFileScreen.MainMenu,
                             "Standalone preview did not open its main menu.");
                         Require(Path.GetFileName(Path.GetDirectoryName(ui.CheckpointPath)) == "Chapter07",
                             "Preview did not isolate its default save path.");
-                        Require(Array.TrueForAll(EditorBuildSettings.scenes, scene => scene.path != ScenePath),
-                            "Chapter07 preview must stay outside build settings.");
+                        Require(Array.Exists(EditorBuildSettings.scenes, scene => scene.enabled && scene.path == ScenePath),
+                            "Chapter07 must be in the campaign build.");
                         var errors = AdventureValidator.Errors(ui.content);
                         Require(errors.Count == 0, string.Join("\n", errors));
                         VerifySceneReferences(ui);
@@ -209,7 +220,8 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(taskPage.Query<Label>().ToList().Exists(label => label.text == session.Objective) &&
                             taskPage.Query<Label>().ToList().Exists(label => label.text == "Chưa biết"), "The journal lost the current task.");
                         Click(root, "fd-horror-marginalia");
-                        Require(story.choices.Count == 0, "The optional journal page made a story choice.");
+                        if (FullGamePlayTour.Active) FullGamePlayTour.CheckHistory(story);
+                        else Require(story.choices.Count == 0, "The optional journal page made a story choice.");
                         ui.Show(CaseFileScreen.Hud);
                         ui.Show(CaseFileScreen.Journal);
                         Require(root.Q("fd-horror-margin") == null, "The journal horror repeated.");
@@ -468,6 +480,14 @@ namespace FabricatedDawn.CaseFile.Editor
                             ui.Session.Story.State.clues.Contains("M7_TIMELINE_CONCLUSION"),
                             "Continue lost the final checkpoint.");
                         Pass("Continue and backup restore the expected room, inventory, evidence and apparition state.");
+                        if (FullGamePlayTour.Active)
+                        {
+                            FullGamePlayTour.CheckHistory(ui.Session.Story.State);
+                            Chapter08PlayVerification.ContinueIntegration(ui, directory, report);
+                            EditorApplication.update -= Tick;
+                            SessionState.SetBool(Running, false);
+                            return;
+                        }
                         EditorSceneManager.LoadSceneAsyncInPlayMode(ScenePath, new UnityEngine.SceneManagement.LoadSceneParameters());
                         break;
                     case 9:

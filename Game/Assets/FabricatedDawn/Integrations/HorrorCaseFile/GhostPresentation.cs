@@ -26,6 +26,7 @@ namespace FabricatedDawn.CaseFile
         private readonly VisualElement host;
         private readonly VisualElement stage;
         private readonly VisualElement doubleLayer;
+        private readonly VisualElement aura;
         private readonly GhostPresentationOptions options;
 
         private IVisualElementScheduledItem ticker;
@@ -54,6 +55,7 @@ namespace FabricatedDawn.CaseFile
             this.options = options ?? new GhostPresentationOptions();
 
             nextStutterTime = 4.5f;
+            aura = AddAura(host, primarySprite);
 
             // Double-exposure ghost duplicate (6-12 px offset, 20-30% opacity)
             var spriteForDouble = primarySprite;
@@ -129,6 +131,33 @@ namespace FabricatedDawn.CaseFile
             return new GhostPresentation(host, stage, sprite, options);
         }
 
+        private static VisualElement AddAura(VisualElement figure, Sprite sprite)
+        {
+            if (sprite == null || figure.parent == null ||
+                !sprite.name.StartsWith("uncanny-", StringComparison.Ordinal)) return null;
+            var mask = Resources.Load<Texture2D>("GhostAuras/" + sprite.name);
+            if (mask == null) return null;
+
+            // The separate silhouette mask adds light behind the original sprite without tinting it.
+            var glow = new VisualElement { name = "fd-ghost-aura", pickingMode = PickingMode.Ignore };
+            glow.AddToClassList("fd-horror-sprite");
+            glow.AddToClassList("fd-ghost-aura");
+            glow.style.backgroundImage = new StyleBackground(mask);
+            glow.style.left = figure.style.left;
+            glow.style.top = figure.style.top;
+            glow.style.width = figure.style.width;
+            glow.style.height = figure.style.height;
+            figure.parent.Insert(figure.parent.IndexOf(figure), glow);
+            return glow;
+        }
+
+        private void SyncAura()
+        {
+            if (aura == null) return;
+            aura.style.translate = host.style.translate;
+            aura.EnableInClassList("fd-shadow-near", host.ClassListContains("fd-shadow-near"));
+        }
+
         public void Dismiss()
         {
             if (dismissed) return;
@@ -143,6 +172,7 @@ namespace FabricatedDawn.CaseFile
         public void Dispose()
         {
             host.UnregisterCallback<DetachFromPanelEvent>(OnDetach);
+            aura?.RemoveFromHierarchy();
             ticker?.Pause();
             ticker = null;
             if (stage != null && moveHandler != null)
@@ -210,6 +240,7 @@ namespace FabricatedDawn.CaseFile
                         0);
                     doubleLayer.style.opacity = 0.18f;
                 }
+                SyncAura();
                 return;
             }
 
@@ -252,6 +283,8 @@ namespace FabricatedDawn.CaseFile
                 if (stutterFramesLeft > 0) flicker = 0.56f;
                 host.style.opacity = flicker;
             }
+
+            SyncAura();
 
             // Double-exposure drift
             if (doubleLayer != null)

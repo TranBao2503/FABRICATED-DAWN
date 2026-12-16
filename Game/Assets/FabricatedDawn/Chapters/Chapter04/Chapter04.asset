@@ -1313,6 +1313,20 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+    - id: M4_TO_M5
+      label: "Đi tới bàn ăn"
+      kind: 5
+      response: "Đã tới bàn ăn."
+      bounds:
+        serializedVersion: 2
+        x: 0.38
+        y: 0.71
+        width: 0.24
+        height: 0.09
+      requiredPuzzle: M4_COMPLETE
+      destinationRoom: M5_PAST_DINING
+      opensDestination: 1
+      checkpointAfter: 1
   clues:
   - id: M3_PHOTO
     title: "\u1EA2nh gia \u0111\xECnh (?)"

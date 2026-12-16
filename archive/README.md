@@ -1,6 +1,6 @@
 # Bản cũ và bằng chứng lịch sử
 
-- `toolkit-prototype/`: project scaffold Unity 0.1.0 trước đây mang tên UnityProject. Dùng tham khảo/test parity starter, không mở thay cho Game.
+- `toolkit-prototype/`: nguồn scaffold Unity 0.1.0. Giữ package cho kiểm tra plugin và cấu hình lịch sử trong HistoricalSettings.
 - `verification/initial-toolkit/`: log/report và thông tin plugin của các đợt chuẩn bị ban đầu.
 - `verification/demo-2026-11-27/`: report UI cũ.
 - `docs/`: kế hoạch chuẩn bị cũ.

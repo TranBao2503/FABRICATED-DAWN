@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40bac395c83864d4da9f8adfe51dcc60, type: 3}
+  m_Name: Chapter05Settings
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureDefinition
+  contentId: fabricated-dawn-chapter-five-v1
+  startRoomId: M5_PAST_DINING
+  isStoryDemo: 1
+  plannedChapterCount: 8
+  journalPortrait: {fileID: 0}
+  initialItems:
+  - {fileID: 11400000, guid: a76d933a7fbe5054881a764fcebed4fb, type: 2}
+  initiallyUnlockedRooms:
+  - M5_PAST_DINING
+  - M5_BEDROOM_1_PAST
+  - M5_BEDROOM_2_PAST
+  - M5_SHRINE_M5
+  - M6_DREAM_SHRINE
+  - M6_HALL_TO_M7
+  initialObjective: "M\xE0n 5: T\xECm \u0111\u1EE7 3 m\u1EA3nh tranh s\xE1p, m\u1EDF h\u1ED9p \u0111\u1ED3 ch\u01A1i c\u1EE7a b\xE9 v\xE0 ng\u0103n k\xE9o c\u1EE7a ch\u1ED3ng."
+  objectiveUpdates:
+  - afterPuzzle: M5_SHARDS_READY
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 \u0111\u1EE7 3 m\u1EA3nh tranh s\xE1p: t\u1EDBi g\xF3c ng\u1EE7 t\xECm ch\xECa v\xE0 m\u1EDF h\u1ED9p c\u0169 c\u1EE7a b\xE9."
+  - afterPuzzle: M5_TOY_DECIDED
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 x\u1EED l\xFD \u0111\u1ED3 ch\u01A1i c\u1EE7a b\xE9. N\u1EBFu ch\u01B0a, h\xE3y m\u1EDF ng\u0103n k\xE9o kh\xF3a c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng b\u1EB1ng m\xE3 t\u1EEB l\u1ECBch v\xE0 \u1EA3nh c\u0169."
+  - afterPuzzle: M5_HUSBAND_OPENED
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 \u0111\u1ECDc th\u01B0 v\xE0 nghe b\u0103ng. Ti\u1EBFng ru vang g\u1EA7n: n\u1EA5p v\xE0 r\xFAt v\u1EC1 ph\xF2ng th\u1EDD!"
+  - afterPuzzle: M5_FLED_TO_SHRINE
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 tho\xE1t ti\u1EBFng ru. V\u1EC1 ph\xF2ng th\u1EDD \u0111\u1ED1i chi\u1EBFu th\u01B0, s\u1ED5 v\xE0 b\u0103ng."
+  - afterPuzzle: M5_SHRINE_CLUE
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 \u0111\u1ED1i chi\u1EBFu xong. Ngh\u1EC9 l\u1EA1i trong ph\xF2ng th\u1EDD \u0111\u1EC3 sang M\xE0n 6."
+  - afterPuzzle: M6_DREAM_GUESSED
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "\u0110\xE3 \u0111\u1ED1i chi\u1EBFu l\u1EDDi nh\u1EAFc trong gi\u1EA5c m\u01A1 v\u1EDBi s\u01A1 \u0111\u1ED3 nh\xE0 qu\xE1 kh\u1EE9. Ch\u1EDD bi\u1EBFn c\u1ED1 trong ph\xF2ng th\u1EDD."
+  - afterPuzzle: M6_BREACH_ESCAPED
+    afterEvent: 
+    afterClue: 
+    roomId: 
+    text: "Ph\xF2ng th\u1EDD m\u1EA5t b\u1EA3o v\u1EC7 tuy\u1EC7t \u0111\u1ED1i. H\u01B0\u1EDBng t\u1EDBi ch\u1ED7 gi\u1EA5u ch\u1EE9ng c\u1EE9."
+  completedObjective: "Ho\xE0n t\u1EA5t c\u1EA3nh th\u1EED. B\u1EA1n c\xF3 th\u1EC3 quay l\u1EA1i ho\u1EB7c t\u1EA3i checkpoint."
+  completionPuzzleId: 
+  completionChapter: 0
+  encounter:
+    route: []
+    knifeItem: 
+    protectionItem: 
+    childRoom: 
+    childHelpClue: 
+    helpfulTrust: 2
+    warningSeconds: 0
+    respiteSeconds: 28
+    hostileRespiteSeconds: 20
+    hostileKnifeUses: 1
+    warningLullaby: {fileID: 0}
+    warningFootsteps: {fileID: 0}
+    warningFootstepDelay: 1.4
+    artwork: {fileID: 0}
+    investigateCue: {fileID: 0}
+    pursuitCue: {fileID: 0}
+    searchCue: {fileID: 0}
+    caughtCue: {fileID: 0}
+    knifeCue: {fileID: 0}
+  horror: {fileID: 0}
+  woodBox: {fileID: 0}
+  investigationDocuments: {fileID: 0}
+  investigationHandwriting: {fileID: 0}
+  items:
+  - {fileID: 11400000, guid: 1afd7c7b8ce966743be7ec6a16b220b0, type: 2}
+  - {fileID: 11400000, guid: 3d3897cadf6d45549b862a768c2342e3, type: 2}
+  - {fileID: 11400000, guid: 2028e7303f1630e489f42a1d4d2bb377, type: 2}
+  - {fileID: 11400000, guid: 67c2f407a2c18434fb123d1b8693d7b9, type: 2}
+  - {fileID: 11400000, guid: a76d933a7fbe5054881a764fcebed4fb, type: 2}
+  - {fileID: 11400000, guid: 068df92caf297ec47bdad6f2df8a9a16, type: 2}
+  - {fileID: 11400000, guid: 1b86bdca06b63b9408f96a3c904b2912, type: 2}
+  rooms: []
+  clues: []
+  dialogues: []

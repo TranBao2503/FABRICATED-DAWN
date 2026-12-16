@@ -215,6 +215,8 @@ namespace FabricatedDawn
         [TextArea] public string completedObjective = "Hoàn tất cảnh thử. Bạn có thể quay lại hoặc tải checkpoint.";
         public string completionPuzzleId;
         public int completionChapter;
+        [NonSerialized] public AdventureDefinition finale;
+        [NonSerialized] public ItemDefinition[] chapterFiveItems;
         public AdventureEncounterDefinition encounter;
         public AdventureHorrorProfile horror;
         public WoodBoxDefinition woodBox;

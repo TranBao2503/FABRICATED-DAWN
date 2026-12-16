@@ -9,28 +9,22 @@ namespace FabricatedDawn.CaseFile.Editor
 {
     public static class RushFourVerification
     {
-        [MenuItem("Tools/Fabricated Dawn/Demo Màn 1–4/Kiểm tra mạch chơi")]
-        public static void Verify()
-        {
-            var c=AssetDatabase.LoadAssetAtPath<AdventureDefinition>(RushFourSetup.ContentPath);
-            VerifyContent(c,"Assets/FabricatedDawn/Reports/rush-four-checks.json");
-            ChapterOneSetup.Verify();StoryDemoSetup.Verify();
-        }
+        const string FamilyPhotoDescription = "1 bức ảnh gia đình (?) nhưng tất cả các thành viên đều bị bôi đen mặt nhìn không rõ";
 
         public static void VerifyContent(AdventureDefinition c,string reportPath)
         {
             var report=ToolkitVerification.Run(AssetDatabase.LoadAssetAtPath<AdventureDefinition>("Assets/FabricatedDawn/Data/Sandbox/ToolkitAdventure.asset"));
-            Check(report,"GDD scope: opening, separate shrine, chapters1–4, eight planned, no early final ending",()=>{
+            Check(report,"GDD scope: opening, separate shrine, chapters 1–4 or full campaign, no early final ending",()=>{
                 var errors=AdventureValidator.Errors(c);Require(errors.Count==0,string.Join("; ",errors));
                 Require(c.startRoomId=="RUSH_INTRO"&&c.plannedChapterCount==8);
                 Require(c.Room("RUSH_INTRO").narration.Contains("Đại học Thủy Lợi"));
                 Require(c.Room("M1_SHRINE")!=null&&c.Room("M1_HALL").hotspots.Any(h=>h.destinationRoom=="M1_SHRINE"));
-                Require(c.rooms.All(r=>r.ending!=StoryEnding.Good&&r.ending!=StoryEnding.True));
-                Require(c.rooms.Where(r=>r.chapter>=3).All(r=>r.chapter<=4));
+                Require(c.rooms.Where(r=>r.chapter<8).All(r=>r.ending!=StoryEnding.Good&&r.ending!=StoryEnding.True));
+                if(c.rooms.Any(r=>r.chapter>4)) Require(Enumerable.Range(1,8).All(n=>c.rooms.Any(r=>r.chapter==n)) && c.rooms.Any(r=>r.chapter==8&&r.ending==StoryEnding.Good));
             });
             Check(report,"All active backgrounds and item icons resolve; people use replaceable stick figures",()=>{
-                Require(c.rooms.All(r=>r.presentBackground!=null),"Missing background");
-                Require(c.rooms.All(r=>AssetDatabase.GetAssetPath(r.presentBackground).StartsWith(RushFourSetup.ArtRoot)),"Mixed legacy backgrounds");
+                Require(c.rooms.All(r=>r.presentBackground!=null || (r.pastOnly && r.pastBackground!=null)),"Missing background");
+                Require(c.rooms.Where(r=>r.chapter<=4).All(r=>AssetDatabase.GetAssetPath(r.presentBackground).StartsWith(CampaignSetup.UnifiedBackgrounds)),"Mixed legacy backgrounds");
                 Require(c.items.All(i=>i.icon!=null),"Missing item icon");
                 foreach(var h in c.rooms.SelectMany(r=>r.hotspots).Where(h=>h.stickFigure))Require(h.artwork==null&&h.artworkBounds.width>0);
                 Require(c.Room("M3_STREET").hotspots.Any(h=>h.stickFigure));
@@ -134,15 +128,15 @@ namespace FabricatedDawn.CaseFile.Editor
                 Require(!loaded.IsVisible(loaded.CurrentRoom.hotspots.Single(h=>h.id=="M1_DAY_PACK")));Act(loaded,"M1_DAY_BED_OUT");
             });
             Check(report,"Family photo appears only after the world change; M3 investigation needs no photo",()=>{
-                var photo=AssetDatabase.LoadAssetAtPath<Sprite>(RushFourSetup.ArtRoot+"/family-photo-obscured.png");
+                var photo=AssetDatabase.LoadAssetAtPath<Sprite>(CampaignSetup.UnifiedBackgrounds+"/family-photo-obscured.png");
                 Require(photo!=null,"Missing obscured photo sprite");
                 Require(c.rooms.Where(r=>!r.pastOnly).SelectMany(r=>r.hotspots).All(h=>h.artwork!=photo),"Photo visible in normal world");
                 var before=Loop(c);Require(!before.Story.State.clues.Contains("M3_PHOTO"),"Photo acquired before world change");
                 var after=Past(c);var photoTarget=after.CurrentRoom.hotspots.Single(x=>x.id=="M4_FAMILY_PHOTO");
                 Require(photoTarget.artwork==photo&&photoTarget.artworkBounds.yMax<.5f,"Photo is not hung on the wall");
-                var result=Act(after,photoTarget.id);Require(result.message==RushFourSetup.FamilyPhotoDescription);
+                var result=Act(after,photoTarget.id);Require(result.message==FamilyPhotoDescription);
                 Require(after.Story.State.clues.Contains("M3_PHOTO"));
-                Require(c.Clue("M3_PHOTO").body==RushFourSetup.FamilyPhotoDescription);
+                Require(c.Clue("M3_PHOTO").body==FamilyPhotoDescription);
             });
             Check(report,"Vanished fifth bowl removes its art, click target and stale tray hint across saves",()=>{
                 var s=AtMeal(c);var bowl=s.CurrentRoom.hotspots.Single(h=>h.id=="M1_BOWL_LOOK");
@@ -249,7 +243,7 @@ namespace FabricatedDawn.CaseFile.Editor
             Check(report,"Ghost hall uses its own aged reverse art instead of the daylight hall",()=>{
                 var normal=c.Room("M1_HALL").reverseBackground;var past=c.Room("M4_PAST_HALL").reverseBackground;
                 Require(normal!=null&&past!=null&&normal!=past,"Ghost hall reuses daytime reverse art");
-                Require(AssetDatabase.GetAssetPath(past)==RushFourSetup.ArtRoot+"/hall-reverse-past.png");
+                Require(AssetDatabase.GetAssetPath(past)==CampaignSetup.UnifiedBackgrounds+"/hall-reverse-past.png");
             });
             Directory.CreateDirectory("Assets/FabricatedDawn/Reports");
             File.WriteAllText(reportPath,JsonUtility.ToJson(report,true));AssetDatabase.Refresh();

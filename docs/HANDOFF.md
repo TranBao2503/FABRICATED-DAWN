@@ -1,3 +1,9 @@
+# Bàn giao Full Game
+
+Trạng thái hiện tại nằm trên nhánh fullgame/integration-review. Mở Game/ bằng Unity 6000.6.6f1 và dùng Opening.unity để vào Main Menu. Game.asset nối đủ tám chapter. Mỗi scene chapter vẫn mở và chạy được riêng bằng menu Game trong Editor, dùng checkpoint riêng.
+
+Đọc README.md, CHAPTERS.md và STRUCTURE.md để sử dụng cấu trúc hiện tại. Các ghi chú bên dưới là bàn giao lịch sử của giai đoạn M1–4.
+
 # Bàn giao phát triển Fabricated Dawn
 
 Cập nhật ngày **06/12/2026**, múi giờ Việt Nam. Đã điều chỉnh theo cấu trúc mới; xem [bản đồ thư mục](STRUCTURE.md) khi đọc bản này trong docs của repo. Dành cho tài khoản/agent tiếp tục dự án mà không cần đọc lại toàn bộ lịch sử chat hoặc toàn bộ code.

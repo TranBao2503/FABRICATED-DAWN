@@ -1,6 +1,6 @@
 # Mở và phát triển các chapter
 
-Project Unity: `F:\Ổ D\Project Dawn\Game`, phiên bản 6000.6.6f1. Thư mục gốc bên trong Unity: `Assets/FabricatedDawn/Chapters`.
+Project Unity trong worktree tích hợp là `D:/TLUer/nam_bon/Game/FULL_DEMO_1-8/Game`, phiên bản 6000.6.6f1.
 
 | Phần | Scene | Nội dung riêng |
 | --- | --- | --- |
@@ -9,6 +9,10 @@ Project Unity: `F:\Ổ D\Project Dawn\Game`, phiên bản 6000.6.6f1. Thư mục
 | Chapter 2 — Người thứ năm | `Chapter02/Chapter02.unity` | `Chapter02/Chapter02.asset` |
 | Chapter 3 — Chuyện nhà chủ cũ | `Chapter03/Chapter03.unity` | `Chapter03/Chapter03.asset` |
 | Chapter 4 — Cánh cửa trở về | `Chapter04/Chapter04.unity` | `Chapter04/Chapter04.asset` |
+| Chapter 5 | `Chapter05/Chapter05.unity` | `Chapter05/Chapter05.asset` |
+| Chapter 6 | `Chapter06/Chapter06.unity` | `Chapter06/Chapter06.asset` |
+| Chapter 7 | `Chapter07/Chapter07.unity` | `Chapter07/Chapter07.asset` |
+| Chapter 8 | `Chapter08/Chapter08.unity` | `Chapter08/Chapter08.asset` |
 
 Mỗi asset chapter chứa phòng, hotspot, lời thoại và manh mối do màn đó sở hữu. Những manh mối được tham chiếu qua nhiều màn vẫn được tra trong campaign chung. Ảnh dùng lại giữ nguyên ở Art; vật phẩm dùng chung tiếp tục dùng đúng asset/GUID hiện có, không tạo bản sao theo từng màn.
 
@@ -27,16 +31,16 @@ Mỗi asset chapter chứa phòng, hotspot, lời thoại và manh mối do màn
 - UI và chuyển chapter: `Assets/FabricatedDawn/Integrations/HorrorCaseFile/CaseFileAdventureUI.cs` và `CaseFileAdventureUI.Chapters.cs`.
 - Schema: package `Packages/com.4koq.fabricated-dawn/Runtime/AdventureChapterDefinition.cs`, `AdventureCampaignDefinition.cs` và `AdventureDefinition.cs`.
 
-`CampaignSetup.Migrate` chỉ phục vụ lần chuyển từ bản gộp, không sinh lại nội dung đang sửa. Nó từ chối chạy khi Game.asset đã tồn tại. Bản gộp được giữ ở `Data/DemoFour/RushDemo.asset` để đối chiếu; không chỉnh bản đó rồi chờ các chapter mới tự đổi theo. Các setup/tour cũ dùng scene trong `Development/LegacyScenes`.
+Dữ liệu của bản trước khi tách nằm ở Development/Fixtures/PreSplitCampaign.asset, chỉ phục vụ regression và kiểm tra checkpoint. Chỉnh nội dung trực tiếp ở asset của chapter chính thức.
 
 ## Kiểm tra
 
-- **Game → Kiểm tra các chapter**: kiểm tra asset, scene/build, tham chiếu liên chapter và 42 kiểm tra gameplay trên dữ liệu đã ghép. Report: `Assets/FabricatedDawn/Reports/chapter-structure-checks.json`, `gameplay-checks.json`.
+- **Game → Kiểm tra các chapter**: kiểm tra asset, scene/build, tham chiếu liên chapter và kiểm tra gameplay trên dữ liệu đã ghép. Report: `Assets/FabricatedDawn/Reports/chapter-structure-checks.json`, `gameplay-checks.json`.
 - **Game → Kiểm tra chuyển chapter trong Play**: chạy chuyển scene thật, Continue, tải dự phòng và preview Editor. Dùng save test riêng ở `%TEMP%/FabricatedDawn-ChapterPlay/<lượt>/chapter-play-checks.json`, không ghi save người chơi.
 
-Chỉ tách phần đã có: Mở đầu và Chapter 1–4. Chưa thêm Chapter 5–8, puzzle, thoại, cảnh dọa, asset hoặc âm thanh mới. Cuối Chapter 4 vẫn là mốc nội dung đang phát triển, chưa phải ending thường.
+Campaign tích hợp đi từ Opening đến Chapter08. Hai mốc nối nội dung là M4 → M5 và M6 → M7.
 
-Khi mở nhầm scene cũ `Development/LegacyScenes/ChapterOne.unity` rồi bấm Play, Editor tự chạy `Chapters/Chapter01/Chapter01.unity`. `RushDemo`/`StoryDemo` cũ dẫn về Opening. `LegacySceneEntry.cs` chỉ chuyển đường vào trong Editor, khôi phục thiết lập Play trước đó sau khi vào game; tour regression cũ được gọi tường minh vẫn có thể chạy. Art cũ giữ làm tư liệu, không dùng trong các chapter hiện tại.
+Các scene demo Chapter cũ đã được rút khỏi Assets. LegacySceneEntry vẫn nhận đường dẫn lịch sử nếu có ai khôi phục scene cũ để đối chiếu.
 
 ## Sửa các lỗi hình ảnh và đoạn nghe chuyện — 05/12/2026
 

@@ -34,3 +34,11 @@ GhostPresentation chỉ chạy trên ba lớp alpha có tên uncanny trong các 
 - Tour bắt được lỗi Unity bỏ phần dữ liệu YAML sau chú thích giữa danh sách cue. Bỏ chú thích trong YAML sửa lỗi nạp sổ và phục hồi đủ 31 nhóm kiểm cue.
 - GIF Unity là các khung chụp từ ba cue thật, kích hoạt trong fixture Play Mode. GIF của hai phương án mỗi vai là mô phỏng hậu kỳ. Chưa kiểm cảm nhận bằng người chơi độc lập.
 - Hai khung cú hù xa/gần của vòng trước vẫn là art nháp chưa có minigame M8 nối vào. Các file nháp này để nguyên trong worktree, ngoài commit uncanny.
+
+## Đồng bộ ba vong và cửa bếp PAST trong bản tích hợp
+
+- M7–8 dùng ba sprite Uncanny đã duyệt cho tám cue có hình vong. Phần truy đuổi M8 dùng cùng sprite vong mẹ qua cấu hình finale. Giữ vị trí, thời lượng, trigger và cơ chế của từng cue.
+- Bếp PAST dùng chung cho M5 và M7. Cửa giữa đóng kín, ánh sáng ở ngưỡng cửa đã bỏ. Kiểm tra dữ liệu xác nhận chỉ có đường đi giữa các phòng trong nhà. Nền PRESENT và GUID PAST giữ nguyên.
+- Đối chiếu GUID và ART_LOCK đạt 24/24. Báo cáo ở Reports/Campaign/ghosts-kitchen-art.txt. Chưa chạy Play Mode sau lượt sửa này.
+
+- Quản lý sprite ba vong tại Game/Assets/FabricatedDawn/Art/Characters/Ghosts. Sprite hiện dùng nằm ở thư mục chính. Ba ảnh đời trước nằm trong Legacy. Cả sáu sprite giữ nguyên GUID.

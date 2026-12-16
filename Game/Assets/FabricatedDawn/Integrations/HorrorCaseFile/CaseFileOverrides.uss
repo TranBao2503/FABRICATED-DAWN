@@ -175,6 +175,8 @@
 .fd-encounter-art, .fd-apparition-art { -unity-background-scale-mode: scale-to-fit; }
 .fd-encounter-art.fd-shadow-near { scale: 1.14 1.14; transform-origin: 50% 100%; }
 .fd-rush .fd-encounter-art { -unity-background-image-tint-color: #c6d5d3; }
+.fd-rush .fd-ghost-aura { opacity: 0.82; }
+.fd-rush .fd-ghost-aura.fd-shadow-near { scale: 1.14 1.14; transform-origin: 50% 100%; }
 .fd-rush .fd-encounter-art.fd-shadow-near { -unity-background-image-tint-color: #e0e9e4; }
 
 .fd-investigation-target.fd-quiet-hotspot:hover, .fd-investigation-target.fd-quiet-hotspot:focus {

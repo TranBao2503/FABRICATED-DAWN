@@ -9,7 +9,7 @@ namespace FabricatedDawn.CaseFile
         public AdventureCampaignDefinition campaign;
         public AdventureChapterDefinition chapter;
 #if UNITY_EDITOR
-        [Tooltip("Standalone development scene with its own checkpoint directory. Keep this scene out of build settings.")]
+        [Tooltip("Direct chapter play in the Editor uses its own checkpoint directory.")]
         public bool standaloneChapterPreview;
 #endif
         private AdventureDefinition runtimeContent;
@@ -22,6 +22,7 @@ namespace FabricatedDawn.CaseFile
         {
             public string contentId, roomId, checkpoint, selectedItem, feedback, checkpointPath;
 #if UNITY_EDITOR
+            public bool standalone;
             public System.Collections.Generic.Dictionary<string, float> isolatedHorrorSettings;
 #endif
         }
@@ -36,6 +37,7 @@ namespace FabricatedDawn.CaseFile
                 throw new InvalidOperationException("Scene has no chapter belonging to its game campaign.");
 #if UNITY_EDITOR
             chapterPreview = chapter.number > 0 && pendingChapter == null;
+            standaloneChapterPreview = pendingChapter?.standalone ?? chapterPreview;
 #endif
             runtimeContent = campaign.CreateContent();
             content = runtimeContent;
@@ -100,6 +102,7 @@ namespace FabricatedDawn.CaseFile
                 feedback = feedback, checkpointPath = saves.FilePath
             };
 #if UNITY_EDITOR
+            pendingChapter.standalone = standaloneChapterPreview;
             pendingChapter.isolatedHorrorSettings = isolatedHorrorSettings;
 #endif
             chapterLoading = true;

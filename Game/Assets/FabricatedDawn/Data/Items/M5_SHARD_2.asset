@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5ecf328d27a35c41bdf6629e42c8f2c, type: 3}
+  m_Name: M5_SHARD_2
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.ItemDefinition
+  id: M5_SHARD_2
+  displayName: "M\u1EA3nh tranh s\xE1p 2 (d\u01B0\u1EDBi ch\u1EA1n g\u1ED7)"
+  origin: 0
+  pastOnly: 0
+  uses: 1
+  purpose: "M\u1EA3nh tranh b\xFAt s\xE1p n\xE9t xanh-\u0111\u1ECF ch\u1EC9 \u0111\u01B0\u1EDDng v\xE0o g\xF3c ng\u1EE7."
+  icon: {fileID: 21300000, guid: b267b41075b4409781e00c98ccc57275, type: 3}

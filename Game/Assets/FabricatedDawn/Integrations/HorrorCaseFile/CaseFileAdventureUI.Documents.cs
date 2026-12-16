@@ -104,7 +104,7 @@ namespace FabricatedDawn.CaseFile
 
         private void BindItemHover(Button button, string name)
         {
-            if (documents == null) return;
+            if (documents == null && !UsesChapter56Art) return;
             button.tooltip = name;
             var label = new Label(name) { pickingMode = PickingMode.Ignore };
             label.AddToClassList("fd-item-tooltip");

@@ -99,10 +99,35 @@ namespace FabricatedDawn.CaseFile.Editor
                         if(ui.chapter.number!=0||ui.CurrentScreen!=CaseFileScreen.MainMenu)return;
                         ui.UseVerificationCheckpointDirectory(directory);Click(ui,"menu-item-02");
                         Require(ui.Session.CurrentRoom.id=="RUSH_INTRO"&&ui.Session.Story.State.world==WorldPhase.Present,"New game retained previous progress");
-                        Passed("New game returns to Opening without leaking the previous chapter state");Finish(null);return;
+                        Passed("New game returns to Opening without leaking the previous chapter state");
+                        SceneManager.LoadSceneAsync(ui.campaign.chapters[1].scenePath);break;
+                    default:
+                        int chapterNumber=phase-10;
+                        if(ui.chapter.number!=chapterNumber||ui.CurrentScreen!=CaseFileScreen.MainMenu)return;
+                        VerifyIndependentChapter(ui, chapterNumber);
+                        if(chapterNumber==8){Finish(null);return;}
+                        SceneManager.LoadSceneAsync(ui.campaign.chapters[chapterNumber+1].scenePath);break;
                 }
                 phase++;
             } catch(Exception ex) { Finish(ex); }
+        }
+        static void VerifyIndependentChapter(CaseFileAdventureUI ui, int chapterNumber) {
+            var previewDirectory=Path.Combine(Application.persistentDataPath,"ChapterPreviews","Chapter"+chapterNumber.ToString("00"));
+            Require(ui.standaloneChapterPreview && string.Equals(Path.GetFullPath(Path.GetDirectoryName(ui.CheckpointPath)),
+                Path.GetFullPath(previewDirectory), StringComparison.OrdinalIgnoreCase),
+                "Direct Play would use the campaign checkpoint: " + ui.CheckpointPath);
+            ui.UseVerificationCheckpointDirectory(Path.Combine(directory,"Chapter"+chapterNumber.ToString("00")));
+            Click(ui,"menu-item-02");
+            Require(ui.CurrentScreen==CaseFileScreen.Hud && ui.Session.CurrentRoom.id==ui.chapter.entryRoomId,"Preview failed to start at its chapter entry");
+            var expected=new AdventureSession(ui.content);
+            expected.Restore(ui.chapter.editorPreviewCheckpoint);
+            expected.Horror.Enter(null);
+            Require(expected.Story.CaptureCheckpoint()==ui.Session.Story.CaptureCheckpoint(),"Preview state changed");
+            Require(ui.Session.BackgroundForView()!=null && ui.Session.CurrentRoom.hotspots.Length>0,"Preview room is missing art or interactions");
+            foreach(var root in ui.gameObject.scene.GetRootGameObjects())
+                foreach(var component in root.GetComponentsInChildren<Transform>(true))
+                    Require(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(component.gameObject)==0,"Missing script: "+component.name);
+            Passed("Direct Play Chapter "+chapterNumber+": correct checkpoint, scene art, controls and isolated save");
         }
         static void Entry(CaseFileAdventureUI ui,int chapter) {
             Require(ui.CurrentScreen==CaseFileScreen.Hud,"Scene did not resume its HUD");

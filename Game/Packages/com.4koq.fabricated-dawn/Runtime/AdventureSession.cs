@@ -49,13 +49,16 @@ namespace FabricatedDawn
             return background;
         }
 
-        public bool Completed => Story.State.ending == StoryEnding.Good ||
+        private bool FinaleComplete => Content.finale != null && CurrentRoom.chapter == Content.finale.completionChapter &&
+            Story.State.solvedPuzzles.Contains(Content.finale.completionPuzzleId);
+        public bool Completed => Story.State.ending == StoryEnding.Good || FinaleComplete ||
             (!string.IsNullOrEmpty(Content.completionPuzzleId) && Story.State.solvedPuzzles.Contains(Content.completionPuzzleId) &&
              (Content.completionChapter == 0 || CurrentRoom.chapter == Content.completionChapter));
         public string Objective
         {
             get
             {
+                if (FinaleComplete || (Content.finale != null && Story.State.ending == StoryEnding.Good)) return Content.finale.completedObjective;
                 if (Completed) return Content.completedObjective;
                 string text = Content.initialObjective;
                 foreach (var update in Content.objectiveUpdates)
@@ -254,6 +257,21 @@ namespace FabricatedDawn
                     message = h.alternateResponse;
                 }
                 else Story.CompleteEvent(h.toggleEvent);
+            }
+            if (Content.finale != null)
+            {
+                if (id == "M4_TO_M5")
+                    foreach (var item in Content.chapterFiveItems) Story.Collect(item);
+                if (id is "M5_CHOICE_RETURN" or "M5_CHOICE_LEAVE" or "M5_CHOICE_HARM")
+                {
+                    Story.RecordChoice(id);
+                    if (id == "M5_CHOICE_HARM") Story.State.childHarmed = true;
+                }
+                if (id == "M6_SHRINE_BREACH")
+                {
+                    Story.State.sanctuary = SanctuaryPhase.Broken;
+                    Story.CompleteEvent("M6_SANCTUARY_BROKEN");
+                }
             }
             Story.CompleteEvent("interaction:" + h.id);
             Horror.Initialize();

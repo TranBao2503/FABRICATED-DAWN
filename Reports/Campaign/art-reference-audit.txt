@@ -1,0 +1,11 @@
+ART_LOCK original bytes / file pairs: 24
+Chapter01 83 resolved art references
+Chapter02 14 resolved art references
+Chapter03 15 resolved art references
+Chapter04 21 resolved art references
+Chapter05 21 resolved art references
+Chapter06 5 resolved art references
+Chapter07 60 resolved art references
+Chapter08 36 resolved art references
+Legacy ChapterOne files now in active graph: 0
+New bowl PNG 1254 1254 color type 6

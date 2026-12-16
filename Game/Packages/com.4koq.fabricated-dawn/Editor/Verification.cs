@@ -164,7 +164,7 @@ namespace FabricatedDawn.Editor
     {
         public static void Scaffold()
         {
-            ProjectScaffolder.Create(); ProjectScaffolder.CreateDemoScene();
+            ProjectScaffolder.Create();
             Validate();
         }
 

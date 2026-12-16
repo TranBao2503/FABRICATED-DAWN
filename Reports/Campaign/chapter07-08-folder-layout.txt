@@ -1,0 +1,31 @@
+SHA-256 verified for 210 moved files, including Unity metadata.
+
+Game/Assets/FabricatedDawn/Chapters/Chapter07/CareCornerArt -> Game/Assets/FabricatedDawn/Art/Chapter07/CareCornerArt
+Game/Assets/FabricatedDawn/Chapters/Chapter07/HorrorArtwork -> Game/Assets/FabricatedDawn/Art/Chapter07/HorrorArtwork
+Game/Assets/FabricatedDawn/Chapters/Chapter07/InvestigationArt -> Game/Assets/FabricatedDawn/Art/Chapter07/InvestigationArt
+Game/Assets/FabricatedDawn/Chapters/Chapter07/LockPickArt -> Game/Assets/FabricatedDawn/Art/Chapter07/LockPickArt
+Game/Assets/FabricatedDawn/Chapters/Chapter07/WoodBoxArt -> Game/Assets/FabricatedDawn/Art/Chapter07/WoodBoxArt
+Game/Assets/FabricatedDawn/Chapters/Chapter08/Artwork -> Game/Assets/FabricatedDawn/Art/Chapter08/Artwork
+Game/Assets/FabricatedDawn/Chapters/Chapter07/Audio -> Game/Assets/FabricatedDawn/Audio/Chapter07/Cues
+Game/Assets/FabricatedDawn/Chapters/Chapter07/HorrorAudio -> Game/Assets/FabricatedDawn/Audio/Chapter07/Horror
+Game/Assets/FabricatedDawn/Chapters/Chapter07/HorrorProfile.asset -> Game/Assets/FabricatedDawn/Data/Horror/Chapter07-08/HorrorProfile.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter07/InvestigationDocuments.json -> Game/Assets/FabricatedDawn/Dialogue/Investigation/Chapter07/InvestigationDocuments.json
+Game/Assets/FabricatedDawn/Chapters/Chapter07/P7.1_WoodBox.asset -> Game/Assets/FabricatedDawn/Data/Puzzles/Chapter07/P7.1_WoodBox.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter07/P7.2_ArchiveLock.asset -> Game/Assets/FabricatedDawn/Data/Puzzles/Chapter07/P7.2_ArchiveLock.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter07/Pencil.asset -> Game/Assets/FabricatedDawn/Data/Items/Pencil.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter07/StudyKey.asset -> Game/Assets/FabricatedDawn/Data/Items/StudyKey.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter08/M8_BOWL.asset -> Game/Assets/FabricatedDawn/Data/Items/M8_BOWL.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter08/M8_PHOTO.asset -> Game/Assets/FabricatedDawn/Data/Items/M8_PHOTO.asset
+Game/Assets/FabricatedDawn/Chapters/Chapter08/M8_RECORD.asset -> Game/Assets/FabricatedDawn/Data/Items/M8_RECORD.asset
+
+ART_LOCK original bytes / file pairs: 24
+Chapter01 83 resolved art references
+Chapter02 14 resolved art references
+Chapter03 15 resolved art references
+Chapter04 21 resolved art references
+Chapter05 21 resolved art references
+Chapter06 5 resolved art references
+Chapter07 60 resolved art references
+Chapter08 36 resolved art references
+Legacy ChapterOne files now in active graph: 0
+New bowl PNG 1254 1254 color type 6

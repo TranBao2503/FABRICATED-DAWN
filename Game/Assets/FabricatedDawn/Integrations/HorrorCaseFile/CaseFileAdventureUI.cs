@@ -50,7 +50,7 @@ namespace FabricatedDawn.CaseFile
             if (!Application.isPlaying) return;
             InitializeChapterContent();
             if (content == null) return;
-            documents = InvestigationDocuments.Read(content.investigationDocuments);
+            documents = chapter != null && chapter.number < 7 ? null : InvestigationDocuments.Read(content.investigationDocuments);
             session = new AdventureSession(content);
             var saveDirectory = Application.persistentDataPath;
 #if UNITY_EDITOR
@@ -78,6 +78,8 @@ namespace FabricatedDawn.CaseFile
             root?.UnregisterCallback<KeyDownEvent>(OnKey, TrickleDown.TrickleDown);
         }
 
+        private bool UsesChapter56Art => chapter?.number is 5 or 6 || content.contentId is "fabricated-dawn-chapter-five-v1" or "fabricated-dawn-chapter-six-v1";
+
         public void Show(CaseFileScreen page)
         {
             ClearHorrorPresentation();
@@ -95,7 +97,7 @@ namespace FabricatedDawn.CaseFile
             screen.AddToClassList("fd-ui");
             screen.EnableInClassList("fd-investigation-edition", documents != null);
             if (overrides != null) screen.styleSheets.Add(overrides);
-            if (content.contentId.StartsWith("fabricated-dawn-rush-four")) screen.AddToClassList("fd-rush");
+            if (UsesChapter56Art || content.contentId.StartsWith("fabricated-dawn-rush-four")) screen.AddToClassList("fd-rush");
             // Film grain is a visual option, not part of the game state or clue system.
             Hide("grain");
             switch (page)
@@ -166,7 +168,7 @@ namespace FabricatedDawn.CaseFile
                 HideClass("s01-keyart__hatch"); HideClass("s01-keyart__vignette");
             }
             SetClass("s01-fig", content.contentId.StartsWith("fabricated-dawn-rush-four") ? "Nhà trọ · Hà Nội, 2004" : "Hình minh họa đi kèm gói UI · chưa phải bối cảnh chính thức");
-            SetClass("s01-version", content.isStoryDemo ? content.contentId.StartsWith("fabricated-dawn-chapter-one") ? "MÀN 1 · NHỮNG NGÀY Ở TRỌ / DEMO 8 MÀN" : "PROLOGUE / DEMO 8 MÀN / ĐANG PHÁT TRIỂN" : "TOOLKIT 0.2 / CASE FILE UI");
+            SetClass("s01-version", campaign != null ? "FABRICATED DAWN · 8 MÀN" : content.isStoryDemo ? content.contentId.StartsWith("fabricated-dawn-chapter-one") ? "MÀN 1 · NHỮNG NGÀY Ở TRỌ / DEMO 8 MÀN" : "PROLOGUE / DEMO 8 MÀN / ĐANG PHÁT TRIỂN" : "TOOLKIT 0.2 / CASE FILE UI");
             HideClass("s01-menu-item__meta"); HideClass("s01-hints");
             Menu(1, "TIẾP TỤC", () => { if (Load()) Show(CaseFileScreen.Hud); });
             screen.Q<Button>("menu-item-01").SetEnabled(saves.Exists);
@@ -190,7 +192,7 @@ namespace FabricatedDawn.CaseFile
                 return;
             }
 #endif
-            Menu(3, "HƯỚNG DẪN", () => Message("Cách chơi", content.isStoryDemo ? "Khám phá nhà, nhặt đồ và đọc manh mối. Học đường tới phòng thờ trước khi chơi Vỗ Vai Ma.\n\nTrong đoạn thoát thân, chọn sai đường dẫn tới BAD END. Tới phòng thờ là mốc hoàn thành Màn 2. Demo dự kiến đi hết tám màn, kết thúc thường ở Màn 8.\n\nTAB: túi đồ. ESC: tạm dừng. Có thể tải checkpoint để thử lại. Màn 1: quan sát đồ vật, chọn chìa trong túi để mở tủ. Các tiếng động có phụ đề; một số hình và âm thanh đang được bổ sung." : "Nhấn đồ vật để tương tác. Chọn vật phẩm trong túi rồi nhấn mục tiêu.\n\nTAB: túi đồ. ESC: tạm dừng. Checkpoint lưu toàn bộ tiến độ.\n\nĐây là cảnh thử toolkit, chưa phải Màn 1 chính thức."));
+            Menu(3, "HƯỚNG DẪN", () => Message("Cách chơi", content.isStoryDemo ? "Khám phá nhà, nhặt đồ và đọc manh mối. Học đường tới phòng thờ trước khi chơi Vỗ Vai Ma.\n\nTrong đoạn thoát thân, chọn sai đường dẫn tới BAD END. Tới phòng thờ là mốc hoàn thành Màn 2. Hành trình có tám màn, kết thúc thường ở Màn 8.\n\nTAB: túi đồ. ESC: tạm dừng. Có thể tải checkpoint để thử lại. Màn 1: quan sát đồ vật, chọn chìa trong túi để mở tủ. Các tiếng động có phụ đề; một số hình và âm thanh đang được bổ sung." : "Nhấn đồ vật để tương tác. Chọn vật phẩm trong túi rồi nhấn mục tiêu.\n\nTAB: túi đồ. ESC: tạm dừng. Checkpoint lưu toàn bộ tiến độ.\n\nĐây là cảnh thử toolkit, chưa phải Màn 1 chính thức."));
             Menu(4, "VỀ BẢN THỬ", () => Message("Fabricated Dawn", "Giao diện sử dụng Horror GUI Kit – Case File UI Toolkit.\n\nInventory, manh mối, tương tác và checkpoint được nối với hệ thống của Fabricated Dawn. Màn 1 được dựng theo mục 5.2 của tài liệu. Hội thoại triển khai và hình sinh bổ sung đang chờ nhóm duyệt."));
             if (content.contentId.StartsWith("fabricated-dawn-rush-four")) {
                 SetClass("s01-version", "BẢN CHƠI MÀN 1–4 · NHÂN VẬT TẠM · KHÔNG ÂM THANH");
@@ -200,7 +202,7 @@ namespace FabricatedDawn.CaseFile
             if (campaign != null) {
                 SetClass("s01-header__date", "Hà Nội, 2004");
                 SetClass("s01-version", (chapter.number == 0 ? "MỞ ĐẦU" : "CHAPTER " + chapter.number) + " · ĐANG PHÁT TRIỂN");
-                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nHiện đã có phần mở đầu và Chapter 1–4. Câu chuyện dự kiến kéo dài tám màn; hình và thoại vẫn đang được hoàn thiện."));
+                Menu(4, "VỀ TRÒ CHƠI", () => Message("Fabricated Dawn", "Hà Nội, năm 2004. Bốn người bạn thuê chung một căn nhà để tiện đi học. Những điều lạ dần len vào cuộc sống thường ngày.\n\nBản chơi thử gồm phần mở đầu và tám màn. Hình và thoại vẫn đang được hoàn thiện."));
             }
             Hide("menu-item-05");
         }
@@ -213,7 +215,7 @@ namespace FabricatedDawn.CaseFile
             }
             Hide("vitals"); Hide("ammo"); Hide("torch"); Hide("crosshair"); Hide("notifications");
             Hide("hints"); Hide("gear"); Hide("vignette");
-            if (session.CurrentRoom.id == "M7_BEDROOM_1_PAST") screen.AddToClassList("fd-care-room");
+            if (session.CurrentRoom.id is "M5_BEDROOM_1_PAST" or "M7_BEDROOM_1_PAST") screen.AddToClassList("fd-care-room");
             SetClass("s07-objective__kicker", session.CurrentRoom.title.ToUpperInvariant());
             Set("objective-title", ObjectiveForView());
             var stage = screen.Q<VisualElement>("gameplay-view");
@@ -232,6 +234,10 @@ namespace FabricatedDawn.CaseFile
             foreach (var actor in session.CurrentRoom.hotspots)
             {
                 if (actor.apparitionSeconds > 0 || !InView(actor) || !session.IsVisible(actor) || (actor.artwork == null && !actor.stickFigure) || actor.artworkBounds.width <= 0) continue;
+                // The drawer remains clickable while locked. Its contents are not on display yet.
+                if ((actor.id is "M5_TAKE_LETTER" or "M5_TAKE_CASSETTE") &&
+                    !string.IsNullOrEmpty(actor.requiredPuzzle) &&
+                    !session.Story.State.solvedPuzzles.Contains(actor.requiredPuzzle)) continue;
                 bool alternate = actor.alternateArtwork != null &&
                     (session.Story.State.clues.Contains(actor.artworkAfterClue) ||
                      session.Story.State.solvedPuzzles.Contains(actor.artworkAfterPuzzle));
@@ -315,7 +321,7 @@ namespace FabricatedDawn.CaseFile
                     AddArtwork(button, artwork, "fd-hotspot-image");
                     Text(button, h.label, "fd-hotspot-caption");
                 }
-                if (quietTarget && documents != null) BindItemHover(button, h.label);
+                if (quietTarget && (documents != null || UsesChapter56Art)) BindItemHover(button, h.label);
                 Vietnamese(button); stage.Add(button);
             }
             AddSceneLighting(stage, background);
@@ -504,7 +510,7 @@ namespace FabricatedDawn.CaseFile
 
         private void TryPlayApparition()
         {
-            if (content.horror != null)
+            if (session.Horror.Active)
             {
                 StartHorror();
                 return;
