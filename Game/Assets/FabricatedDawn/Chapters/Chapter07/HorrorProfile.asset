@@ -390,14 +390,20 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng ho nh\u1ECF ngay sau l\u01B0ng."
       cutaway: {fileID: 0}
-      image: {fileID: 0}
+      image: {fileID: 21300000, guid: adfc485d89a94922ae7cd1266ea951ca, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 0
-        height: 0
-      withdraw: 0
+        x: 0.541
+        y: 0.473
+        width: 0.112
+        height: 0.268
+      depthWindow:
+        serializedVersion: 2
+        x: 0.519
+        y: 0.15
+        width: 0.089
+        height: 0.6
+      withdraw: 1
       light: 0
       flash: 0
       changeAmbience: 0
@@ -1811,10 +1817,16 @@ MonoBehaviour:
       image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.837
-        y: 0.185
-        width: 0.143
-        height: 0.546
+        x: 0.70
+        y: 0.05
+        width: 0.4
+        height: 1.94
+      depthWindow:
+        serializedVersion: 2
+        x: 0.51
+        y: 0.1
+        width: 0.44
+        height: 0.9
       withdraw: 0
       light: 0.26
       flash: 0
