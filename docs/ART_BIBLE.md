@@ -94,3 +94,24 @@ Dữ liệu M2 và generator M6 không có scene phòng ngủ để đổi. Phò
 Nam dùng mẫu 2 trong ZIP. Giữ kính chữ nhật, tóc rẽ và sơ mi ngà tay ngắn với quần tối ống thẳng. Bia dùng mẫu 4, đeo kính tròn, mặc áo polo sọc rêu–kem và đứng thấp hơn nhóm. Băng dùng mẫu 3, dáng gầy, vai hẹp và da sáng với áo thun cổ tròn cùng cardigan xanh xám. Bảo dùng ảnh mang tên “Nhân vật chính”, giữ tóc mái và gile len chàm với áo thun ngà.
 
 Trang phục bám phom sinh viên Việt Nam đầu những năm 2000 trong ảnh tham chiếu. Bốn sprite dựng toàn thân bằng chất vẽ tay dịu, giữ gấu quần và giày dép giản dị. Nam là góc nhìn của người chơi. Bia, Băng và Bảo dùng sprite cùng bộ khi hiện ở Màn 1–2. Khi đặt vào cảnh, căn chiều cao theo mặt sàn và vị trí camera. Bóng tiếp xúc và vùng bấm bám theo sprite.
+
+## Ma Việt trong không gian PAST (Nguyên tắc Uncanny — thay thế quy tắc cũ)
+
+> **Rút lại hai quy tắc cũ:** "bóng chạm sàn" và "đúng tỷ lệ người" cho vong — chúng làm vong trông như người sống đứng làm mẫu.
+
+**Câu thử 1 giây:** Nhìn vào cảnh trong **1 giây**; nếu người xem nghĩ *"một người đang đứng / đang tựa"* thì **HỎNG** — phải thấy *"có gì đó sai"*.
+
+1. **NHÒE/MỜ CÓ CHỦ Ý:** Vong có độ phân giải hiệu dụng thấp hơn nền (≈50%), Gaussian blur nhẹ (2–4 px ở 1080p), cạnh tan vào bóng tối, double exposure (bản chồng thứ hai lệch 6–12 px, độ đục 20–30%), hạt phim nặng hơn nền. Nhìn như ảnh chụp phơi sáng dài / ảnh hỏng.
+2. **GIẢI PHẪU SAI NHẸ:** Người lớn cao hơn chuẩn ~15–20%; cổ dài; đầu nghiêng 60–90° so với trục vai; cánh tay dài chạm gối; bàn tay dài; vai không đối xứng. Sai đủ để thấy "không đúng", không đến mức quái vật.
+3. **KHÔNG TIẾP XÚC THẬT:** Từ đầu gối trở xuống tan vào sương/bóng tối; KHÔNG bóng chạm sàn (hoặc bóng đổ sai hướng, hoặc không có bóng).
+4. **BỊ CHE BẰNG MÔI TRƯỜNG:** Thấy qua khe cửa, sau khung ảnh, sau tấm vải/màn muỗi, trong góc tối. KHÔNG vong nào hiện đủ toàn thân ở độ nét cao.
+5. **CHÌM, KHÔNG SÁNG:** Vong luôn tối hơn hoặc bằng nền xung quanh. Quần áo không có nếp rõ, là khối xám nhòe. Chỉ MỘT bộ phận được rõ hơn (bàn tay hoặc một mắt).
+6. **MẶT VÀ TẠO HÌNH VIỆT:** Mặt không bao giờ rõ (che bằng tóc/bóng/vệt xóa). Người Việt: tóc đen thẳng. Cấm nét Tây, cấm photoreal, cấm tư thế model, cấm Sadako đứng sáng giữa khung.
+7. **CHUYỂN ĐỘNG LÀ BẮT BUỘC:** Mọi lớp vong dùng `GhostPresentation` (rung nhẹ ±1–2 px, stutter 2–3 khung mỗi 4–8 giây, nhấp nháy độ đục 55–80%, trôi lệch double exposure; riêng vong nam PA-A có vai run và xoay đầu 3 khung khi dừng/rê chuột ≥3 giây; biến mất khi chuyển cảnh hoặc click vào vong; tôn trọng tùy chọn *Giảm nhấp nháy / rung*).
+
+### Đặc tả từng vong & Ảnh gia đình
+
+- **Vong mẹ:** Cao hơn người thật ~20%, cổ dài, đầu ngả hẳn 60–90° sang một vai, tóc đen thẳng dài chạm sàn thành khối đen liền che toàn bộ mặt, hai tay dài buông tới gối. Thân là khối xám nhạt nhòe (áo sơ mi cotton bạc màu không nếp rõ), vệt khô sẫm ở bụng chỉ gợi. Chân từ gối trở xuống tan vào sương/bóng. Chỉ bàn tay rõ hơn: trắng bệch, ngón dài, đặt lên mép cửa/khung ảnh; một tay kẹp chiếc áo cộc hoa nhí nhỏ của bé.
+- **Vong nam:** Không dùng dáng tựa cửa/tựa tường. Mặc sơ mi dài tay + quần âu + thắt lưng (không gile/vest). Nhòe, double exposure, chân tan trong bóng. *Phương án A (ưu tiên):* quay mặt vào góc tường, vai run nhẹ; đầu xoay chậm một góc quá lớn ra phía sau về phía người chơi (3 khung), mặt là vùng nhòe như bị cọ/xóa. *Phương án B:* chỉ thấy qua khe cửa hé (một vai, một cánh tay dài buông thõng, vệt khô sẫm ở hông áo, chân tan trong bóng).
+- **Vong nhi:** Nép sau mép cửa, nhòe hơn, hai tay hơi dài và gầy, chỉ thấy một mắt trũng và một bàn tay bám cạnh cửa rõ hơn, chân trần tan vào bóng; áo cộc hoa nhí, tóc đen hai chỏm lệch ướt dính trán.
+- **Ảnh gia đình (H3):** Giữ khung và chất liệu của `family-photo-erased.png` (mặt người cha đã bị xóa); thêm vết hỏng chủ ý (xước/ố nặng) lên mặt người mẹ hoặc bé. Giữ đúng ba thành viên của gia đình trong ảnh.

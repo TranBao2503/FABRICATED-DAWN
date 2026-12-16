@@ -64,10 +64,24 @@ namespace FabricatedDawn.CaseFile
                 bool pursuing = encounter.Phase == EncounterPhase.Pursue;
                 shadow.style.opacity = pursuing ? .38f : .12f;
                 stage.Insert(0, shadow);
+                encounterGhostPresentation?.Dispose();
+                encounterGhostPresentation = GhostPresentation.Attach(
+                    shadow,
+                    stage,
+                    artwork,
+                    new GhostPresentationOptions
+                    {
+                        reducedMotion = ReducedHorror,
+                        allowClickDismiss = true,
+                        baseOpacity = pursuing ? 0.76f : encounter.Phase == EncounterPhase.Staggered ? 0.56f : 0.64f
+                    });
                 shadow.schedule.Execute(() =>
                 {
                     shadow.EnableInClassList("fd-shadow-near", pursuing);
-                    shadow.style.opacity = pursuing ? .82f : encounter.Phase == EncounterPhase.Staggered ? .24f : .59f;
+                    if (ReducedHorror)
+                    {
+                        shadow.style.opacity = pursuing ? .72f : encounter.Phase == EncounterPhase.Staggered ? .24f : .59f;
+                    }
                 }).StartingIn(20);
             }
             if (encounter.Phase != EncounterPhase.Caught) return;

@@ -120,7 +120,7 @@ MonoBehaviour:
   - sceneId: M7_LIVING
     after: horror:H7_RETURN_PHOTO
     until: 
-    sprite: {fileID: 21300000, guid: a47b9475852b47ef9039dcf117fd378d, type: 3}
+    sprite: {fileID: 21300000, guid: 3a69ee8a1d3b4cba87d4015dfd861205, type: 3}
     bounds:
       serializedVersion: 2
       x: 0.45
@@ -390,20 +390,20 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng ho nh\u1ECF ngay sau l\u01B0ng."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: adfc485d89a94922ae7cd1266ea951ca, type: 3}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e01, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.541
-        y: 0.473
-        width: 0.112
-        height: 0.268
+        x: 0.533
+        y: 0.396
+        width: 0.114
+        height: 0.351
       depthWindow:
         serializedVersion: 2
-        x: 0.519
-        y: 0.15
-        width: 0.089
-        height: 0.6
-      withdraw: 1
+        x: 0.525
+        y: 0.385
+        width: 0.11
+        height: 0.367
+      withdraw: 0
       light: 0
       flash: 0
       changeAmbience: 0
@@ -1149,13 +1149,19 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 b\xF3ng tr\xEAn t\u01B0\u1EDDng. Ti\u1EBFng d\xE9p d\u1EEBng khi \u0111\xE8n l\u1ECBm."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e03, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.58
-        y: 0.24
-        width: 0.12
-        height: 0.5
+        x: 0.755
+        y: 0.105
+        width: 0.237
+        height: 0.72
+      depthWindow:
+        serializedVersion: 2
+        x: 0.75
+        y: 0.096
+        width: 0.231
+        height: 0.74
       withdraw: 0
       light: 0.34
       flash: 0
@@ -1362,20 +1368,20 @@ MonoBehaviour:
       pitch: 1
       caption: "C\xF3 ti\u1EBFng h\u1EAFt x\xEC. B\xF3ng \xE1o vest l\xF9i qua m\xE9p c\u1EEDa."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 1a33c8ecc9bcc484b97fdfd17dc343f7, type: 3}
+      image: {fileID: 21300000, guid: 544b0567dafd4eaa9a7d202e029d9e02, type: 3}
       bounds:
         serializedVersion: 2
-        x: 0.468
-        y: 0.252
-        width: 0.08
-        height: 0.485
+        x: 0.474
+        y: 0.105
+        width: 0.126
+        height: 0.69
       depthWindow:
         serializedVersion: 2
-        x: 0.441
-        y: 0.17
-        width: 0.112
-        height: 0.562
-      withdraw: 1
+        x: 0.446
+        y: 0.105
+        width: 0.119
+        height: 0.695
+      withdraw: 0
       light: 0
       flash: 0
       changeAmbience: 0
@@ -1804,7 +1810,7 @@ MonoBehaviour:
     storyCue: 1
     blocksInput: 0
     checkpointAfter: 0
-    jumpScare: 1
+    jumpScare: 0
     dread: 9
     finishFlag: 
     steps:
@@ -1814,19 +1820,13 @@ MonoBehaviour:
       pitch: 1
       caption: "Ti\u1EBFng ru s\xE1t b\xEAn. B\xE0 \u1EA5y th\u1EA5y m\xECnh r\u1ED3i."
       cutaway: {fileID: 0}
-      image: {fileID: 21300000, guid: 0c699bb775c9470085ace032cf0a768e, type: 3}
+      image: {fileID: 0}
       bounds:
         serializedVersion: 2
-        x: 0.70
-        y: 0.05
-        width: 0.4
-        height: 1.94
-      depthWindow:
-        serializedVersion: 2
-        x: 0.51
-        y: 0.1
-        width: 0.44
-        height: 0.9
+        x: 0
+        y: 0
+        width: 0
+        height: 0
       withdraw: 0
       light: 0.26
       flash: 0
