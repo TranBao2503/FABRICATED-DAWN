@@ -93,19 +93,26 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.08
-        y: 0.32
-        width: 0.17
-        height: 0.35
+        x: 0.336
+        y: 0.394
+        width: 0.058
+        height: 0.256
       visualClass: friend
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 7fba3943ada34995808975272b508f20, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.08
-        y: 0.32
-        width: 0.17
-        height: 0.35
-      stickFigure: 1
+        x: 0.297
+        y: 0.376
+        width: 0.136
+        height: 0.31
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.3365
+        y: 0.675
+        width: 0.057
+        height: 0.022
+      stickFigure: 0
       characterTag: Bia
       requiredClues: []
       opensPastDoor: 0
@@ -142,19 +149,26 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.3
-        y: 0.32
-        width: 0.17
-        height: 0.35
+        x: 0.4615
+        y: 0.348
+        width: 0.061
+        height: 0.308
       visualClass: friend
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: bdaa2198780f4f5b883ed1d4736e98a9, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.3
-        y: 0.32
-        width: 0.17
-        height: 0.35
-      stickFigure: 1
+        x: 0.426
+        y: 0.33
+        width: 0.132
+        height: 0.362
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.4635
+        y: 0.681
+        width: 0.057
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u0103ng"
       requiredClues: []
       opensPastDoor: 0
@@ -191,19 +205,26 @@ MonoBehaviour:
       kind: 0
       bounds:
         serializedVersion: 2
-        x: 0.52
-        y: 0.32
-        width: 0.17
-        height: 0.35
+        x: 0.6035
+        y: 0.36
+        width: 0.069
+        height: 0.3
       visualClass: friend
-      artwork: {fileID: 0}
+      artwork: {fileID: 21300000, guid: 41eca81d8cd44802b187106eb554262a, type: 3}
       artworkBounds:
         serializedVersion: 2
-        x: 0.52
-        y: 0.32
-        width: 0.17
-        height: 0.35
-      stickFigure: 1
+        x: 0.562
+        y: 0.342
+        width: 0.152
+        height: 0.354
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.6065
+        y: 0.685
+        width: 0.063
+        height: 0.022
+      stickFigure: 0
       characterTag: "B\u1EA3o"
       requiredClues: []
       opensPastDoor: 0

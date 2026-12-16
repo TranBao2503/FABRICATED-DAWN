@@ -88,3 +88,9 @@ Dùng `BEDROOM_1` cho cửa xanh, `BEDROOM_2` cho cửa gỗ cạnh WC. Tiền t
 | M8 | `M8_BEDROOM_1_PAST`, `M8_BEDROOM_2_PHOTO_PAST` | Phòng bé dùng lại nền M7. Góc ảnh dùng nền phòng 2 |
 
 Dữ liệu M2 và generator M6 không có scene phòng ngủ để đổi. Phòng 2 PRESENT hiện chưa có scene riêng. `M8_STUDY` dùng nền phòng khách PAST và có điểm neo riêng. Giữ ID đó đến khi xác định lớp không gian M8 của điểm neo.
+
+## Bốn sinh viên
+
+Nam dùng mẫu 2 trong ZIP. Giữ kính chữ nhật, tóc rẽ và sơ mi ngà tay ngắn với quần tối ống thẳng. Bia dùng mẫu 4, đeo kính tròn, mặc áo polo sọc rêu–kem và đứng thấp hơn nhóm. Băng dùng mẫu 3, dáng gầy, vai hẹp và da sáng với áo thun cổ tròn cùng cardigan xanh xám. Bảo dùng ảnh mang tên “Nhân vật chính”, giữ tóc mái và gile len chàm với áo thun ngà.
+
+Trang phục bám phom sinh viên Việt Nam đầu những năm 2000 trong ảnh tham chiếu. Bốn sprite dựng toàn thân bằng chất vẽ tay dịu, giữ gấu quần và giày dép giản dị. Nam là góc nhìn của người chơi. Bia, Băng và Bảo dùng sprite cùng bộ khi hiện ở Màn 1–2. Khi đặt vào cảnh, căn chiều cao theo mặt sàn và vị trí camera. Bóng tiếp xúc và vùng bấm bám theo sprite.
