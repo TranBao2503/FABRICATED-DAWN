@@ -1,0 +1,10 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "All 16 approved boilerplate paths are absent.",
+        "Only the six tracked companion meta paths were removed.",
+        "Unity AssetDatabase has no assets or folders under the eight stray imported roots.",
+        "The active Game project and campaign still resolve."
+    ],
+    "failed": []
+}

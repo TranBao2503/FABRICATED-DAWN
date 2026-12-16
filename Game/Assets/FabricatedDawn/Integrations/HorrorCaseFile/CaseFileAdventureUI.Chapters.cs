@@ -8,6 +8,10 @@ namespace FabricatedDawn.CaseFile
     {
         public AdventureCampaignDefinition campaign;
         public AdventureChapterDefinition chapter;
+#if UNITY_EDITOR
+        [Tooltip("Standalone development scene with its own checkpoint directory. Keep this scene out of build settings.")]
+        public bool standaloneChapterPreview;
+#endif
         private AdventureDefinition runtimeContent;
         private bool chapterLoading;
         private bool chapterPreview;
@@ -17,6 +21,9 @@ namespace FabricatedDawn.CaseFile
         private sealed class ChapterTransfer
         {
             public string contentId, roomId, checkpoint, selectedItem, feedback, checkpointPath;
+#if UNITY_EDITOR
+            public System.Collections.Generic.Dictionary<string, float> isolatedHorrorSettings;
+#endif
         }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -45,6 +52,9 @@ namespace FabricatedDawn.CaseFile
             saves = new CheckpointStore(transfer.checkpointPath, content.contentId);
             if (!string.IsNullOrEmpty(transfer.selectedItem)) session.SelectItem(transfer.selectedItem);
             feedback = transfer.feedback;
+#if UNITY_EDITOR
+            isolatedHorrorSettings = transfer.isolatedHorrorSettings;
+#endif
             return true;
         }
 
@@ -53,15 +63,24 @@ namespace FabricatedDawn.CaseFile
             session = new AdventureSession(content);
 #if UNITY_EDITOR
             // Opening a chapter directly in the Editor is a preview, not a chapter-select feature in the game.
-            if (chapterPreview)
+            if (chapterPreview || standaloneChapterPreview)
                 session.Restore(chapter.editorPreviewCheckpoint);
 #endif
-            feedback = "Bắt đầu hành trình của Nam.";
+            session.Horror.Enter(null);
+            feedback = session.CurrentRoom.chapter is 7 or 8 && !string.IsNullOrWhiteSpace(session.CurrentRoom.description)
+                ? session.CurrentRoom.description : "Bắt đầu hành trình của Nam.";
             Show(CaseFileScreen.Hud);
         }
 
         private void RestartGame()
         {
+#if UNITY_EDITOR
+            if (standaloneChapterPreview)
+            {
+                BeginCurrentChapter();
+                return;
+            }
+#endif
             chapterPreview = false;
             session = new AdventureSession(content);
             feedback = "Bắt đầu hành trình của Nam.";
@@ -77,11 +96,23 @@ namespace FabricatedDawn.CaseFile
             if (destination == chapter) return;
             pendingChapter = new ChapterTransfer {
                 contentId = content.contentId, roomId = session.CurrentRoom.id,
-                checkpoint = session.Story.CaptureCheckpoint(), selectedItem = session.SelectedItemId,
+                checkpoint = session.CaptureCheckpoint(), selectedItem = session.SelectedItemId,
                 feedback = feedback, checkpointPath = saves.FilePath
             };
+#if UNITY_EDITOR
+            pendingChapter.isolatedHorrorSettings = isolatedHorrorSettings;
+#endif
             chapterLoading = true;
-            try { SceneManager.LoadSceneAsync(destination.scenePath, LoadSceneMode.Single); }
+            try
+            {
+#if UNITY_EDITOR
+                if (standaloneChapterPreview)
+                    UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(destination.scenePath,
+                        new LoadSceneParameters(LoadSceneMode.Single));
+                else
+#endif
+                    SceneManager.LoadSceneAsync(destination.scenePath, LoadSceneMode.Single);
+            }
             catch { chapterLoading = false; pendingChapter = null; throw; }
         }
 

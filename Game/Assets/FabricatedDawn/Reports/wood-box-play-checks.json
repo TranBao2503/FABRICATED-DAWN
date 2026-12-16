@@ -1,0 +1,13 @@
+{
+    "unityVersion": "6000.6.6f1",
+    "passed": [
+        "The Unity scene, controllers, UI templates, room sprites and item icons resolve.",
+        "Standalone entry is PastEnclosed with a broken sanctuary and no imported M5/M6 choices or items.",
+        "P7.1 requires inspecting the underside and recording the separate study note before seeing the rails.",
+        "The rails stop at collisions. Four legal drags release the lock. Continue kept the partway rail positions.",
+        "A wrong petal resets just the flower. Petals, open lid and one-time horror persist across Continue.",
+        "The original notebook is readable from the opened box, with no forced clue or horror over the text.",
+        "An older M7 checkpoint that already read the notebook preserves its progress."
+    ],
+    "failed": []
+}

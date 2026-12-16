@@ -17,5 +17,5 @@ MonoBehaviour:
   origin: 2
   pastOnly: 1
   uses: 1
-  purpose: "L\xE0m kh\u1EF1ng vong v\u1EE3/ch\u1ED3ng t\u1EA1i \u0111i\u1EC3m t\u01B0\u01A1ng t\xE1c; kh\xF4ng h\u1EA1i vong nhi, kh\xF4ng gi\u1EBFt boss."
-  icon: {fileID: 0}
+  purpose: "C\xE1n g\u1ED7 c\xF3 m\u1ED9t v\u1EBFt s\u1EABm, gi\u1ED1ng v\u1EBFt Nam v\u1EEBa th\u1EA5y trong ph\xF2ng."
+  icon: {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}

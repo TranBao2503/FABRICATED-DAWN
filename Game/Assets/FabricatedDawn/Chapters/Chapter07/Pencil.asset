@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5ecf328d27a35c41bdf6629e42c8f2c, type: 3}
+  m_Name: Pencil
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.ItemDefinition
+  id: ITEM_PENCIL
+  displayName: "Ch\u1ED1t g\u1ED7 \u0111\u1ED3 ch\u01A1i"
+  origin: 1
+  pastOnly: 1
+  uses: 1
+  purpose: "\u0110o\u1EA1n ch\u1ED1t g\u1ED7 ng\u1EAFn nh\u1EB7t tr\xEAn b\xE0n c\u1EE7a b\xE9. Hai \u0111\u1EA7u c\xF2n nguy\xEAn s\xE1u c\u1EA1nh."
+  icon: {fileID: 21300000, guid: 811a4b8f8aef21f4694f0c4b8181d4da, type: 3}

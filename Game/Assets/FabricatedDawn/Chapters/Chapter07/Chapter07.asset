@@ -1,0 +1,5117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2006173a7e3ddc64b97823ec4a0bd8ab, type: 3}
+  m_Name: Chapter07
+  m_EditorClassIdentifier: FabricatedDawn.Runtime::FabricatedDawn.AdventureChapterDefinition
+  number: 7
+  title: "S\u1EF1 th\u1EADt b\u1ECB ch\xF4n gi\u1EA5u"
+  scenePath: Assets/FabricatedDawn/Chapters/Chapter07/Chapter07.unity
+  entryRoomId: M7_CARE_CORNER
+  rooms:
+  - id: M7_CARE_CORNER
+    title: "G\xF3c ch\u0103m b\xE9"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: "M\u1ED9t l\u1EDBp b\u1EE5i n\u1EB1m d\xE0y tr\xEAn n\xF3c t\u1EE7. Gi\u1EEFa l\u1EDBp b\u1EE5i v\u1EABn th\u1EA5y chi\u1EBFc h\u1ED9p s\u01A1n hoa."
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 0}
+    pastBackground: {fileID: 21300000, guid: 09c2c6900d7849c438c1e2de8d3bb31e, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_WOOD_BOX
+      label: "H\u1ED9p g\u1ED7"
+      kind: 10
+      bounds:
+        serializedVersion: 2
+        x: 0.327
+        y: 0.019
+        width: 0.094
+        height: 0.113
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: a3f08824dceb58d44a92e2248b5c3200, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.3433594
+        y: 0.039019644
+        width: 0.06128123
+        height: 0.08698036
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.342
+        y: 0.111
+        width: 0.072
+        height: 0.022
+      artworkTint: {r: 0.9254902, g: 0.90588236, b: 0.84313726, a: 1}
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: P7_1_WOOD_BOX
+      alternateArtwork: {fileID: 21300000, guid: 76ba028e5ddbcce43bdb531ec6ce0dac, type: 3}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0.3433594
+        y: 0.009000003
+        width: 0.06128123
+        height: 0.117
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: P7_1_WOOD_BOX
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "B\u1EE5i b\xE1m d\xE0y quanh m\xE9p n\u1EAFp. Ch\u1ED7 t\u1EA5m kh\xF3a \u0111\u1ED3ng l\u1EA1i m\xF2n nh\u1EB5n."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_LOG
+      label: "S\u1ED5 ghi c\u01A1n s\u1ED1t"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.682
+        y: 0.697
+        width: 0.057
+        height: 0.046
+      visualClass: investigation-target wood-box-notebook
+      artwork: {fileID: 21300000, guid: 4565e3dabffb40139cfff2e4bde0c985, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.685
+        y: 0.6612657
+        width: 0.046
+        height: 0.08173432
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.687
+        y: 0.729
+        width: 0.047
+        height: 0.013
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -8
+      artworkDepth: 0.49
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: P7_1_WOOD_BOX
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: P7_1_WOOD_BOX
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "Hai trang g\u1EA5p g\xF3c. Ng\u01B0\u1EDDi vi\u1EBFt ghi c\u1EA3 gi\u1EDD \u0111o l\u1EABn nh\u1EEFng l\xFAc b\xE9 tr\u1EDF m\xECnh."
+        surfaces:
+        - label: "Trong s\u1ED5"
+          artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
+          documentId: fever-notebook
+          observations:
+          - label: "D\xF2ng 20 gi\u1EDD 40"
+            clueId: M7_FEVER_LOG
+            target:
+              serializedVersion: 2
+              x: 0.36
+              y: 0.22
+              width: 0.26
+              height: 0.23
+            cue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
+        - label: "B\xECa sau"
+          artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
+          documentId: filing-slip
+          observations:
+          - label: "Gi\u1EA5y k\u1EB9p b\xECa"
+            clueId: M7_FILING_TAG
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xF3 trang ng\u01B0\u1EDDi vi\u1EBFt \u1EA5n b\xFAt \u0111\u1EBFn h\u1EB1n sang m\u1EB7t kia."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_PENCIL
+      label: "Ch\u1ED1t g\u1ED7 \u0111\u1ED3 ch\u01A1i"
+      kind: 1
+      bounds:
+        serializedVersion: 2
+        x: 0.735
+        y: 0.71
+        width: 0.04
+        height: 0.036
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 811a4b8f8aef21f4694f0c4b8181d4da, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.73700005
+        y: 0.7188304
+        width: 0.032
+        height: 0.023169573
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.742
+        y: 0.729
+        width: 0.028
+        height: 0.014
+      artworkTint: {r: 0.92156863, g: 0.8666667, b: 0.7490196, a: 1}
+      artworkRotation: 8
+      artworkDepth: 0.77
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: ba27bd9eb8a138142ba21c6e2e23ada2, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1ED9t c\xE1i ch\u1ED1t r\u1EDDi t\u1EEB \u0111\u1ED3 ch\u01A1i. Hai \u0111\u1EA7u \u0111\u1EC1u c\xF3 s\xE1u c\u1EA1nh."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CARE_EXIT
+      label: "Ra chi\u1EBFu ngh\u1EC9"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.517
+        y: 0.109
+        width: 0.134
+        height: 0.635
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LANDING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ra chi\u1EBFu ngh\u1EC9."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_CARE_DRAWING
+      label: "H\xECnh v\u1EBD d\u01B0\u1EDBi l\u1EDBp s\u01A1n"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.71
+        y: 0.293
+        width: 0.216
+        height: 0.304
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "H\xECnh v\u1EBD c\u1EE7a m\u1ED9t \u0111\u1EE9a b\xE9... l\u1ED9 ra d\u01B0\u1EDBi l\u1EDBp s\u01A1n bong."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CARE_BOWL
+      label: "B\xE1t men \xFAp s\u1EA5p"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.487
+        y: 0.824
+        width: 0.065
+        height: 0.076
+      visualClass: 
+      artwork: {fileID: 21300000, guid: 355766f7c6d7f5c4787f905ce96e1e56, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.4935
+        y: 0.82812184
+        width: 0.051
+        height: 0.061878137
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.494
+        y: 0.875
+        width: 0.053
+        height: 0.024
+      artworkTint: {r: 0.85882354, g: 0.85490197, b: 0.76862746, a: 1}
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Chi\u1EBFc b\xE1t \xFAp tr\xEAn n\u1EC1n. V\xE0nh men xanh m\u1EBB m\u1EA5t m\u1ED9t mi\u1EBFng."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CARE_RABBIT
+      label: "Th\u1ECF b\xF4ng tr\xEAn gi\u01B0\u1EDDng"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.161
+        y: 0.714
+        width: 0.068
+        height: 0.104
+      visualClass: 
+      artwork: {fileID: 21300000, guid: 2c1188c621ab4b108b4b05567172214f, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.16549999
+        y: 0.7121668
+        width: 0.059
+        height: 0.104833156
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.174
+        y: 0.795
+        width: 0.044
+        height: 0.024
+      artworkTint: {r: 0.8666667, g: 0.8392157, b: 0.75686276, a: 1}
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1ED9t tai th\u1ECF b\u1ECB \xE9p qu\u0103n. Ch\u1ED7 l\xF4ng d\u01B0\u1EDBi c\u1EB1m \u0111\xE3 s\u1EDDn."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_LANDING
+    title: "Chi\u1EBFu ngh\u1EC9 t\u1EA7ng hai"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 21300000, guid: 060c3d707548e2d47bcb9fe18188c811, type: 3}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_TO_STUDY
+      label: "V\xE0o ph\xF2ng c\xF3 b\xE0n gi\u1EA5y"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.42
+        y: 0.14
+        width: 0.12
+        height: 0.6
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_STUDY
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\u1EEDa n\xE2u m\u1EDF v\xE0o c\u0103n ph\xF2ng c\xF3 b\xE0n gi\u1EA5y."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_LANDING_CARE
+      label: "V\xE0o ph\xF2ng b\xE9"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.429
+        y: 0.1
+        width: 0.142
+        height: 0.66
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_COMPLICITY_RECONCILED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_CARE_CORNER
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xE1i gi\u01B0\u1EDDng th\u1EA5p qu\xE1. M\xE0n v\u1EABn m\u1EAFc \u1EDF \u0111\u1EA7u gi\u01B0\u1EDDng."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 1
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_TO_MEMORY
+      label: "Tr\u1EDF l\u1EA1i c\u0103n ph\xF2ng nh\u1ECF"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.429
+        y: 0.1
+        width: 0.142
+        height: 0.66
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_COMPLICITY_RECONCILED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_MEMORY
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "V\u1EABn l\xE0 c\u0103n ph\xF2ng \u1EA5y, nh\u01B0ng d\u01B0\u1EDBi b\xE0n c\xF3 th\xEAm gi\u1EA5y r\u01A1i."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 1
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_LANDING_DOWN
+      label: "Xu\u1ED1ng c\u1EA7u thang"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.735
+        y: 0.56
+        width: 0.25
+        height: 0.3
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LIVING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Xu\u1ED1ng c\u1EA7u thang."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_LIVING
+    title: "Ph\xF2ng kh\xE1ch"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    pastBackground: {fileID: 21300000, guid: 0a6a9c55379b738449a5cfa4f3d9c243, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_ACCOUNT
+      label: "S\u1ED5 ch\xE9p l\u1EDDi k\u1EC3"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.38578126
+        y: 0.76824003
+        width: 0.047437504
+        height: 0.04476
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 4565e3dabffb40139cfff2e4bde0c985, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.382
+        y: 0.744
+        width: 0.055
+        height: 0.063
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39284438
+        y: 0.79700005
+        width: 0.03331125
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -8
+      artworkDepth: 0.52
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "Nam ghi l\u1EA1i c\xE2u b\xE0 n\xF3i v\u1EC1 bu\u1ED5i s\xE1ng m\u01B0\u1EDDi t\xE1m, gi\u1EEF nguy\xEAn c\xE1ch b\xE0 k\u1EC3."
+        surfaces:
+        - label: "L\u1EDDi b\xE0"
+          artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
+          documentId: grandmother-account
+          observations:
+          - label: "Hai c\xE2u ghi nguy\xEAn l\u1EDDi"
+            clueId: M7_HOSPITAL_ACCOUNT
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\xECnh ch\xE9p nguy\xEAn l\u1EDDi b\xE0, k\u1EC3 c\u1EA3 ch\u1ED7 b\xE0 ng\u1EADp ng\u1EEBng."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_FEVER_BOARD
+      label: "\u0110\u1ED1i chi\u1EBFu l\u1EA7n \u0111i vi\u1EC7n"
+      kind: 6
+      bounds:
+        serializedVersion: 2
+        x: 0.53939307
+        y: 0.774
+        width: 0.052213892
+        height: 0.042999998
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.544
+        y: 0.749
+        width: 0.043
+        height: 0.062
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.5465995
+        y: 0.801
+        width: 0.037801057
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: 4
+      artworkDepth: 0.5
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M7_FEVER_LOG
+      - M7_HOSPITAL_ACCOUNT
+      - M7_VISIT_RECORD
+      - M7_MEDICINE
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_FEVER_RECONCILED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M7_FEVER_CONCLUSION
+      dialogueId: 
+      evidencePuzzle:
+        prompt: "S\xE1ng m\u01B0\u1EDDi t\xE1m c\xF3 di\u1EC5n ra nh\u01B0 b\xE0 k\u1EC3 kh\xF4ng? So l\u1EDDi b\xE0 v\u1EDBi gi\u1EA5y ph\xF2ng kh\xE1m v\xE0 v\u1EC9 thu\u1ED1c."
+        hint: 
+        hints:
+        - "T\xECm l\u1EDDi k\u1EC3 nh\u1EAFc \u0111\u1EBFn s\xE1ng m\u01B0\u1EDDi t\xE1m."
+        - "\u0110\u1ECDc ri\xEAng t\u1EDD h\u1EB9n v\xE0 trang ghi nh\u1EEFng ng\u01B0\u1EDDi \u0111\xE3 t\u1EDBi."
+        - "So nguy\xEAn l\u1EDDi b\xE0, d\xF2ng ti\u1EBFp nh\u1EADn v\xE0 ph\u1EA7n ch\u1EEF c\xF2n l\u1EA1i tr\xEAn v\u1EC9."
+        incorrectResponse: "C\xF3 l\u1ECBch h\u1EB9n ch\u01B0a \u0111\u1EE7 ch\u1EE9ng minh b\xE9 \u0111\xE3 \u0111\u1EBFn. Xem ph\xF2ng kh\xE1m ghi g\xEC v\u1EC1 l\u01B0\u1EE3t \u0111\xF3."
+        artwork: {fileID: 0}
+        options:
+        - id: as_told
+          label: "B\xE9 \u0111\xE3 \u0111\u01B0\u1EE3c kh\xE1m nh\u01B0 l\u1EDDi b\xE0 k\u1EC3. V\u1EC9 thu\u1ED1c l\xE0 ph\u1EA7n ph\xF2ng kh\xE1m c\u1EA5p."
+          incorrectResponse: "T\u1EADp h\u1ED3 s\u01A1 c\xF3 c\u1EA3 m\u1EE5c l\u1EA5y h\u1EB9n v\xE0 m\u1EE5c ti\u1EBFp nh\u1EADn. Hai m\u1EE5c n\xE0y ghi c\xF9ng m\u1ED9t vi\u1EC7c hay hai vi\u1EC7c kh\xE1c nhau?"
+        - id: elsewhere
+          label: "B\xE9 \u0111\u01B0\u1EE3c \u0111\u01B0a t\u1EDBi ch\u1ED7 kh\xE1c, n\xEAn t\u1EADp n\xE0y kh\xF4ng ghi l\u1EA7n kh\xE1m."
+          incorrectResponse: "Gi\u1EA3 thuy\u1EBFt n\xE0y c\u1EA7n d\u1EA5u c\u1EE7a n\u01A1i kh\xE1m kh\xE1c. \u0110\u1ECDc l\u1EA1i ph\u1EA7n b\u1ECB c\u1EAFt v\xE0 ph\u1EA7n c\xF2n in \u0111\u01B0\u1EE3c tr\xEAn v\u1EC9."
+        - id: conflict
+          label: "C\xF3 gi\u1EA5y h\u1EB9n, nh\u01B0ng s\u1ED5 ti\u1EBFp nh\u1EADn kh\xF4ng x\xE1c nh\u1EADn l\u1EA7n kh\xE1m b\xE0 k\u1EC3. V\u1EC9 c\u0169ng kh\xF4ng cho bi\u1EBFt thu\u1ED1c t\u1EEB \u0111\xE2u."
+          incorrectResponse: 
+        answer:
+        - conflict
+        links:
+        - question: "Ai \u0111\xE3 n\xF3i r\u1EB1ng l\u1EA7n kh\xE1m ho\xE0n t\u1EA5t?"
+          candidates:
+          - M7_FEVER_LOG
+          - M7_HOSPITAL_ACCOUNT
+          - M7_FILING_TAG
+          answerClue: M7_HOSPITAL_ACCOUNT
+          incorrectResponse: "D\xF2ng ghi c\u01A1n s\u1ED1t v\xE0 s\u1ED1 t\u1EADp kh\xF4ng ghi l\u1EA1i l\u1EDDi b\xE0 v\u1EC1 l\u1EA7n \u0111i kh\xE1m."
+        - question: "Chi ti\u1EBFt n\xE0o ki\u1EC3m tra \u0111\u01B0\u1EE3c vi\u1EC7c \u0111\xE3 \u0111\u1EBFn kh\xE1m?"
+          candidates:
+          - M7_MEDICINE
+          - M7_VISIT_RECORD
+          - M7_FILING_TAG
+          answerClue: M7_VISIT_RECORD
+          incorrectResponse: "Ch\u1ED7 ghi s\u1ED1 t\u1EADp ch\u01B0a cho bi\u1EBFt b\xE9 \u0111\xE3 t\u1EDBi. H\xE3y t\xECm d\xF2ng ti\u1EBFp nh\u1EADn."
+        - question: "V\u1EADt n\xE0o cho bi\u1EBFt gi\u1EDBi h\u1EA1n khi x\xE1c \u0111\u1ECBnh ngu\u1ED3n thu\u1ED1c?"
+          candidates:
+          - M7_FEVER_LOG
+          - M7_MEDICINE
+          - M7_HOSPITAL_ACCOUNT
+          answerClue: M7_MEDICINE
+          incorrectResponse: "T\xECm ph\u1EA7n ch\u1EEF Nam \u0111\u1ECDc ngay tr\xEAn g\xF3i thu\u1ED1c."
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_FEVER_RECONCILED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "L\u1EDDi b\xE0 v\xE0 d\xF2ng ti\u1EBFp nh\u1EADn n\xF3i kh\xE1c nhau. Tr\xEAn g\xE1c v\u1EEBa \u0111\u1ED9ng m\u1ED9t ti\u1EBFng."
+      lockedResponse: "M\xECnh c\u1EA7n ghi l\u1EA1i l\u1EDDi b\xE0 v\xE0 nh\u1EEFng g\xEC c\xF2n \u0111\u1ECDc \u0111\u01B0\u1EE3c tr\xEAn gi\u1EA5y t\u1EDD, v\u1EC9 thu\u1ED1c."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_DIVORCE_OPEN
+      label: "T\u1EDD gi\u1EA5y d\u01B0\u1EDBi khay g\u1ED7"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.463386
+        y: 0.49995
+        width: 0.033227984
+        height: 0.034050003
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.457
+        y: 0.483
+        width: 0.046
+        height: 0.045
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.47002283
+        y: 0.518
+        width: 0.019954305
+        height: 0.01125
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 10
+      artworkDepth: 0.49
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: M7_LETTER
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "T\u1EDD gi\u1EA5y g\u1EA5p ri\xEAng n\u1EB1m d\u01B0\u1EDBi khay g\u1ED7. C\xF3 n\xE9t b\xFAt \u0111\xE8 l\xEAn ch\u1ED7 g\u1EA1ch x\xF3a."
+        surfaces:
+        - label: "M\u1EB7t c\xF3 ch\u1EEF"
+          artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+          documentId: divorce-sheet
+          observations:
+          - label: "Ghi ch\xFA b\xEAn l\u1EC1"
+            clueId: M7_DIVORCE_NOTE
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "T\u1EDD gi\u1EA5y \u0111\u01B0\u1EE3c g\u1EA5p g\u1ECDn, nh\xE9t ri\xEAng d\u01B0\u1EDBi khay."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_MACHINE
+      label: "M\xE1y cassette"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: pickup:ITEM_CASSETTE
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Khay \u0111ang tr\u1ED1ng. M\u1EA5y n\xFAt tr\xEAn m\xE1y v\u1EABn b\u1EA5m xu\u1ED1ng \u0111\u01B0\u1EE3c."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TAPE_REPAIR
+      label: "Qu\u1EA5n l\u1EA1i \u0111o\u1EA1n b\u0103ng ch\xF9ng"
+      kind: 2
+      bounds:
+        serializedVersion: 2
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: pickup:ITEM_CASSETTE
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_TAPE_REPAIRED
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: ba27bd9eb8a138142ba21c6e2e23ada2, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: 07580b01fcdf202418b68c497b388203, type: 3}
+      destinationRoom: 
+      solvesPuzzle: M7_TAPE_REPAIRED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u0110o\u1EA1n b\u0103ng ch\xF9ng \u0111\xE3 n\u1EB1m g\u1ECDn trong l\xF5i."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TAPE_LOAD
+      label: "\u0110\u1EB7t b\u0103ng v\xE0o m\xE1y"
+      kind: 2
+      bounds:
+        serializedVersion: 2
+        x: 0.44523215
+        y: 0.69944996
+        width: 0.08053572
+        height: 0.096549995
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: d8de60c75c9087048af6baa20d41c74c, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45328823
+        y: 0.78
+        width: 0.06442357
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_TAPE_REPAIRED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_TAPE_LOADED
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 402813cb987bb0e40a7e3c7f72c30de7, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: 443033009a63d2f438ad1e8553247ba9, type: 3}
+      destinationRoom: 
+      solvesPuzzle: M7_TAPE_LOADED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Cu\u1ED9n b\u0103ng n\u1EB1m v\u1EEBa khay. N\u1EAFp \u0111\xE3 kh\xE9p."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TAPE_PLAY
+      label: "B\u1EADt m\xE1y cassette"
+      kind: 4
+      bounds:
+        serializedVersion: 2
+        x: 0.4452441
+        y: 0.69944996
+        width: 0.080511786
+        height: 0.096549995
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 6f09e3ed0b232dd49b1f9729e544f0f4, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.447
+        y: 0.695
+        width: 0.077
+        height: 0.095
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.45329946
+        y: 0.78
+        width: 0.064401075
+        height: 0.014
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -1
+      artworkDepth: 0.89
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_TAPE_LOADED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: M7_TAPE_TRANSCRIPT
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: bd9628c2f46b94a41af49d6a556368c0, type: 3}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Cu\u1ED9n b\u0103ng b\u1EAFt \u0111\u1EA7u quay. C\xF3 ti\u1EBFng ng\u01B0\u1EDDi trong ti\u1EBFng r\xE8."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_LIVING_STAIRS
+      label: "L\xEAn chi\u1EBFu ngh\u1EC9"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.749
+        y: 0.11
+        width: 0.232
+        height: 0.76
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LANDING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "L\xEAn chi\u1EBFu ngh\u1EC9."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_LIVING_KITCHEN
+      label: "V\xE0o b\u1EBFp"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.535
+        y: 0.206
+        width: 0.114
+        height: 0.431
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_KITCHEN
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "V\xE0o b\u1EBFp."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_LOOK_SHIFTED
+      label: "Khung \u1EA3nh \u0111\xE3 d\u1ECBch"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.474
+        y: 0.425
+        width: 0.057
+        height: 0.11
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: horror:H7_RETURN_PHOTO
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: interaction:M7_LOOK_SHIFTED
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u01A0, khung \u1EA3nh l\u1EC7ch h\u1EB3n kh\u1ECFi v\u1EBFt b\u1EE5i."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_KITCHEN
+    title: "B\u1EBFp v\xE0 k\u1EC7 \u0111\u1ED3 y t\u1EBF"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: da44ae8748e528c408974c623bbb721c, type: 3}
+    pastBackground: {fileID: 21300000, guid: da44ae8748e528c408974c623bbb721c, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_WRAPPER
+      label: "H\u1ED9p thi\u1EBFc s\xE1t ch\u1ED7 r\u1EEDa"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.327
+        y: 0.444
+        width: 0.065
+        height: 0.082
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: c36feed32387cfc4495731152de0abd8, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.339
+        y: 0.451
+        width: 0.045
+        height: 0.073
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.342
+        y: 0.507
+        width: 0.04
+        height: 0.012
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: 4
+      artworkDepth: 0.82
+      artworkAfterClue: M7_MED_KEY_SPOT
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 21300000, guid: af92eeb1106e3124791b60b58ba9d8eb, type: 3}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0.336
+        y: 0.42
+        width: 0.054
+        height: 0.101
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "N\u1EAFp thi\u1EBFc kh\xE9p l\u1EC7ch. L\u1EADt m\u1EB7t v\u1EC9 r\u1ED3i xem b\xEAn d\u01B0\u1EDBi l\u1EDBp gi\u1EA5y l\xF3t c\xF3 g\xEC."
+        surfaces:
+        - label: "M\u1EB7t b\u1EA1c"
+          artwork: {fileID: 21300000, guid: ac6c2a1230e16a24f853fad339227637, type: 3}
+          documentId: medicine-foil
+          observations:
+          - label: "M\u1EB7t b\u1EA1c v\xE0 v\u1EBFt keo"
+            clueId: M7_MEDICINE
+            target:
+              serializedVersion: 2
+              x: 0.45
+              y: 0.33
+              width: 0.29
+              height: 0.24
+            cue: {fileID: 0}
+        - label: "\u0110\xE1y h\u1ED9p"
+          artwork: {fileID: 21300000, guid: af92eeb1106e3124791b60b58ba9d8eb, type: 3}
+          documentId: tin-lining
+          observations:
+          - label: "G\xF3c l\xF3t b\u1ECB \u0111\u1ED9i l\xEAn"
+            clueId: M7_MED_KEY_SPOT
+            target:
+              serializedVersion: 2
+              x: 0.45
+              y: 0.47
+              width: 0.27
+              height: 0.28
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xE1i n\u1EAFp kh\xF4ng kh\xEDt. D\u01B0\u1EDBi l\u1EDBp l\xF3t c\u1ED9m l\xEAn m\u1ED9t g\xF3c."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TAKE_KEY
+      label: "Nh\u1EB7t k\u1EB9p t\xF3c"
+      kind: 1
+      bounds:
+        serializedVersion: 2
+        x: 0.38500002
+        y: 0.47324216
+        width: 0.048
+        height: 0.028
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 242f68c636b705f45915920d27fa88ae, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.391
+        y: 0.466
+        width: 0.036
+        height: 0.04
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39208
+        y: 0.4852422
+        width: 0.033839997
+        height: 0.002828125
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -13
+      artworkDepth: 0.75
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: M7_MED_KEY_SPOT
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: b379290290963a44a9f412e067f19d2a, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xE1i k\u1EB9p d\xEDnh \u1EDF g\xF3c gi\u1EA5y. M\u1ED9t \u0111\u1EA7u \u0111\xE3 tr\xF3c s\u01A1n."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_KITCHEN_EXIT
+      label: "V\u1EC1 ph\xF2ng kh\xE1ch"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.001
+        y: 0.062
+        width: 0.108
+        height: 0.71
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LIVING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "V\u1EC1 ph\xF2ng kh\xE1ch."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_STUDY
+    title: "Ph\xF2ng c\xF3 b\xE0n gi\u1EA5y"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: "M\u1EA5y t\u1EADp gi\u1EA5y n\u1EB1m trong t\u1EE7 g\u1ED7. C\xE1nh t\u1EE7 c\xF3 m\u1ED9t \u1ED5 kh\xF3a nh\u1ECF."
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_BOX_NOTE_LOOK
+      label: "M\u1EA3nh gi\u1EA5y g\u1EA5p"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.21873495
+        y: 0.4706
+        width: 0.036530115
+        height: 0.0354
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.212
+        y: 0.448
+        width: 0.05
+        height: 0.052
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.22547086
+        y: 0.49
+        width: 0.023058306
+        height: 0.013
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -11
+      artworkDepth: 0.45
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "M\u1EA3nh gi\u1EA5y \u0111\u01B0\u1EE3c g\u1EA5p l\xE0m t\u01B0. D\xF2ng \u0111\u1EA7u nh\u1EAFc \u0111\u1EBFn chi\u1EBFc h\u1ED9p s\u01A1n hoa."
+        surfaces:
+        - label: "N\xE9t b\xFAt ch\xEC"
+          artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+          documentId: box-repair-note
+          observations:
+          - label: "D\xF2ng ghi c\xE1ch m\u1EDF h\u1ED9p"
+            clueId: M7_BOX_NOTE
+            target:
+              serializedVersion: 2
+              x: 0.21
+              y: 0.28
+              width: 0.58
+              height: 0.49
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1EA3nh gi\u1EA5y g\u1EA5p t\u01B0, ch\u1EEF b\xFAt ch\xEC \u0111\xE3 nh\xF2e \u1EDF n\u1EBFp g\u1EA5p."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_ARCHIVE_LOCK
+      label: "\u1ED4 kh\xF3a t\u1EE7 gi\u1EA5y"
+      kind: 11
+      bounds:
+        serializedVersion: 2
+        x: 0.493
+        y: 0.578
+        width: 0.058
+        height: 0.077
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_ARCHIVE_UNLOCKED
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: b379290290963a44a9f412e067f19d2a, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      minigame: {fileID: 11400000, guid: a75420bc899d9b0438c92676aa39c5d5, type: 2}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_ARCHIVE_UNLOCKED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "\u1ED4 \u0111\xE3 nh\u1EA3. M\xECnh nh\xECn \u0111\u01B0\u1EE3c c\xE1c t\u1EADp gi\u1EA5y b\xEAn trong."
+      lockedResponse: "Khe \u1ED5 nh\u1ECF qu\xE1. Xem trong \u0111\u1ED3 m\xECnh nh\u1EB7t c\xF3 th\u1EE9 g\xEC v\u1EEBa kh\xF4ng."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_ARCHIVE_INDEX
+      label: "G\xE1y c\xE1c t\u1EADp gi\u1EA5y"
+      kind: 6
+      bounds:
+        serializedVersion: 2
+        x: 0.49559718
+        y: 0.47864
+        width: 0.04580559
+        height: 0.04236
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 0f16a1440067fa748ba255c8ea5cd327, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.486
+        y: 0.449
+        width: 0.065
+        height: 0.066
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.50261134
+        y: 0.505
+        width: 0.031777255
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -7
+      artworkDepth: 0.46
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M7_FILING_TAG
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_ARCHIVE_UNLOCKED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_ARCHIVE_INDEXED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: "C\xE1c t\u1EADp ch\u1EC9 c\xF3 s\u1ED1 tr\xEAn g\xE1y. D\u1EF1a v\xE0o \u0111\xE2u \u0111\u1EC3 nh\u1EADn ra t\u1EADp c\u1EE7a b\xE9?"
+        hint: 
+        hints:
+        - "C\xF3 m\u1ED9t m\u1EA9u gi\u1EA5y kh\xF4ng n\u1EB1m trong t\u1EADp h\u1ED3 s\u01A1."
+        - "Th\u1EED xem nh\u1EEFng g\xEC \u0111\u01B0\u1EE3c gi\u1EEF ri\xEAng trong b\xECa s\u1ED5 s\u1ED1t."
+        - "\u1EDE b\xECa sau, \u0111\u1ECDc s\u1ED1 n\u1EB1m ngay c\u1EA1nh ch\u1EEF \u201CT\u1EADp\u201D."
+        incorrectResponse: "Con s\u1ED1 tr\xEAn g\xE1y ch\u1EC9 \u0111\u1EC3 ph\xE2n t\u1EADp. M\xECnh c\u1EA7n xem l\u1EA1i ch\u1ED7 ng\u01B0\u1EDDi nh\xE0 \u0111\xE3 ghi s\u1ED1."
+        artwork: {fileID: 21300000, guid: 86ba12e923c14113b98c378b95191126, type: 3}
+        options:
+        - id: file42
+          label: "T\u1EADp 42"
+          incorrectResponse: 
+        - id: file24
+          label: "T\u1EADp 24"
+          incorrectResponse: 
+        - id: file21
+          label: "T\u1EADp 21"
+          incorrectResponse: 
+        answer:
+        - file24
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
+      destinationRoom: 
+      solvesPuzzle: M7_ARCHIVE_INDEXED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "T\u1EADp n\xE0y c\xF3 t\xEAn b\xE9. M\xECnh \u0111\u1EC3 n\xF3 ri\xEAng ra cho d\u1EC5 xem."
+      lockedResponse: "M\u1EA5y t\u1EADp gi\u1ED1ng h\u1EC7t nhau. Ph\u1EA3i c\xF3 m\u1ED9t ch\u1ED7 ghi s\u1ED1 t\u1EADp c\u1EE7a b\xE9."
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_RECORD
+      label: "T\u1EADp s\u1ED1 24"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.4880976
+        y: 0.47348
+        width: 0.0618048
+        height: 0.051519997
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: ac437d29285b23049bc3cf92db1ba7fd, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.486
+        y: 0.443
+        width: 0.066
+        height: 0.076
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.49559173
+        y: 0.509
+        width: 0.046816513
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: -7
+      artworkDepth: 0.52
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_ARCHIVE_INDEXED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "T\u1EDD h\u1EB9n n\u1EB1m \u1EDF b\xECa. M\u1ED9t trang kh\xE1c \u0111\u01B0\u1EE3c ghim v\xE0o b\xEAn trong t\u1EADp."
+        surfaces:
+        - label: "Phi\u1EBFu h\u1EB9n"
+          artwork: {fileID: 21300000, guid: ac437d29285b23049bc3cf92db1ba7fd, type: 3}
+          documentId: appointment
+          observations:
+          - label: "Lo\u1EA1i phi\u1EBFu tr\xEAn b\xECa"
+            clueId: M7_RECORD_STAMP
+            target:
+              serializedVersion: 2
+              x: 0.26
+              y: 0.11
+              width: 0.47
+              height: 0.22
+            cue: {fileID: 0}
+        - label: "Trang ti\u1EBFp nh\u1EADn"
+          artwork: {fileID: 21300000, guid: ac437d29285b23049bc3cf92db1ba7fd, type: 3}
+          documentId: visit
+          observations:
+          - label: "D\xF2ng \u0111\u1EBFn kh\xE1m"
+            clueId: M7_VISIT_RECORD
+            target:
+              serializedVersion: 2
+              x: 0.29
+              y: 0.46
+              width: 0.41
+              height: 0.25
+            cue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\u1ED9t t\u1EDD h\u1EB9n, m\u1ED9t trang ghim ri\xEAng. M\xECnh xem l\u1EA7n l\u01B0\u1EE3t."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CASSETTE_CASE
+      label: "V\u1ECF b\u0103ng sau t\u1EADp gi\u1EA5y"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.26759866
+        y: 0.45764002
+        width: 0.056802705
+        height: 0.047360003
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 451adcbc8d2556c49a3e764f5cfd34fe, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.269
+        y: 0.447
+        width: 0.054
+        height: 0.052
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.27494273
+        y: 0.48900002
+        width: 0.042114545
+        height: 0.013
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -9
+      artworkDepth: 0.68
+      artworkAfterClue: M7_TAPE_SLACK
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_FEVER_RECONCILED
+      visibleAfterEvent: interaction:M7_SECOND_DRAWER
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: pickup:ITEM_CASSETTE
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "M\u1ED9t \u0111o\u1EA1n b\u0103ng tr\u1EC5 kh\u1ECFi l\xF5i. L\u1EADt sang m\u1EB7t c\xF2n nh\xE3n \u0111\u1EC3 xem k\u1EF9."
+        surfaces:
+        - label: "Khe n\u1EAFp"
+          artwork: {fileID: 21300000, guid: 451adcbc8d2556c49a3e764f5cfd34fe, type: 3}
+          documentId: 
+          observations:
+          - label: "Cu\u1ED9n b\u0103ng m\u1EAFc trong h\u1ED9p"
+            clueId: M7_TAPE_SLACK
+            target:
+              serializedVersion: 2
+              x: 0.31
+              y: 0.27
+              width: 0.42
+              height: 0.27
+            cue: {fileID: 0}
+        - label: "M\u1EB7t c\xF3 nh\xE3n"
+          artwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
+          documentId: 
+          observations: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "B\u0103ng l\xF2i kh\u1ECFi v\u1ECF. M\u1EB7t kia v\u1EABn c\xF2n nh\xE3n gi\u1EA5y."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CASSETTE
+      label: "Cu\u1ED9n b\u0103ng cassette"
+      kind: 1
+      bounds:
+        serializedVersion: 2
+        x: 0.2671676
+        y: 0.46323997
+        width: 0.05666481
+        height: 0.04476
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.272
+        y: 0.45
+        width: 0.047
+        height: 0.052
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.27450755
+        y: 0.49199998
+        width: 0.04198492
+        height: 0.013
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: -9
+      artworkDepth: 0.63
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: M7_TAPE_SLACK
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 402813cb987bb0e40a7e3c7f72c30de7, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Hai l\xF5i v\u1EABn nguy\xEAn. M\xECnh mang cu\u1ED9n b\u0103ng xu\u1ED1ng xem c\xE1i m\xE1y."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_LETTER_OPEN
+      label: "Phong b\xEC ch\u01B0a g\u1EEDi"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.34485623
+        y: 0.46597
+        width: 0.039287563
+        height: 0.03503
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 0ed2b7e1a7d1fce4fbef33867e6759ca, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.337
+        y: 0.446
+        width: 0.055
+        height: 0.049
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.35167485
+        y: 0.485
+        width: 0.02565031
+        height: 0.01225
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 7
+      artworkDepth: 0.47
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_FEVER_RECONCILED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "C\xF3 hai t\u1EDD trong c\xF9ng phong b\xEC. M\u1ED9t t\u1EDD vi\u1EBFt k\xEDn, t\u1EDD kia c\xF2n ch\u1ED7 g\u1EA1ch \u0111i."
+        surfaces:
+        - label: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng"
+          artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+          documentId: letter-husband
+          observations:
+          - label: "\u0110o\u1EA1n vi\u1EBFt v\u1EC1 t\u1EDD h\u1EB9n"
+            clueId: M7_LETTER
+            target:
+              serializedVersion: 2
+              x: 0.3
+              y: 0.37
+              width: 0.37
+              height: 0.26
+            cue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
+        - label: "M\xE9p th\u01B0"
+          artwork: {fileID: 21300000, guid: 0ed2b7e1a7d1fce4fbef33867e6759ca, type: 3}
+          documentId: box-margin
+          observations:
+          - label: "D\xF2ng ghi v\u1EC1 ng\u0103n k\xEDn"
+            clueId: M7_CACHE_ORDER
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+        - label: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi m\u1EB9"
+          artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+          documentId: letter-wife
+          observations:
+          - label: "D\xF2ng m\u1EB9 h\u1ECFi v\u1EC1 s\u1ED5"
+            clueId: M7_WIFE_NOTE
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "N\xE9t ch\u1EEF hai t\u1EDD kh\xE1c nhau. Kh\xF4ng c\xF3 tem tr\xEAn phong b\xEC."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TAPE_BOARD
+      label: "\u0110\u1ED1i chi\u1EBFu b\u0103ng v\xE0 th\u01B0"
+      kind: 6
+      bounds:
+        serializedVersion: 2
+        x: 0.3058118
+        y: 0.47468
+        width: 0.046376392
+        height: 0.03532
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.31
+        y: 0.451
+        width: 0.038
+        height: 0.053
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.31284308
+        y: 0.49400002
+        width: 0.032313805
+        height: 0.01325
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: -10
+      artworkDepth: 0.44
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M7_TAPE_EVIDENCE
+      - M7_LETTER
+      - M7_DIVORCE_NOTE
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: M7_FEVER_RECONCILED
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_COMPLICITY_RECONCILED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M7_COMPLICITY_CONCLUSION
+      dialogueId: 
+      evidencePuzzle:
+        prompt: "Tr\u01B0\u1EDBc khi n\xF3i chuy\u1EC7n v\u1EDBi v\u1EE3, ng\u01B0\u1EDDi ch\u1ED3ng \u0111\xE3 bi\u1EBFt g\xEC v\u1EC1 bu\u1ED5i \u0111i kh\xE1m?"
+        hint: 
+        hints:
+        - "T\xECm l\u1EDDi do ch\xEDnh ng\u01B0\u1EDDi ch\u1ED3ng n\xF3i."
+        - "T\u1EDD h\u1EB9n \u0111\u01B0\u1EE3c nh\u1EAFc t\u1EDBi c\u1EA3 trong b\u0103ng l\u1EABn trong th\u01B0."
+        - "So c\xE2u \xF4ng n\xF3i v\u1EDBi m\u1EB9 trong b\u0103ng v\xE0 c\xE2u \xF4ng vi\u1EBFt v\u1EC1 l\u1EA7n v\u1EE3 h\u1ECFi."
+        incorrectResponse: "Chuy\u1EC7n ly h\xF4n ch\u01B0a tr\u1EA3 l\u1EDDi \u0111\u01B0\u1EE3c \xF4ng \u0111\xE3 n\xF3i g\xEC v\u1EDBi v\u1EE3. Xem \u0111o\u1EA1n c\xF3 nh\u1EAFc \u0111\u1EBFn t\u1EDD h\u1EB9n."
+        artwork: {fileID: 0}
+        options:
+        - id: ignorance
+          label: "\xD4ng tin l\u1EDDi m\u1EB9 cho \u0111\u1EBFn khi m\u1ECDi chuy\u1EC7n \u0111\xE3 mu\u1ED9n."
+          incorrectResponse: "\u0110\u1ECDc l\u1EA1i c\xE2u v\u1EC1 phi\u1EBFu h\u1EB9n trong b\u1EA3n ch\xE9p. Ng\u01B0\u1EDDi n\xF3i \u0111\xE3 bi\u1EBFt m\u1EE5c n\xE0o c\xF2n tr\u1ED1ng?"
+        - id: warned
+          label: "\xD4ng bi\u1EBFt v\xE0 \u0111\xE3 b\xE1o l\u1EA1i cho v\u1EE3, nh\u01B0ng b\xE0 v\u1EABn ch\u1ED1i."
+          incorrectResponse: "T\xECm vi\u1EC7c \xF4ng l\xE0m v\u1EDBi l\u1EDDi k\u1EC3 c\u1EE7a m\u1EB9 trong th\u01B0 ch\u01B0a g\u1EEDi."
+        - id: complicity
+          label: "\xD4ng \u0111\xE3 bi\u1EBFt m\u1EB9 che chuy\u1EC7n \u0111i vi\u1EC7n v\xE0 v\u1EABn gi\xFAp gi\u1EEF l\u1EDDi k\u1EC3 \u1EA5y."
+          incorrectResponse: 
+        answer:
+        - complicity
+        links:
+        - question: "Chi ti\u1EBFt n\xE0o cho th\u1EA5y \xF4ng \u0111\xE3 bi\u1EBFt?"
+          candidates:
+          - M7_VISIT_RECORD
+          - M7_TAPE_EVIDENCE
+          - M7_DIVORCE_NOTE
+          answerClue: M7_TAPE_EVIDENCE
+          incorrectResponse: "T\xECm c\xE2u ng\u01B0\u1EDDi ch\u1ED3ng n\xF3i v\u1EC1 t\u1EDD h\u1EB9n trong l\xFAc m\xE1y \u0111ang ch\u1EA1y."
+        - question: "Chi ti\u1EBFt n\xE0o cho th\u1EA5y \xF4ng gi\u1EEF k\xEDn v\u1EDBi v\u1EE3?"
+          candidates:
+          - M7_DIVORCE_NOTE
+          - M7_LETTER
+          - M7_HOSPITAL_ACCOUNT
+          answerClue: M7_LETTER
+          incorrectResponse: "T\xECm ch\u1ED7 \xF4ng vi\u1EBFt m\xECnh \u0111\xE3 n\xF3i g\xEC v\u1EDBi v\u1EE3, ngo\xE0i chuy\u1EC7n ly h\xF4n."
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_COMPLICITY_RECONCILED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\xECnh v\u1EEBa \u0111\u1ECDc t\u1EDBi \u0111o\u1EA1n \u1EA5y th\xEC ngo\xE0i chi\u1EBFu ngh\u1EC9 c\xF3 ti\u1EBFng c\u1EEDa."
+      lockedResponse: "C\xF2n thi\u1EBFu l\u1EDDi ng\u01B0\u1EDDi ch\u1ED3ng. Ph\u1EA3i t\xECm xem \xF4ng \u0111\xE3 n\xF3i g\xEC v\u1EC1 t\u1EDD h\u1EB9n."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_STUDY_EXIT
+      label: "Ra chi\u1EBFu ngh\u1EC9"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.87
+        y: 0.08
+        width: 0.12
+        height: 0.73
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LANDING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ra chi\u1EBFu ngh\u1EC9."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_SECOND_DRAWER
+      label: "Ng\u0103n t\u1EE7 v\u1EEBa h\xE9"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.448
+        y: 0.516
+        width: 0.145
+        height: 0.062
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: M7_ARCHIVE_UNLOCKED
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_FEVER_RECONCILED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: interaction:M7_SECOND_DRAWER
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "V\u1ECF b\u0103ng m\u1EAFc trong khe ng\u0103n. M\xECnh \u0111\u1EB7t n\xF3 l\xEAn b\xE0n."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_MEMORY
+    title: "C\u0103n ph\xF2ng nh\u1ECF"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 0}
+    pastBackground: {fileID: 21300000, guid: 799dfcaa45d559548bb9c083da3f6cb1, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_TIMELINE_CLUE
+      label: "D\u1EA5u v\u1EBFt d\u01B0\u1EDBi b\xE0n"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.2573257
+        y: 0.80323005
+        width: 0.059348613
+        height: 0.04777
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.249
+        y: 0.772
+        width: 0.076
+        height: 0.073
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.26474616
+        y: 0.83500004
+        width: 0.044507693
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: -4
+      artworkDepth: 0.49
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "M\u1EA5y t\u1EDD r\u1EDDi n\u1EB1m \xFAp ng\u1EEDa tr\xEAn g\u1EA1ch. Ch\xFAng ghi nh\u1EEFng g\xEC Nam v\u1EEBa nh\xECn th\u1EA5y trong ph\xF2ng."
+        surfaces:
+        - label: "Th\u01B0 v\xE0 gh\u1EBF"
+          artwork: {fileID: 21300000, guid: 014b058e6adbb5c4ba785ad1db90bda5, type: 3}
+          documentId: memory-scraps
+          observations:
+          - label: "Gh\u1EBF, th\u01B0 v\xE0 n\u1EBFp g\u1EA5p"
+            clueId: M7_DISCOVERY_TRACE
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+        - label: "Hai \u0111o\u1EA1n k\xFD \u1EE9c r\u1EDDi"
+          artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+          documentId: 
+          observations:
+          - label: "V\u1EC7t chung tr\xEAn hai m\u1EA3nh"
+            clueId: M7_TIMELINE_EVIDENCE
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xF3 t\u1EDD n\u1EB1m ngay d\u01B0\u1EDBi ch\xE2n b\xE0n, \xFAp xu\u1ED1ng n\u1EC1n g\u1EA1ch."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_TIMELINE_BOARD
+      label: "X\u1EBFp l\u1EA1i nh\u1EEFng g\xEC \u0111\xE3 th\u1EA5y"
+      kind: 6
+      bounds:
+        serializedVersion: 2
+        x: 0.38781974
+        y: 0.75299996
+        width: 0.03936051
+        height: 0.041
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 365b70024325570428ec114704717acc, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.376
+        y: 0.73
+        width: 0.063
+        height: 0.058
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.39464056
+        y: 0.778
+        width: 0.025718879
+        height: 0.014
+      artworkTint: {r: 0.8352941, g: 0.85882354, b: 0.8039216, a: 1}
+      artworkRotation: 8
+      artworkDepth: 0.5
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M7_DISCOVERY_TRACE
+      - M7_TIMELINE_EVIDENCE
+      - M7_LETTER
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_THREE_DEATHS
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: M7_TIMELINE_CONCLUSION
+      dialogueId: 
+      evidencePuzzle:
+        prompt: "T\u1EEB l\xFAc ng\u01B0\u1EDDi m\u1EB9 c\u1EA7m l\xE1 th\u01B0 \u0111\u1EBFn khi c\u0103n ph\xF2ng im b\u1EB7t, c\xE1c vi\u1EC7c di\u1EC5n ra th\u1EBF n\xE0o?"
+        hint: 
+        hints:
+        - "T\xECm m\xF3n \u0111\u1ED3 xu\u1EA5t hi\u1EC7n l\u1EA1i \u1EDF nhi\u1EC1u c\u1EA3nh."
+        - "C\xE1i gh\u1EBF c\xF3 l\xFAc c\xF2n \u0111\u1EE9ng, c\xF3 l\xFAc \u0111\xE3 \u0111\u1ED5. Hai c\u1EA3nh sau c\xF9ng c\xF3 m\u1ED9t d\u1EA5u \u1EDF c\xE1n dao."
+        - "G\u1EAFn nh\u1EEFng trang n\xF3i v\u1EC1 l\xE1 th\u01B0 v\xE0 con dao r\u1ED3i x\u1EBFp b\u1ED1n c\u1EA3nh t\u1EEB tr\u01B0\u1EDBc \u0111\u1EBFn sau."
+        incorrectResponse: "Nh\xECn l\u1EA1i v\u1ECB tr\xED chi\u1EBFc gh\u1EBF \u1EDF t\u1EEBng c\u1EA3nh. N\xF3 kh\xF4ng n\u1EB1m nguy\xEAn m\u1ED9t ch\u1ED7."
+        artwork: {fileID: 0}
+        options:
+        - id: wife_death
+          label: "Ng\u01B0\u1EDDi v\u1EE3 ch\u1EBFt, d\u1EA5u hung kh\xED c\xF2n l\u1EA1i."
+          incorrectResponse: 
+        - id: discovery
+          label: "Ng\u01B0\u1EDDi v\u1EE3 m\u1EDF th\u01B0 v\xE0 nh\u1EADn ra s\u1EF1 th\u1EADt."
+          incorrectResponse: 
+        - id: husband_death
+          label: "Ng\u01B0\u1EDDi ch\u1ED3ng ch\u1EBFt trong cu\u1ED9c \u0111\u1ED1i \u0111\u1EA7u."
+          incorrectResponse: 
+        - id: confrontation
+          label: "Hai v\u1EE3 ch\u1ED3ng tranh c\xE3i."
+          incorrectResponse: 
+        answer:
+        - discovery
+        - confrontation
+        - husband_death
+        - wife_death
+        links:
+        - question: "D\u1EA5u n\xE0o \u0111\u1EB7t l\xE1 th\u01B0 tr\u01B0\u1EDBc l\xFAc gh\u1EBF \u0111\u1ED5?"
+          candidates:
+          - M7_LETTER
+          - M7_DISCOVERY_TRACE
+          - M7_DIVORCE_NOTE
+          answerClue: M7_DISCOVERY_TRACE
+          incorrectResponse: "C\u1EA7n m\u1ED9t chi ti\u1EBFt nh\xECn th\u1EA5y trong c\u1EA3 l\xFAc th\u01B0 m\u1EDF v\xE0 gh\u1EBF c\xF2n ngay ng\u1EAFn."
+        - question: "D\u1EA5u n\xE0o n\u1ED1i hai kho\u1EA3nh kh\u1EAFc sau cu\u1ED9c \u0111\u1ED1i \u0111\u1EA7u?"
+          candidates:
+          - M7_DISCOVERY_TRACE
+          - M7_TIMELINE_EVIDENCE
+          - M7_FEVER_CONCLUSION
+          answerClue: M7_TIMELINE_EVIDENCE
+          incorrectResponse: "\u0110\u1ED1i chi\u1EBFu v\u1EADt xu\u1EA5t hi\u1EC7n l\u1EA1i \u1EDF hai khung, kh\xF4ng d\u1EF1a v\xE0o l\u1EDDi k\u1EC3 v\u1EC1 l\u1EA7n kh\xE1m."
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_THREE_DEATHS
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "L\xFAc th\u01B0 c\xF2n trong tay c\xF4 \u1EA5y, c\xE1i gh\u1EBF v\u1EABn \u0111\u1EE9ng."
+      lockedResponse: "M\xECnh ch\u01B0a \u0111\u1ECDc h\u1EBFt nh\u1EEFng t\u1EDD r\u01A1i trong ph\xF2ng."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_SEQUENCE
+      label: "Nh\xECn l\u1EA1i c\u0103n ph\xF2ng"
+      kind: 4
+      bounds:
+        serializedVersion: 2
+        x: 0.074
+        y: 0.66
+        width: 0.115
+        height: 0.147
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_THREE_DEATHS
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_KNIFE_LEARNED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: M7_MEMORY_SEQUENCE
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: 2ad3102be91aae747ba1356be51fd1a8, type: 3}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\u0103n ph\xF2ng v\u1EEBa hi\u1EC7n l\u1EA1i. C\xE1i gh\u1EBF \u1EDF ngay c\u1EA1nh b\xE0n."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_RIM
+      label: "M\xE9p ng\u0103n k\xEDn"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.448
+        y: 0.51
+        width: 0.092
+        height: 0.058
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.455
+        y: 0.525
+        width: 0.146
+        height: 0.039
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_THREE_DEATHS
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_CACHE_OPEN
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "Mi\u1EBFng \u0111\u1ED3ng n\u1EB1m l\u1ECDt d\u01B0\u1EDBi m\xE9p t\u1EE7. M\u1ED9t \u0111\u1EA7u r\xE3nh b\xF3ng h\u01A1n \u0111\u1EA7u c\xF2n l\u1EA1i."
+        surfaces:
+        - label: "M\xE9p d\u01B0\u1EDBi m\u1EB7t t\u1EE7"
+          artwork: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
+          documentId: 
+          observations:
+          - label: "V\u1EBFt c\u1ECD b\xEAn tr\xE1i l\u1EABy"
+            clueId: M7_CACHE_MARK
+            target:
+              serializedVersion: 2
+              x: 0.28
+              y: 0.4
+              width: 0.3
+              height: 0.26
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ngay d\u01B0\u1EDBi m\u1EB7t t\u1EE7 c\xF3 m\u1ED9t khe m\u1ECFng v\xE0 m\u1ED9t mi\u1EBFng \u0111\u1ED3ng."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_CACHE_BOARD
+      label: "Mi\u1EBFng \u0111\u1ED3ng d\u01B0\u1EDBi m\u1EB7t t\u1EE7"
+      kind: 6
+      bounds:
+        serializedVersion: 2
+        x: 0.54
+        y: 0.51
+        width: 0.068
+        height: 0.058
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues:
+      - M7_CACHE_MARK
+      - M7_CACHE_ORDER
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: dialogue:M7_MEMORY_SEQUENCE
+      requiredEvents: []
+      visibleAfterPuzzle: M7_THREE_DEATHS
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_CACHE_OPEN
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: "Th\u1EED m\u1EDF ng\u0103n k\xEDn d\u1EF1a v\xE0o d\u1EA5u c\u1ECD tr\xEAn mi\u1EBFng \u0111\u1ED3ng v\xE0 l\u1EDDi ghi b\xEAn m\xE9p th\u01B0."
+        hint: 
+        hints:
+        - "Nh\xECn ch\u1ED7 kim lo\u1EA1i m\xF2n v\xEC c\u1ECD v\xE0o g\u1ED7."
+        - "D\xF2ng b\xFAt ch\xEC n\xF3i t\u1EDBi m\u1ED9t vi\u1EC7c ph\u1EA3i l\xE0m tr\u01B0\u1EDBc khi nh\u1EA5c l\u1EABy."
+        - "So h\u01B0\u1EDBng khe c\xF2n h\u1EDF v\u1EDBi l\u1EDDi ghi \u1EDF m\xE9p th\u01B0, r\u1ED3i m\u1EDBi nh\u1EA5c mi\u1EBFng \u0111\u1ED3ng."
+        incorrectResponse: "Ng\u0103n v\u1EABn m\u1EAFc. So l\u1EA1i hai \u0111\u1EA7u khe v\u1EDBi th\u1EE9 t\u1EF1 ng\u01B0\u1EDDi vi\u1EBFt \u0111\xE3 d\u1EB7n."
+        artwork: {fileID: 21300000, guid: da12f1437a0156442a8d3dd94c022ca0, type: 3}
+        options:
+        - id: lift
+          label: "Nh\u1EA5c mi\u1EBFng \u0111\u1ED3ng l\xEAn."
+          incorrectResponse: 
+        - id: push_right
+          label: "G\u1EA1t mi\u1EBFng \u0111\u1ED3ng sang ph\u1EA3i."
+          incorrectResponse: 
+        - id: press
+          label: "\u1EA4n mi\u1EBFng \u0111\u1ED3ng xu\u1ED1ng."
+          incorrectResponse: 
+        - id: slide_left
+          label: "G\u1EA1t mi\u1EBFng \u0111\u1ED3ng sang tr\xE1i."
+          incorrectResponse: 
+        answer:
+        - slide_left
+        - lift
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}
+      destinationRoom: 
+      solvesPuzzle: M7_CACHE_OPEN
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ng\u0103n g\u1ED7 nh\xF4 ra m\u1ED9t \u0111o\u1EA1n. C\xF3 th\u1EE9 n\u1EB1m s\xE1t v\xE1ch trong."
+      lockedResponse: "C\xE1i l\u1EABy c\xF2n m\u1EAFc. M\xECnh ch\u01B0a nh\xECn k\u1EF9 hai \u0111\u1EA7u khe."
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_KNIFE
+      label: "Con dao c\xE1n s\u1EABm"
+      kind: 1
+      bounds:
+        serializedVersion: 2
+        x: 0.5135
+        y: 0.52599996
+        width: 0.028
+        height: 0.033
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.506
+        y: 0.525
+        width: 0.043
+        height: 0.028
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.52015096
+        y: 0.543
+        width: 0.0146979755
+        height: 0.007
+      artworkTint: {r: 0.8392157, g: 0.87058824, b: 0.8, a: 1}
+      artworkRotation: 3
+      artworkDepth: 0.75
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_CACHE_OPEN
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 8300000, guid: ebd4e762d45944b44a8d10b492683e42, type: 3}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xE1n c\xF3 m\u1ED9t v\u1EBFt s\u1EABm. Ch\xEDnh v\u1EBFt \u1EA5y m\xECnh v\u1EEBa nh\xECn th\u1EA5y."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_PRACTICE
+      label: "Xua b\xF3ng \u1EDF c\u1EEDa"
+      kind: 2
+      bounds:
+        serializedVersion: 2
+        x: 0.757
+        y: 0.34
+        width: 0.101
+        height: 0.213
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: interaction:M7_FATHER
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_KNIFE_LEARNED
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_KNIFE_LEARNED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: M7_CHASE
+      response: "\xD4ng \u1EA5y l\xF9i r\u1ED3i. M\xECnh nh\xECn r\xF5 c\u1EEDa h\u01A1n."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_KNIFE_MEMORY
+      label: "Nh\xECn v\u1EC1 c\u1EA1nh gi\u01B0\u1EDDng"
+      kind: 4
+      bounds:
+        serializedVersion: 2
+        x: 0.075
+        y: 0.66
+        width: 0.115
+        height: 0.147
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_KNIFE_LEARNED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: M7_KNIFE_LINK
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\u1EA1nh gi\u01B0\u1EDDng c\xF3 b\xF3ng \u0111\u1ED5. V\u1EBFt tr\xEAn c\xE1n dao v\u1EABn \u1EDF \u0111\xF3."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_MEMORY_BACK
+      label: "Ra chi\u1EBFu ngh\u1EC9"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.873
+        y: 0.083
+        width: 0.117
+        height: 0.69
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_KNIFE_LEARNED
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_LANDING
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ra chi\u1EBFu ngh\u1EC9."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_LEAVE_MEMORY
+      label: "R\u1EDDi khu \xE1n m\u1EA1ng"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.873
+        y: 0.083
+        width: 0.117
+        height: 0.69
+      visualClass: investigation-target
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: dialogue:M7_KNIFE_LINK
+      requiredEvents: []
+      visibleAfterPuzzle: M7_KNIFE_LEARNED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_CHASE
+      solvesPuzzle: M7_CHASE_STARTED
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xF3 b\xF3ng ng\u01B0\u1EDDi ngo\xE0i c\u1EEDa."
+      lockedResponse: "C\xF2n chuy\u1EC7n b\xEAn gi\u01B0\u1EDDng m\xECnh ch\u01B0a hi\u1EC3u."
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_FAMILY_REVIEW
+      label: "Trang s\u1ED5 Nam \u0111\xE1nh d\u1EA5u"
+      kind: 8
+      bounds:
+        serializedVersion: 2
+        x: 0.30316454
+        y: 0.45628002
+        width: 0.058670953
+        height: 0.046719998
+      visualClass: investigation-target
+      artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0.298
+        y: 0.435
+        width: 0.069
+        height: 0.062
+      contactShadow: 1
+      artworkContact:
+        serializedVersion: 2
+        x: 0.31056467
+        y: 0.48700002
+        width: 0.0438707
+        height: 0.014
+      artworkTint: {r: 0.9372549, g: 0.9019608, b: 0.78039217, a: 1}
+      artworkRotation: 3
+      artworkDepth: 0.56
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_KNIFE_LEARNED
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: "Nam \u0111\xE1nh d\u1EA5u nh\u1EEFng trang c\xF3 th\u1EC3 t\xECm l\u1EA1i ngu\u1ED3n n\u1EBFu c\u1EA3 nh\xF3m ra kh\u1ECFi nh\xE0."
+        surfaces:
+        - label: Trang Nam ghi
+          artwork: {fileID: 21300000, guid: 4a8c7fac8887091479f673ec20f39240, type: 3}
+          documentId: nam-review
+          observations:
+          - label: "M\u1EE5c c\u1EA7n \u0111\u1ED1i chi\u1EBFu l\u1EA1i"
+            clueId: M7_FAMILY_RECAP
+            target:
+              serializedVersion: 2
+              x: 0
+              y: 0
+              width: 0
+              height: 0
+            cue: {fileID: 0}
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\xECnh \u0111\u1EC3 ri\xEAng l\u1EDDi k\u1EC3, gi\u1EA5y ph\xF2ng kh\xE1m v\xE0 nh\u1EEFng g\xEC th\u1EA5y trong nh\xE0."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 1
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_CHASE
+    title: "Ng\u01B0\u1EE1ng b\u1ECB ch\u1EB7n"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 0}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_HOLD_MOTHER
+      label: "Gi\u01A1 dao \u1EDF c\u1EEDa n\xE2u"
+      kind: 2
+      bounds:
+        serializedVersion: 2
+        x: 0.411
+        y: 0.5
+        width: 0.154
+        height: 0.065
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: interaction:M7_MOTHER
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_MOTHER_HELD
+      hiddenAfterEvent: 
+      item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: M7_MOTHER_HELD
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: M7_MILESTONE
+      response: "B\xF3ng v\u1EEBa r\u1EDDi kh\u1ECFi c\xE1nh c\u1EEDa. M\xECnh c\xF2n k\u1ECBp qua."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_RUSH_PAST
+      label: "L\xE1ch qua c\u1EEDa n\xE2u"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.43
+        y: 0.64
+        width: 0.155
+        height: 0.065
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: interaction:M7_MOTHER
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: M7_MOTHER_HELD
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_RETREAT
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "C\xF4 \u1EA5y \u0111\u1EE9ng s\xE1t c\u1EEDa qu\xE1. L\xF9i l\u1EA1i \u0111\xE3."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    - id: M7_CROSS_THRESHOLD
+      label: "Qua c\u1EEDa n\xE2u"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.414
+        y: 0.6
+        width: 0.158
+        height: 0.065
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_MOTHER_HELD
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_MILESTONE
+      solvesPuzzle: M7_COMPLETE
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "M\xECnh qua c\u1EEDa r\u1ED3i. Con dao v\u1EABn \u1EDF trong t\xFAi."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_RETREAT
+    title: "L\xF9i kh\u1ECFi ng\u01B0\u1EE1ng"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: 
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 0}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_TRY_AGAIN
+      label: "Quay l\u1EA1i c\u1EEDa n\xE2u"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.57
+        y: 0.6
+        width: 0.18
+        height: 0.065
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M7_CHASE
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Nam tr\u1EDF l\u1EA1i g\u1EA7n c\u1EEDa. B\xF3ng v\u1EABn ch\u1EB7n \u1EDF \u0111\xF3."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    - id: M7_PRACTICE_HIDE
+      label: "N\u1EA5p s\xE1t ph\u1EA7n t\u01B0\u1EDDng khu\u1EA5t"
+      kind: 0
+      bounds:
+        serializedVersion: 2
+        x: 0.2
+        y: 0.62
+        width: 0.22
+        height: 0.07
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: 
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: interaction:M7_PRACTICE_HIDE
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: 
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "Ti\u1EBFng d\xE9p \u0111\xE3 \u0111i qua. H\xECnh nh\u01B0 c\xF4 \u1EA5y kh\xF4ng th\u1EA5y m\xECnh."
+      lockedResponse: 
+      checkpointAfter: 0
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 0
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  - id: M7_MILESTONE
+    title: "Sau c\u1EEDa n\xE2u"
+    subtitle: 
+    chapter: 7
+    ending: 0
+    description: 
+    narration: "T\u01B0\u1EDFng \u0111\xE3 qua \u0111\u01B0\u1EE3c c\u1EEDa. C\u1EA7u thang v\u1EABn \u1EDF ngay tr\u01B0\u1EDBc m\u1EB7t Nam."
+    isTitleCard: 0
+    pastOnly: 1
+    presentOnly: 0
+    nightScene: 0
+    introCard: 0
+    placeholderColor: {r: 0.22, g: 0.28, b: 0.24, a: 1}
+    presentBackground: {fileID: 0}
+    pastBackground: {fileID: 21300000, guid: 9ff45d889fc89e14ca3e3b7c0f62bd26, type: 3}
+    changedPastBackground: {fileID: 0}
+    pastBackgroundAfterPuzzle: 
+    reverseBackground: {fileID: 0}
+    backgroundAfterPuzzle: 
+    changedBackground: {fileID: 0}
+    backgroundStates: []
+    lightsOffEvent: 
+    startReversed: 0
+    hotspots:
+    - id: M7_TO_M8
+      label: "\u0110i ti\u1EBFp d\u1ECDc h\xE0nh lang"
+      kind: 5
+      bounds:
+        serializedVersion: 2
+        x: 0.44
+        y: 0.65
+        width: 0.2
+        height: 0.07
+      visualClass: 
+      artwork: {fileID: 0}
+      artworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      contactShadow: 0
+      artworkRotation: 0
+      artworkDepth: 0
+      artworkAfterClue: 
+      artworkAfterPuzzle: 
+      alternateArtwork: {fileID: 0}
+      alternateArtworkBounds:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      stickFigure: 0
+      characterTag: 
+      requiredClues: []
+      opensPastDoor: 0
+      leadsOutside: 0
+      protectionItem: {fileID: 0}
+      requiredPuzzle: 
+      requiredPuzzles: []
+      requiredEvent: 
+      requiredEvents: []
+      visibleAfterPuzzle: M7_COMPLETE
+      visibleAfterEvent: 
+      visibleAfterClue: 
+      visibleWhenReady: 0
+      requiresUnharmedChild: 0
+      visibleAfterPuzzles: []
+      hiddenAfterPuzzle: 
+      hiddenAfterEvent: 
+      item: {fileID: 0}
+      consumeItem: 0
+      clueId: 
+      dialogueId: 
+      evidencePuzzle:
+        prompt: 
+        hint: 
+        hints: []
+        incorrectResponse: 
+        artwork: {fileID: 0}
+        options: []
+        answer: []
+        links: []
+      examination:
+        introduction: 
+        surfaces: []
+      cue: {fileID: 0}
+      destinationRoom: M8_LOOP_A
+      solvesPuzzle: 
+      toggleEvent: 
+      alternateResponse: 
+      unlocksRoom: 
+      response: "V\u1EABn c\xE1i h\xE0nh lang \u1EA5y. M\xECnh \u0111\xE3 \u0111i qua \u0111\xE2y r\u1ED3i m\xE0."
+      lockedResponse: 
+      checkpointAfter: 1
+      sceneHotspot: 0
+      reverseView: 0
+      apparitionSeconds: 0
+      apparitionApproaches: 0
+      apparitionRecedes: 0
+      apparitionLeadIn: 0
+      apparitionWarning: 
+      afterApparition: 
+      encounterAction: 0
+      opensDestination: 1
+    endingBeats: []
+    encounterBounds:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+  clues:
+  - id: M7_FAMILY_RECAP
+    title: Trang Nam ghi
+    body: "Nam \u0111\xE3 t\xE1ch l\u1EDDi b\xE0, t\u1EADp 24 v\xE0 nh\u1EEFng g\xEC th\u1EA5y trong nh\xE0 th\xE0nh ba ph\u1EA7n."
+  - id: M7_FEVER_LOG
+    title: "S\u1ED5 b\u1EC7nh \xB7 20 gi\u1EDD 40"
+    body: "18/9, 20 gi\u1EDD 40. M\u1EB9 b\xE9 ghi con s\u1ED1 40\xB0C. M\u1EE5c \u0111i kh\xE1m \u0111\u1EC3 tr\u1ED1ng, n\xE9t b\xFAt ch\u1ED7 s\u1ED1 18 \u0111\u1EADm h\u01A1n c\xE1c s\u1ED1 quanh \u0111\xF3."
+  - id: M7_FILING_TAG
+    title: "B\xECa s\u1ED5 \xB7 m\u1EA9u gi\u1EA5y h\u1EB9n"
+    body: "\u201CGi\u1EA5y h\u1EB9n c\u1EE7a con \xB7 T\u1EACP 24.\u201D S\u1ED1 24 n\u1EB1m b\xEAn ch\u1EEF T\u1EACP."
+  - id: M7_MEDICINE
+    title: "V\u1EC9 thu\u1ED1c \xB7 m\xE9p b\u1ECB c\u1EAFt"
+    body: "M\u1EB7t b\u1EA1c c\xF3 ng\xE0y 18/9/04 vi\u1EBFt ch\xEC \u0111\xE8 l\xEAn v\u1EC7t keo. V\u1EC9 b\u1ECB c\u1EAFt m\u1EA5t ch\u1ED7 ghi n\u01A1i c\u1EA5p v\xE0 l\u01B0\u1EE3ng d\xF9ng m\u1ED7i l\u1EA7n."
+  - id: M7_MED_KEY_SPOT
+    title: "H\u1ED9p thi\u1EBFc \xB7 d\u01B0\u1EDBi l\u1EDBp l\xF3t"
+    body: "D\u01B0\u1EDBi g\xF3c gi\u1EA5y l\xF3t c\xF3 k\u1EB9p t\xF3c th\xE9p. M\u1ED9t ch\xE2n k\u1EB9p u\u1ED1n g\u1EE3n, \u0111\u1EA7u kia tr\xF3c s\u01A1n."
+  - id: M7_HOSPITAL_ACCOUNT
+    title: "L\u1EDDi b\xE0 \xB7 s\xE1ng m\u01B0\u1EDDi t\xE1m"
+    body: "\u201CT\xF4i \u0111\u01B0a ch\xE1u v\xE0o vi\u1EC7n r\u1ED3i ch\u1EE9. B\xE1c s\u0129 kh\xE1m, ng\u01B0\u1EDDi ta c\u1EA5p thu\u1ED1c \u0111\xE0ng ho\xE0ng.\u201D B\xE0 nh\u1EAFc s\xE1ng 18/9."
+  - id: M7_RECORD_STAMP
+    title: "T\u1EADp 24 \xB7 phi\u1EBFu h\u1EB9n"
+    body: "Phi\u1EBFu c\u1EE7a b\xE9 Mai ghi 09 gi\u1EDD 30, ng\xE0y 18/9. \xD4 x\xE1c nh\u1EADn \u0111\u1EBFn kh\xE1m kh\xF4ng c\xF3 d\u1EA5u."
+  - id: M7_VISIT_RECORD
+    title: "T\u1EADp 24 \xB7 s\u1ED5 ti\u1EBFp nh\u1EADn"
+    body: "S\u1ED5 ti\u1EBFp nh\u1EADn ng\xE0y 18/9 ghi t\u1EADp 24 l\xE0 \u201CV\u1EAENG M\u1EB6T\u201D. \xD4 \u0111\u01A1n thu\u1ED1c v\xE0 ch\u1ED7 d\xE0nh cho ch\u1EEF k\xFD b\xE1c s\u0129 \u0111\u1EC1u b\u1ECF tr\u1ED1ng."
+  - id: M7_FEVER_CONCLUSION
+    title: "Hai ngu\u1ED3n v\u1EC1 s\xE1ng m\u01B0\u1EDDi t\xE1m"
+    body: "Nam \u0111\u1EB7t c\xE2u \u201Ct\xF4i \u0111\u01B0a ch\xE1u v\xE0o vi\u1EC7n r\u1ED3i\u201D b\xEAn c\u1EA1nh d\xF2ng \u201CV\u1EAENG M\u1EB6T\u201D c\xF9ng ng\xE0y."
+  - id: M7_TAPE_SLACK
+    title: "B\u0103ng \xB7 \u0111o\u1EA1n b\u1ECB ch\xF9ng"
+    body: "M\u1ED9t v\xF2ng b\u0103ng tr\u1EC5 ra ngo\xE0i v\u1ECF. \u1EDE gi\u1EEFa l\xF5i c\xF3 m\u1ED9t l\u1ED7 s\xE1u c\u1EA1nh."
+  - id: M7_LETTER
+    title: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng \xB7 t\u1EDD h\u1EB9n"
+    body: "\u201CEm h\u1ECFi l\u1EA7n n\u1EEFa anh v\u1EABn n\xF3i y nh\u01B0 m\u1EB9. T\u1EDD \u1EA5y anh ch\u01B0a \u0111\u01B0a em xem.\u201D"
+  - id: M7_CACHE_ORDER
+    title: "D\xF2ng b\xFAt ch\xEC v\u1EC1 ng\u0103n k\xEDn"
+    body: "\u201CG\u1EA1t mi\u1EBFng \u0111\u1ED3ng h\u1EBFt \u0111\u01B0\u1EDDng tr\u01B0\u1EE3t, r\u1ED3i m\u1EDBi nh\u1EA5c l\u1EABy l\xEAn.\u201D Ng\u01B0\u1EDDi vi\u1EBFt c\xF2n nh\u1EAFc m\xE9p ng\u0103n \u0111\xE3 m\u1EBB."
+  - id: M7_DIVORCE_NOTE
+    title: "T\u1EDD gi\u1EA5y d\u01B0\u1EDBi khay"
+    body: "T\u1EDD ng\xE0y 22/9 ghi \u201CN\u1ED9p \u0111\u01A1n ly h\xF4n\u201D v\xE0 b\u1EA3o m\u1ED9t ng\u01B0\u1EDDi ch\u1EDD xong gi\u1EA5y t\u1EDD m\u1EDBi \u0111em \u0111\u1ED3 v\u1EC1."
+  - id: M7_TAPE_EVIDENCE
+    title: "B\u1EA3n ghi \xB7 00:28"
+    body: "\u201CCon bi\u1EBFt m\u1EB9 ch\u01B0a \u0111\u01B0a ch\xE1u \u0111i.\u201D Tr\u01B0\u1EDBc \u0111\xF3, ng\u01B0\u1EDDi n\xF3i nh\u1EAFc t\u1EADp 24 v\xE0 ch\u1ED7 ti\u1EBFp nh\u1EADn \u0111\u1EC3 v\u1EAFng."
+  - id: M7_COMPLICITY_CONCLUSION
+    title: "Hai l\u1EDDi c\u1EE7a c\xF9ng m\u1ED9t ng\u01B0\u1EDDi"
+    body: "Nam ghi c\u1EA1nh nhau c\xE2u \u201Ccon bi\u1EBFt\u201D tr\xEAn b\u0103ng v\xE0 c\xE2u \u201Canh v\u1EABn n\xF3i y nh\u01B0 m\u1EB9\u201D trong th\u01B0."
+  - id: M7_DISCOVERY_TRACE
+    title: "L\xE1 th\u01B0 v\xE0 ch\xE2n gh\u1EBF"
+    body: "L\xFAc th\u01B0 c\xF2n trong tay ng\u01B0\u1EDDi m\u1EB9, gh\u1EBF \u0111\u1EE9ng. L\xFAc th\u01B0 r\u01A1i, ch\xE2n gh\u1EBF \u0111\xE3 x\xF4 kh\u1ECFi v\u1EBFt tr\xEAn g\u1EA1ch."
+  - id: M7_TIMELINE_EVIDENCE
+    title: "Hai c\u1EA3nh c\xF3 c\xF9ng d\u1EA5u tr\xEAn c\xE1n"
+    body: "\u1EDE c\u1EA3nh ng\u01B0\u1EDDi ch\u1ED3ng g\u1EE5c, gh\u1EBF \u0111\xE3 \u0111\u1ED5. C\u1EA3nh sau c\xF3 ng\u01B0\u1EDDi m\u1EB9 v\xE0 con dao mang c\xF9ng v\u1EBFt \u1EDF c\xE1n."
+  - id: M7_TIMELINE_CONCLUSION
+    title: "C\xE1c c\u1EA3nh Nam \u0111\xE3 x\u1EBFp"
+    body: "Th\u01B0 m\u1EDF khi gh\u1EBF c\xF2n \u0111\u1EE9ng. Trong hai c\u1EA3nh sau, Nam \u0111\xE1nh d\u1EA5u chi\u1EBFc gh\u1EBF \u0111\u1ED5 v\xE0 v\u1EBFt \u1EDF c\xE1n dao."
+  - id: M7_CACHE_MARK
+    title: "Kh\xF3a h\u1ED9p \xB7 r\xE3nh tr\u01B0\u1EE3t"
+    body: "\u0110\u1EA7u tr\xE1i h\u1EDF v\xE0 b\xF3ng v\xEC c\u1ECD nhi\u1EC1u. \u0110\u1EA7u ph\u1EA3i c\xF3 mi\u1EBFng \u0111\u1ED3ng ch\u1EB7n."
+  - id: M7_WIFE_NOTE
+    title: "Th\u01B0 c\u1EE7a ng\u01B0\u1EDDi m\u1EB9 \xB7 s\u1ED5 y b\u1EA1"
+    body: "Th\u01B0 ng\xE0y 21/9. Ng\u01B0\u1EDDi m\u1EB9 ghi trang b\xE1c s\u0129 v\u1EABn tr\u1EAFng r\u1ED3i h\u1ECFi ch\u1ED3ng c\xF2n gi\u1EEF t\u1EDD h\u1EB9n c\u1EE7a con kh\xF4ng."
+  - id: M7_BOX_NOTE
+    title: "M\u1EA9u gi\u1EA5y ghi c\xE1ch m\u1EDF h\u1ED9p"
+    body: "D\xF2ng ng\xE0y 21/9 nh\u1EAFc t\u1EDBi c\xE1c thanh tr\u01B0\u1EE3t, d\u1EA5u kh\u1EAFc d\u01B0\u1EDBi \u0111\xE1y v\xE0 b\u1ED1n c\xE1nh hoa tr\xEAn n\u1EAFp."
+  dialogues:
+  - id: M7_TAPE_TRANSCRIPT
+    speaker: "Cu\u1ED9n b\u0103ng trong m\xE1y"
+    clueOnComplete: M7_TAPE_EVIDENCE
+    puzzleOnComplete: 
+    documentId: cassette-transcript
+    lines:
+    - "Ph\u1EA7n \u0111\u1EA7u b\u1EA3n ghi."
+    - "Ph\u1EA7n cu\u1ED1i b\u1EA3n ghi."
+    illustrations:
+    - {fileID: 21300000, guid: 40ac887d634e4af8944d0db03f53c4e1, type: 3}
+    - {fileID: 21300000, guid: 65007142c39143f59f0167b22a163cb0, type: 3}
+  - id: M7_MEMORY_SEQUENCE
+    speaker: Nam
+    clueOnComplete: 
+    puzzleOnComplete: 
+    documentId: 
+    lines:
+    - "C\xE1i gh\u1EBF v\u1EABn k\xEA c\u1EA1nh b\xE0n."
+    - "L\u1EA1 th\u1EADt. Trong l\u1EDDi k\u1EC3, gh\u1EBF \u0111\u1ED5 s\xE1t c\u1EEDa c\u01A1 m\xE0."
+    illustrations:
+    - {fileID: 21300000, guid: 978da5661c164da68e22d0b2cbb9f3d6, type: 3}
+    - {fileID: 21300000, guid: 51950da71b38484da59a3e3d844f2d2d, type: 3}
+  - id: M7_KNIFE_LINK
+    speaker: Nam
+    clueOnComplete: 
+    puzzleOnComplete: 
+    documentId: 
+    lines:
+    - "C\xE1i v\u1EBFt s\u1EABm tr\xEAn c\xE1n... \u0111\xFAng l\xE0 con dao \u1EA5y."
+    - "L\xFAc m\xECnh gi\u01A1 n\xF3 l\xEAn, \xF4ng \u1EA5y l\xF9i h\u1EB3n kh\u1ECFi c\u1EEDa."
+    illustrations:
+    - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
+    - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 7,\n    \"roomId\": \"M7_CARE_CORNER\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [],\n    \"clues\": [],\n    \"solvedPuzzles\": [],\n    \"completedEvents\": [],\n    \"unlockedRooms\": [\n        \"M7_CARE_CORNER\"\n    ],\n    \"choices\": [],\n    \"dread\": 5,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"
