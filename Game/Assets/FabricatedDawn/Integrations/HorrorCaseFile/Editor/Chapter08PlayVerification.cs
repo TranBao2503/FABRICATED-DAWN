@@ -165,6 +165,8 @@ namespace FabricatedDawn.CaseFile.Editor
                         Pass(integrated
                             ? "M7 → M8 transfers the entire earned checkpoint, with only the destination and travel event added."
                             : "M7 → M8 transfers the entire preview fixture checkpoint, with only the destination and travel event added.");
+                        CampaignPlayVerification.VerifyEarlierChapterUi(ui);
+                        Pass("Chapter 8 renders items and journal notes from Chapters 1–6 after the scene transfer.");
                         Chapter07PlayVerification.Examine(root, "M8_OBSERVE_A", "M8_MARK_NEAR");
                         Click(root, "M8_LOOP_FORWARD");
                         break;
@@ -460,7 +462,8 @@ namespace FabricatedDawn.CaseFile.Editor
             Require(candidate.ending == StoryEnding.None && candidate.world == WorldPhase.PastEnclosed,
                 "Arriving with the requirements triggered Good before confirmation.");
             if (FullGamePlayTour.Active) FullGamePlayTour.CheckHistory(candidate);
-            else Require(candidate.choices.Count == 0, "The route used an imported choice.");
+            else Require(candidate.choices.SequenceEqual(CheckpointCodec.Restore(transitionCheckpoint).choices),
+                "The Chapter 8 route changed an earlier choice.");
             Require(choice.requiredPuzzles.ToHashSet().SetEquals(new[] { "M8_ANCHOR_PHOTO", "M8_ANCHOR_CHILD", "M8_ANCHOR_RECORD" }) &&
                 choice.requiredClues.ToHashSet().SetEquals(new[] { "M7_FEVER_CONCLUSION", "M7_COMPLICITY_CONCLUSION",
                     "M7_TIMELINE_CONCLUSION", "M8_CHECKABLE_RECORD" }), "The preview's Good conditions changed.");

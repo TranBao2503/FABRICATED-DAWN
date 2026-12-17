@@ -29,6 +29,9 @@ namespace FabricatedDawn.CaseFile
 
         private static Font AvailableFont(string family, Font fallback)
         {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            return fallback;
+#else
             if (System.Array.IndexOf(Font.GetOSInstalledFontNames(), family) < 0) return fallback;
             var font = Font.CreateDynamicFontFromOSFont(family, 32);
             foreach (char glyph in "ẮằặẤầậẾệểỄỵửởổộượăơđĐềữễò")
@@ -38,6 +41,7 @@ namespace FabricatedDawn.CaseFile
                 return fallback;
             }
             return font;
+#endif
         }
 
         private void AddReadingSize(VisualElement parent, VisualElement readingArea)

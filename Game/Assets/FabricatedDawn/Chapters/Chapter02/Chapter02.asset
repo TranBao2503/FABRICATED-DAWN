@@ -88,6 +88,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 4e570f340a10456ab7cada654f33fac9, type: 3}
     - id: DEMO_CORNER_HOTSPOT_1
       label: "\u0110i t\u1EDBi g\xF3c c\u1EE7a Bia"
       kind: 0
@@ -354,6 +355,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 1b857655915333c49b87bfe27d911503, type: 3}
     - id: RUSH_STRANGER
       label: "B\xF3ng ng\u01B0\u1EDDi ngo\xE0i ng\u01B0\u1EE1ng c\u1EEDa"
       kind: 0
@@ -403,6 +405,7 @@ MonoBehaviour:
       apparitionSeconds: 0.85
       apparitionApproaches: 1
       afterApparition: DEMO_RUN
+      cue: {fileID: 8300000, guid: ab3475f83bbf458e8869968da45c9f5d, type: 3}
   - id: DEMO_CHASE_STAIRS
     title: "C\u1EA7u thang trong b\xF3ng t\u1ED1i"
     subtitle: "M\xC0N 2 \xB7 NG\u01AF\u1EDCI TH\u1EE8 N\u0102M"
@@ -474,6 +477,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: DEMO_ESCAPE_DOWN
       label: "Xu\u1ED1ng t\u1EA7ng 1\nCh\u1EA1y ra ng\xF5"
       kind: 5
@@ -523,6 +527,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: DEMO_ESCAPE_HIDE
       label: "N\u1EA5p d\u01B0\u1EDBi c\u1EA7u thang"
       kind: 5
@@ -572,6 +577,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 045b7b0c3eff44a3a82617ca7d1b3eb7, type: 3}
   - id: DEMO_CHASE_HALL
     title: "H\xE0nh lang t\u1EA7ng 2"
     subtitle: "M\xC0N 2 \xB7 NG\u01AF\u1EDCI TH\u1EE8 N\u0102M"
@@ -692,6 +698,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 045b7b0c3eff44a3a82617ca7d1b3eb7, type: 3}
   - id: DEMO_BAD
     title: "Kh\xF4ng k\u1ECBp t\u1EDBi n\u01A1i tr\xFA \u1EA9n"
     subtitle: "M\xC0N 2 \xB7 NG\u01AF\u1EDCI TH\u1EE8 N\u0102M"
@@ -785,6 +792,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 5d070bb850b64c02b80206ec4d3cfbde, type: 3}
     - id: RUSH_TO_M3
       label: "\u0110\u1EE3i tr\u1EDDi s\xE1ng \u203A"
       kind: 5

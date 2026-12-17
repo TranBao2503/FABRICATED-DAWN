@@ -148,11 +148,11 @@ namespace FabricatedDawn
                 return Rest("Dao", "Lệ quỷ khựng lại. Nam có khoảng lặng để hoàn thành điểm neo hoặc đổi phòng.");
             }
             if (action == EncounterAction.Talisman && SpendProtection())
-                return Rest("Protection", "Vật hộ thân đã tắt sau một lần dùng. Nam kịp lùi vào chỗ tối.");
+                return Rest("Protection", "Vật hộ thân đã tắt sau một lần dùng. Nam kịp lùi vào chỗ trốn.");
             if (action == EncounterAction.Hide) Hidden = true;
             if (action == EncounterAction.LeaveCover) Hidden = false;
             if (Phase == EncounterPhase.Warning && Hidden)
-                return Rest("Cover", "Bà kéo dép qua cửa mà không thấy Nam. Có một khoảng lặng.");
+                return Rest("Cover", "Bà lê qua cửa mà không thấy Nam. Có một khoảng lặng.");
             if (Phase == EncounterPhase.Staggered && Timed) return null;
             if (Phase == EncounterPhase.Staggered)
             {

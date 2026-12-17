@@ -59,6 +59,10 @@ namespace FabricatedDawn.CaseFile
 #endif
             saves = new CheckpointStore(Path.Combine(saveDirectory, content.isStoryDemo ? Uri.EscapeDataString(content.contentId) + "-checkpoint.json" : "toolkit-checkpoint.json"), content.contentId);
             bodyFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // The browser player cannot use desktop font fallback for Vietnamese.
+            if (content.investigationHandwriting != null) bodyFont = content.investigationHandwriting;
+#endif
             root = GetComponent<UIDocument>().rootVisualElement;
             root.Clear(); root.style.backgroundColor = new Color(.025f, .02f, .02f); root.focusable = true;
             root.RegisterCallback<GeometryChangedEvent>(OnGeometry);
@@ -72,6 +76,7 @@ namespace FabricatedDawn.CaseFile
             ResetHorrorView();
             if (horrorBeds != null) foreach (var bed in horrorBeds) bed.Stop();
             horrorBeds = null;
+            if (menuMusic != null) menuMusic.Stop();
             if (typedFont != null && typedFont != bodyFont) Destroy(typedFont);
             SetPaused(false);
             root?.UnregisterCallback<GeometryChangedEvent>(OnGeometry);
@@ -85,6 +90,11 @@ namespace FabricatedDawn.CaseFile
             ClearHorrorPresentation();
             StopApparition();viewVersion++;
             if (session.Story.State.ending != StoryEnding.None && page != CaseFileScreen.MainMenu) page = CaseFileScreen.Ending;
+            if (canvas != null && CurrentScreen != page)
+            {
+                if (page == CaseFileScreen.Inventory) PlayChapterCue(content.inventoryCue);
+                if (page == CaseFileScreen.Journal) PlayChapterCue(content.journalCue);
+            }
             CloseOverlay(); SetPaused(page == CaseFileScreen.Pause || page == CaseFileScreen.Ending);
             CurrentScreen = page; canvas?.RemoveFromHierarchy();
             canvas = new VisualElement { name = "fd-casefile-canvas" };
@@ -489,7 +499,10 @@ namespace FabricatedDawn.CaseFile
         private void ApplyInteraction(string id, InteractionResult result)
         {
             feedback = result.message;
-            PlayChapterCue(result.cue);
+            if (result.cue != null && campaign != null && campaign.ChapterForRoom(session.CurrentRoom.id) != chapter)
+                chapterArrivalCue = result.cue;
+            else
+                PlayChapterCue(result.cue);
             PlayChapterCue(result.encounterCue);
             Show(CaseFileScreen.Hud);
             if (result.checkpoint) Save(false);
@@ -758,7 +771,16 @@ namespace FabricatedDawn.CaseFile
                     .name = "fd-horror-settings";
             Button(screen.Q<VisualElement>(className: "fd-nav"), "Tải bản dự phòng", () =>
             {
-                try { saves.LoadBackup(session); chapterPreview = false; feedback = "Đã phục hồi checkpoint dự phòng."; Show(CaseFileScreen.Hud); }
+                try
+                {
+                    saves.LoadBackup(session);
+#if UNITY_EDITOR
+                    RestoreEarlierPreviewNotesAndItems();
+#endif
+                    chapterPreview = false;
+                    feedback = "Đã phục hồi checkpoint dự phòng.";
+                    Show(CaseFileScreen.Hud);
+                }
                 catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
                 { Message("Chưa tải được", ex.Message); }
             }, "fd-nav-button");
@@ -794,6 +816,7 @@ namespace FabricatedDawn.CaseFile
             }
             Button(card, session.DialogueLine + 1 == dialogue.lines.Length ? "Khép lại câu chuyện" : "Nói tiếp ›", () =>
             {
+                PlayChapterCue(content.dialogueAdvanceCue);
                 session.AdvanceDialogue();
                 CloseOverlay();
                 if (session.ActiveDialogue != null) Dialogue();
@@ -854,7 +877,14 @@ namespace FabricatedDawn.CaseFile
         }
         private bool Load()
         {
-            try { saves.Load(session); ResetHorrorView(); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true; }
+            try
+            {
+                saves.Load(session);
+#if UNITY_EDITOR
+                RestoreEarlierPreviewNotesAndItems();
+#endif
+                ResetHorrorView(); chapterPreview = false; feedback = "Đã tải toàn bộ trạng thái tại checkpoint."; return true;
+            }
             catch (Exception ex) when (ex is IOException || ex is ArgumentException || ex is UnauthorizedAccessException)
             { Message("Chưa tải được", ex.Message); return false; }
         }
@@ -887,7 +917,11 @@ namespace FabricatedDawn.CaseFile
             if (button == null) return;
             var label = button.Q<Label>(className: CurrentScreen == CaseFileScreen.MainMenu ? "s01-menu-item__label" : "s10-menu-label");
             if (label != null) { label.text = text; Vietnamese(label); }
-            button.clicked += action;
+            button.clicked += () =>
+            {
+                PlayChapterCue(content.menuClickCue);
+                action();
+            };
         }
         private void BindButton(string name, string text, Action action)
         {

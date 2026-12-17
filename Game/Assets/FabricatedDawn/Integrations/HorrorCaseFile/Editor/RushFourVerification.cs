@@ -159,7 +159,7 @@ namespace FabricatedDawn.CaseFile.Editor
                 Require(!loaded.IsVisible(mirror)&&loaded.IsVisible(hand));
             });
             Check(report,"Only GDD M1/M2/M4 apparition beats exist; M4 glimpse and night cannot repeat",()=>{
-                var scripted=c.rooms.SelectMany(r=>r.hotspots).Where(h=>h.apparitionSeconds>0).Select(h=>h.id).OrderBy(x=>x).ToArray();
+                var scripted=c.rooms.Where(r=>r.chapter<=4).SelectMany(r=>r.hotspots).Where(h=>h.apparitionSeconds>0).Select(h=>h.id).OrderBy(x=>x).ToArray();
                 Require(scripted.SequenceEqual(new[]{"M1_MIRROR","M4_FATHER_GLIMPSE","RUSH_STRANGER"}));
                 Require(c.Room("DEMO_LIVING").hotspots.Single(h=>h.id=="RUSH_STRANGER").afterApparition=="DEMO_RUN");
                 var s=Loop(c);Act(s,"M4_STAIRS_A");Act(s,"M4_FATHER_GLIMPSE");

@@ -43,8 +43,13 @@ namespace FabricatedDawn.CaseFile.Editor
         }
 
         internal const string EndFour = "M4_PAST_UP M4_TO_HIDDEN M4_MATCH_OBJECT M4_HIDDEN_BACK M4_PAST_DOWN M4_CHECK_EXIT M4_CHECK_WINDOW M4_PAST_UP M4_TO_HIDDEN M4_CONFIRM M4_REST M4_TO_M5";
-        internal const string Five = "M5_PICK_SHARD_1 M5_PICK_SHARD_2 M5_PICK_SHARD_3 M5_MERGE_SHARDS M5_TO_CHILD_ROOM M5_PICK_TOY_KEY @M5_TOY_KEY M5_OPEN_TOY_BOX M5_CHOICE_LEAVE M5_CHILD_BACK M5_TO_STUDY M5_CHECK_CALENDAR M5_CHECK_OLD_PHOTO M5_UNLOCK_DRAWER M5_TAKE_LETTER M5_TAKE_CASSETTE M5_READ_HUSBAND_SECRET M5_HIDE_AND_FLEE M5_CHASE_TO_SHRINE M5_EXAMINE_CLUES_IN_SHRINE M5_TO_M6_DREAM";
-        internal const string Six = "M6_MAP_WALL M6_SHRINE_BREACH M6_DODGE_FIRST_STRIKE M6_LEAVE_SHRINE_TO_M7_TARGET M6_TO_M7";
+        internal const string Five = "M5_PICK_SHARD_1 M5_PICK_SHARD_2 M5_PAST_BOWL_BALL M5_KITCHEN_EXIT M5_LIVING_UP " +
+            "M5_TO_CHILD_ROOM M5_PICK_SHARD_3 M5_MERGE_SHARDS M5_RED_BALL M5_FOLDED_CLOTH M5_PLACE_DRAWING M5_OPEN_TOY_BOX " +
+            "M5_READ_TOY_BOX M5_CHOICE_LEAVE M5_CHILD_BACK M5_TO_STUDY M5_CHECK_CALENDAR M5_CHECK_OLD_PHOTO M5_UNLOCK_DRAWER " +
+            "M5_READ_HUSBAND_SECRET M5_TAKE_LETTER M5_TAKE_CASSETTE M5_HIDE_AND_FLEE M5_CHASE_TO_SHRINE " +
+            "M5_TO_SHRINE_SAFE M5_EXAMINE_CLUES_IN_SHRINE M5_TO_M6_DREAM";
+        internal const string Six = "M6_REVIEW_AND_REST M6_DREAM_VOICE M6_HEAR_DREAM_WORDS M6_MAP_WALL M6_VIEW_MARKED_MAP " +
+            "M6_SHRINE_BREACH M6_READ_BREACH_TRACE M6_DODGE_FIRST_STRIKE M6_LEAVE_SHRINE_TO_M7_TARGET M6_NO_SAFE_ROOM M6_TO_M7";
 
         internal static void Route(AdventureSession s, string path)
         {
@@ -56,6 +61,13 @@ namespace FabricatedDawn.CaseFile.Editor
                     continue;
                 }
                 var result = s.Interact(id);
+                if (result.evidencePuzzle != null)
+                    result = id switch
+                    {
+                        "M5_MERGE_SHARDS" => s.SubmitEvidence(id, new[] { "M5_SHARD_1", "M5_SHARD_2", "M5_SHARD_3" }, Array.Empty<string>()),
+                        "M6_MAP_WALL" => s.SubmitEvidence(id, new[] { "M6_HIDDEN_WALL" }, new[] { "M6_DREAM_WORDS_CLUE" }),
+                        _ => throw new InvalidOperationException("Unexpected evidence puzzle: " + id)
+                    };
                 if (!result.succeeded) throw new InvalidOperationException(id + " " + result.message);
                 while (s.ActiveDialogue != null) s.AdvanceDialogue();
             }

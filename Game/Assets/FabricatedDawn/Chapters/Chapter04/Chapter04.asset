@@ -137,6 +137,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: M4_WRONG_A
       label: "Ph\xF2ng 203 \xB7 th\u1EED \u0111i l\u1ED1i n\xE0y"
       kind: 5
@@ -186,6 +187,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 9cf5b55285d187b48a229f3958749fa3, type: 3}
     - id: M4_ROUTE_A
       label: "Theo d\u1EA5u g\u1EA1ch, t\xECm l\u1ED1i v\u1EC1 b\u1EBFp \u203A"
       kind: 5
@@ -359,6 +361,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: M4_WRONG_B
       label: "Ph\xF2ng 302 \xB7 th\u1EED \u0111i l\u1ED1i n\xE0y"
       kind: 5
@@ -408,6 +411,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 9cf5b55285d187b48a229f3958749fa3, type: 3}
     - id: M4_ROUTE_B
       label: "Theo d\u1EA5u g\u1EA1ch, t\xECm l\u1ED1i v\u1EC1 b\u1EBFp \u203A"
       kind: 5
@@ -510,6 +514,7 @@ MonoBehaviour:
       apparitionSeconds: 0.32
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 0c431572c4c849aab37ef36d0347206c, type: 3}
   - id: M4_SIDE
     title: "C\u1EEDa ph\u1EE5 sau b\u1EBFp"
     subtitle: "M\xC0N 4 \xB7 C\xC1NH C\u1EECA TR\u1EDE V\u1EC0"
@@ -582,6 +587,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}
     - id: M4_OPEN_DOOR
       label: "M\u1EDF c\u1EEDa ph\u1EE5, b\u01B0\u1EDBc ra ngo\xE0i \u203A"
       kind: 5
@@ -631,6 +637,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 84451c00040b4c70aabfc1222fd60c91, type: 3}
     - id: M4_SIDE_BACK
       label: "Quay v\u1EC1 chi\u1EBFu ngh\u1EC9 \u203A"
       kind: 5
@@ -969,6 +976,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: f50976dcaad74ab1a3c6e25401ca40d7, type: 3}
     - id: M4_PAST_DOWN
       label: "Xu\u1ED1ng l\u1ED1i v\xE0o \u203A"
       kind: 5
@@ -1144,6 +1152,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: cdb2d53598a14141b62f01e1319a6ebf, type: 3}
     - id: M4_HIDDEN_BACK
       label: "Ra h\xE0nh lang c\u0169 \u203A"
       kind: 5
@@ -1327,6 +1336,7 @@ MonoBehaviour:
       destinationRoom: M5_PAST_DINING
       opensDestination: 1
       checkpointAfter: 1
+      cue: {fileID: 8300000, guid: 2ad3102be91aae747ba1356be51fd1a8, type: 3}
   clues:
   - id: M3_PHOTO
     title: "\u1EA2nh gia \u0111\xECnh (?)"

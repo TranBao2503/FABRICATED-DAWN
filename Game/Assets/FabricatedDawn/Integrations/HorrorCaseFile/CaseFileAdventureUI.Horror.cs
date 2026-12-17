@@ -10,7 +10,7 @@ namespace FabricatedDawn.CaseFile
         private string ambienceRoom;
         private HorrorAmbience? ambienceOverride;
         private AudioSource[] horrorBeds;
-        private AudioSource horrorCue, warningAudio;
+        private AudioSource horrorCue, warningAudio, menuMusic;
         private int warningAudioBeat;
         private VisualElement horrorStage, horrorProps, horrorLight, horrorImage, horrorBlocker, horrorCutaway;
         private VisualElement horrorImageWindow;
@@ -51,6 +51,7 @@ namespace FabricatedDawn.CaseFile
         {
             if (session == null || content.horror == null) return;
             float elapsed = Time.unscaledDeltaTime;
+            UpdateMenuMusic();
             UpdateAmbience(elapsed);
             UpdateWarningAudio();
             if (!CanPresentHorror()) return;
@@ -355,9 +356,32 @@ namespace FabricatedDawn.CaseFile
             }
         }
 
+        private void UpdateMenuMusic()
+        {
+            if (CurrentScreen != CaseFileScreen.MainMenu || content.menuMusic == null)
+            {
+                if (menuMusic != null && (menuMusic.isPlaying || menuMusic.volume != 0))
+                {
+                    menuMusic.Stop();
+                    menuMusic.volume = 0;
+                }
+                return;
+            }
+
+            if (menuMusic == null)
+            {
+                menuMusic = NewChapterSource();
+                menuMusic.clip = content.menuMusic;
+                menuMusic.loop = true;
+            }
+            menuMusic.volume = .28f * ChapterMaster * ReadHorrorSetting("Ambience", 1);
+            if (!menuMusic.isPlaying && menuMusic.volume > 0) menuMusic.Play();
+        }
+
         private void UpdateAmbience(float elapsed)
         {
-            bool audible = session.Horror.Active && CurrentScreen == CaseFileScreen.Hud;
+            bool earlyChapter = content.menuMusic != null && session.CurrentRoom.chapter < 7;
+            bool audible = (session.Horror.Active || earlyChapter) && CurrentScreen == CaseFileScreen.Hud;
             if (horrorBeds == null)
             {
                 if (!audible) return;
@@ -373,7 +397,9 @@ namespace FabricatedDawn.CaseFile
                     horrorBeds[index] = source;
                 }
             }
-            var mask = session.CurrentRoom.chapter == 7
+            var mask = earlyChapter
+                ? session.Story.State.world == WorldPhase.PastEnclosed ? HorrorAmbience.Electricity : HorrorAmbience.Fan
+                : session.CurrentRoom.chapter == 7
                 ? HorrorAmbience.Fan | HorrorAmbience.Insects | HorrorAmbience.Lane | HorrorAmbience.Electricity
                 : HorrorAmbience.Electricity | HorrorAmbience.Breath;
             if (session.CurrentRoom.id == content.horror.quietRoom) mask = HorrorAmbience.None;

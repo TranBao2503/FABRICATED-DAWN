@@ -222,6 +222,7 @@ namespace FabricatedDawn
         public WoodBoxDefinition woodBox;
         public TextAsset investigationDocuments;
         public Font investigationHandwriting;
+        public AudioClip menuMusic, inventoryCue, journalCue, dialogueAdvanceCue, menuClickCue;
         public ItemDefinition[] items = Array.Empty<ItemDefinition>();
         public AdventureRoom[] rooms = Array.Empty<AdventureRoom>();
         public ClueDefinition[] clues = Array.Empty<ClueDefinition>();

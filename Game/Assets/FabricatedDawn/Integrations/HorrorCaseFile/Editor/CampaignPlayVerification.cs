@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using FabricatedDawn.Editor;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -45,12 +46,18 @@ namespace FabricatedDawn.CaseFile.Editor
                     case 0:
                         if(ui.chapter.number!=0)return;
                         Require(ui.CurrentScreen==CaseFileScreen.MainMenu,"Opening menu missing");
-                        ui.UseVerificationCheckpointDirectory(directory);Click(ui,"menu-item-02");
+                        ui.UseVerificationCheckpointDirectory(directory);
+                        if(!ui.GetComponents<AudioSource>().Any(source=>source.clip==ui.content.menuMusic && source.isPlaying && source.volume>0))return;
+                        Passed("Main Menu plays the campaign soundtrack with isolated default audio settings");
+                        Click(ui,"menu-item-02");
                         Require(ui.Session.CurrentRoom.id=="RUSH_INTRO","Game did not begin with existing opening");
                         Passed("Opening scene starts with the unchanged introduction");ui.Interact("RUSH_INTRO_NEXT");break;
                     case 1:
                         if(ui.chapter.number!=1)return;
                         Entry(ui,1);Require(ui.GetComponent<UIDocument>().rootVisualElement.Q<Button>("M1_DAY_KEY_PICK")!=null,"Chapter 1 hotspot missing");
+                        Require(ui.GetComponents<AudioSource>().Any(source=>!source.loop && source.isPlaying && source.volume>0),
+                            "The Opening transition sound did not reach Chapter 1.");
+                        Passed("Opening transition cue plays in Chapter 1 after the scene switch");
                         Passed("Opening → Chapter 1 preserves state and renders the existing interaction");
                         var second=RushFourVerification.AtEvening(ui.content);Act(second,"M1_NEXT_EVENING");Talk(second,"M1_END_GROUP");
                         ui.Session.Restore(second.Story.CaptureCheckpoint());ui.Show(CaseFileScreen.Hud);ui.Interact("M1_TO_M2");break;
@@ -127,7 +134,47 @@ namespace FabricatedDawn.CaseFile.Editor
             foreach(var root in ui.gameObject.scene.GetRootGameObjects())
                 foreach(var component in root.GetComponentsInChildren<Transform>(true))
                     Require(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(component.gameObject)==0,"Missing script: "+component.name);
+            if (chapterNumber is 7 or 8) VerifyEarlierChapterUi(ui);
             Passed("Direct Play Chapter "+chapterNumber+": correct checkpoint, scene art, controls and isolated save");
+            if (chapterNumber == 8) VerifyOlderFinalePreview(ui);
+        }
+        static void VerifyOlderFinalePreview(CaseFileAdventureUI ui) {
+            var earlier = CheckpointCodec.Restore(ui.campaign.chapters[7].editorPreviewCheckpoint);
+            var older = CheckpointCodec.Restore(ui.chapter.editorPreviewCheckpoint);
+            older.inventory.RemoveAll(item => earlier.inventory.Exists(oldItem => oldItem.id == item.id));
+            older.clues.RemoveAll(earlier.clues.Contains);
+            older.solvedPuzzles.RemoveAll(earlier.solvedPuzzles.Contains);
+            older.completedEvents.RemoveAll(earlier.completedEvents.Contains);
+            older.choices.Clear();
+            var oldSession = new AdventureSession(ui.content);
+            oldSession.Restore(CheckpointCodec.Capture(older));
+            new CheckpointStore(ui.CheckpointPath, ui.content.contentId).Save(oldSession);
+
+            ui.Show(CaseFileScreen.MainMenu);
+            Click(ui, "menu-item-01");
+            VerifyEarlierChapterUi(ui);
+            var loaded = ui.Session.Story.State;
+            var saved = oldSession.Story.State;
+            Require(loaded.roomId == saved.roomId && loaded.choices.SequenceEqual(saved.choices) &&
+                loaded.solvedPuzzles.SequenceEqual(saved.solvedPuzzles) &&
+                loaded.inventory.Exists(item => item.id == "ITEM_MEMORY_KNIFE") &&
+                loaded.clues.Contains("M7_TIMELINE_CONCLUSION"),
+                "Loading an older preview changed its investigation or choices.");
+            Passed("Continue from an older Chapter 8 preview restores earlier notes and items while retaining the investigation.");
+        }
+        internal static void VerifyEarlierChapterUi(CaseFileAdventureUI ui) {
+            var root = ui.GetComponent<UIDocument>().rootVisualElement;
+            ui.Show(CaseFileScreen.Inventory);
+            Require(root.Q<Button>("fd-item-M1_KEY") != null && root.Q<Button>("fd-item-M5_CASSETTE") != null,
+                "The inventory omits items acquired in earlier chapters.");
+            ui.Show(CaseFileScreen.Journal);
+            const string clueId = "M6_BREACH_CLUE";
+            Require(root.Q<Button>("fd-clue-M1_ROUTE_CLUE") != null && root.Q<Button>("fd-clue-" + clueId) != null,
+                "The journal omits notes from earlier chapters.");
+            Click(ui, "fd-clue-" + clueId);
+            Require(root.Q<Label>("page-title-1")?.text == ui.content.Clue(clueId).title,
+                "The earlier note cannot be opened.");
+            ui.Show(CaseFileScreen.Hud);
         }
         static void Entry(CaseFileAdventureUI ui,int chapter) {
             Require(ui.CurrentScreen==CaseFileScreen.Hud,"Scene did not resume its HUD");

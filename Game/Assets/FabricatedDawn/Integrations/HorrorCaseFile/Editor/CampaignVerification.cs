@@ -55,6 +55,29 @@ namespace FabricatedDawn.CaseFile.Editor
                         else Require(preview.Story.State.world == WorldPhase.PastEnclosed);
                     }
                 });
+                Check(report, "Finale previews include the items and notes earned through Chapter 6", () => {
+                    var route = new AdventureSession(content);
+                    route.Restore(game.chapters[5].editorPreviewCheckpoint);
+                    FullCampaignSetup.Route(route, FullCampaignSetup.Five);
+                    var chapterSix = CheckpointCodec.Restore(game.chapters[6].editorPreviewCheckpoint);
+                    var afterFive = route.Story.State;
+                    Require(afterFive.roomId == chapterSix.roomId && afterFive.clues.SequenceEqual(chapterSix.clues) &&
+                        afterFive.solvedPuzzles.SequenceEqual(chapterSix.solvedPuzzles) &&
+                        afterFive.choices.SequenceEqual(chapterSix.choices),
+                        "Chapter 6 preview differs from the Chapter 5 story route.");
+                    FullCampaignSetup.Route(route, FullCampaignSetup.Six);
+                    var earned = route.Story.State;
+                    foreach (int number in new[] { 7, 8 })
+                    {
+                        var preview = CheckpointCodec.Restore(game.chapters[number].editorPreviewCheckpoint);
+                        Require(earned.inventory.Select(item => JsonUtility.ToJson(item))
+                            .SequenceEqual(preview.inventory.Take(earned.inventory.Count).Select(item => JsonUtility.ToJson(item))),
+                            "Preview inventory differs from the Chapter 6 route: " + number);
+                        Require(earned.clues.SequenceEqual(preview.clues.Take(earned.clues.Count)),
+                            "Preview journal differs from the Chapter 6 route: " + number);
+                        Require(earned.choices.SequenceEqual(preview.choices), "Preview lost the Chapter 5 choice: " + number);
+                    }
+                });
                 Check(report,"Existing checkpoint format restores inventory, clues and the enclosed world",()=>{
                     var old=RushFourVerification.Past(source);
                     var directory=Path.Combine(Path.GetTempPath(),"FabricatedDawn-ChapterChecks",Guid.NewGuid().ToString("N"));
@@ -73,6 +96,18 @@ namespace FabricatedDawn.CaseFile.Editor
                     Require(new[] { game.settings, game.middleSettings, game.dreamSettings, game.finaleSettings }
                         .All(s => s != null && s.rooms.Length == 0 && s.clues.Length == 0 && s.dialogues.Length == 0),
                         "Settings must not duplicate chapter content.");
+                });
+                Check(report, "Opening and all chapters reference preloaded campaign audio", () => {
+                    var interfaceCues = new[] { content.menuMusic, content.menuClickCue, content.inventoryCue,
+                        content.journalCue, content.dialogueAdvanceCue };
+                    Require(interfaceCues.All(clip => clip != null && clip.preloadAudioData), "Missing or unloaded UI audio.");
+                    foreach (var chapter in game.chapters)
+                    {
+                        var cues = chapter.rooms.SelectMany(room => room.hotspots)
+                            .Select(hotspot => hotspot.cue).Where(clip => clip != null).ToArray();
+                        Require(cues.Length > 0 && cues.All(clip => clip.preloadAudioData),
+                            "Missing or unloaded chapter cues: " + chapter.number);
+                    }
                 });
                 Check(report,"Each scene references its own chapter and the shared campaign, with no duplicate controller",()=>{
                     foreach(var chapter in game.chapters) {

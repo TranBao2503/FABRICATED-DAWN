@@ -26,28 +26,28 @@ MonoBehaviour:
   - M5_SHRINE_M5
   - M6_DREAM_SHRINE
   - M6_HALL_TO_M7
-  initialObjective: "M\xE0n 5: T\xECm \u0111\u1EE7 3 m\u1EA3nh tranh s\xE1p, m\u1EDF h\u1ED9p \u0111\u1ED3 ch\u01A1i c\u1EE7a b\xE9 v\xE0 ng\u0103n k\xE9o c\u1EE7a ch\u1ED3ng."
+  initialObjective: "Màn 5: Kiểm tra dấu vết trong bếp rồi tìm và ghép ba mảnh tranh sáp."
   objectiveUpdates:
   - afterPuzzle: M5_SHARDS_READY
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "\u0110\xE3 \u0111\u1EE7 3 m\u1EA3nh tranh s\xE1p: t\u1EDBi g\xF3c ng\u1EE7 t\xECm ch\xECa v\xE0 m\u1EDF h\u1ED9p c\u0169 c\u1EE7a b\xE9."
+    text: "Đặt tranh đã ghép cạnh giường. Kiểm tra quả bóng và tấm vải gấp trước khi quyết định về món đồ chơi."
   - afterPuzzle: M5_TOY_DECIDED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "\u0110\xE3 x\u1EED l\xFD \u0111\u1ED3 ch\u01A1i c\u1EE7a b\xE9. N\u1EBFu ch\u01B0a, h\xE3y m\u1EDF ng\u0103n k\xE9o kh\xF3a c\u1EE7a ng\u01B0\u1EDDi ch\u1ED3ng b\u1EB1ng m\xE3 t\u1EEB l\u1ECBch v\xE0 \u1EA3nh c\u0169."
+    text: "Sang phòng làm việc. Kiểm tra lịch, ảnh cũ và ngăn kéo khóa để tìm mảnh ghi chú."
   - afterPuzzle: M5_HUSBAND_OPENED
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "\u0110\xE3 \u0111\u1ECDc th\u01B0 v\xE0 nghe b\u0103ng. Ti\u1EBFng ru vang g\u1EA7n: n\u1EA5p v\xE0 r\xFAt v\u1EC1 ph\xF2ng th\u1EDD!"
+    text: "Đã ghi lại chi tiết trên mảnh giấy. Tiếng ru đang đến gần. Nấp rồi rút về phòng thờ."
   - afterPuzzle: M5_FLED_TO_SHRINE
     afterEvent: 
     afterClue: 
     roomId: 
-    text: "\u0110\xE3 tho\xE1t ti\u1EBFng ru. V\u1EC1 ph\xF2ng th\u1EDD \u0111\u1ED1i chi\u1EBFu th\u01B0, s\u1ED5 v\xE0 b\u0103ng."
+    text: "Về phòng thờ để đối chiếu những dấu vết đã ghi trong sổ."
   - afterPuzzle: M5_SHRINE_CLUE
     afterEvent: 
     afterClue: 

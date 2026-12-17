@@ -21,7 +21,7 @@ MonoBehaviour:
   initiallyUnlockedRooms:
   - M6_DREAM_SHRINE
   - M6_HALL_TO_M7
-  initialObjective: "M\xE0n 6: L\u1EAFng nghe l\u1EDDi nh\u1EAFc trong gi\u1EA5c m\u01A1 v\xE0 \u0111\u1ED1i chi\u1EBFu v\u1EDBi s\u01A1 \u0111\u1ED3 nh\xE0 qu\xE1 kh\u1EE9."
+  initialObjective: "Màn 6: Xem lại ghi chép và nghỉ tại phòng thờ. Lắng nghe lời nhắc trong mơ rồi đối chiếu với sơ đồ."
   objectiveUpdates:
   - afterPuzzle: M6_DREAM_GUESSED
     afterEvent: 

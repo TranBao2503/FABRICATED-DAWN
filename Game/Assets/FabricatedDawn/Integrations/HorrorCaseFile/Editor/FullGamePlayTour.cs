@@ -66,7 +66,13 @@ namespace FabricatedDawn.CaseFile.Editor
                 pass($"Chapter {step}: scene and complete transferred state match");
                 Debug.Log($"FULL_ENTRY {step} {session.CurrentRoom.id} items={session.Story.State.inventory.Count} clues={session.Story.State.clues.Count}");
             }
-            if (step == 7) { CheckHistory(session.Story.State); return true; }
+            if (step == 7)
+            {
+                CheckHistory(session.Story.State);
+                CampaignPlayVerification.VerifyEarlierChapterUi(ui);
+                pass("Chapter 7 renders inventory and journal history earned in Chapters 1–6.");
+                return true;
+            }
             if (step > 0) FullCampaignSetup.Route(session, Routes[step]);
             ui.Show(CaseFileScreen.Hud);
             ui.Interact(Exits[step]);
@@ -81,7 +87,8 @@ namespace FabricatedDawn.CaseFile.Editor
         {
             if (!state.choices.Contains("rescue:DEMO_ESCAPE_DOWN") || !state.choices.Contains("M5_CHOICE_LEAVE") ||
                 state.childHarmed || state.protectionCharges != 0 || state.sanctuary != SanctuaryPhase.Broken ||
-                !state.clues.Contains("M5_CHOICE_LEAVE_CLUE") || !state.solvedPuzzles.Contains("M6_BREACH_ESCAPED") ||
+                !new[]{"M1_ROUTE_CLUE","M5_CHOICE_LEAVE_CLUE","M6_BREACH_CLUE"}.All(state.clues.Contains) ||
+                !state.solvedPuzzles.Contains("M6_BREACH_ESCAPED") ||
                 !new[]{"RUSH_WARD","M5_HUSBAND_LETTER","M5_CASSETTE"}.All(id=>state.inventory.Any(i=>i.id==id)))
                 throw new Exception("Earlier chapter progress changed");
         }

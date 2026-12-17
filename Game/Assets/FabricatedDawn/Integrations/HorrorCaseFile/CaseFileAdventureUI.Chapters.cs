@@ -15,12 +15,14 @@ namespace FabricatedDawn.CaseFile
         private AdventureDefinition runtimeContent;
         private bool chapterLoading;
         private bool chapterPreview;
+        private AudioClip chapterArrivalCue;
         private static ChapterTransfer pendingChapter;
         public string CheckpointPath => saves?.FilePath;
 
         private sealed class ChapterTransfer
         {
             public string contentId, roomId, checkpoint, selectedItem, feedback, checkpointPath;
+            public AudioClip arrivalCue;
 #if UNITY_EDITOR
             public bool standalone;
             public System.Collections.Generic.Dictionary<string, float> isolatedHorrorSettings;
@@ -57,6 +59,7 @@ namespace FabricatedDawn.CaseFile
 #if UNITY_EDITOR
             isolatedHorrorSettings = transfer.isolatedHorrorSettings;
 #endif
+            PlayChapterCue(transfer.arrivalCue);
             return true;
         }
 
@@ -73,6 +76,27 @@ namespace FabricatedDawn.CaseFile
                 ? session.CurrentRoom.description : "Bắt đầu hành trình của Nam.";
             Show(CaseFileScreen.Hud);
         }
+
+#if UNITY_EDITOR
+        private void RestoreEarlierPreviewNotesAndItems()
+        {
+            var state = session.Story.State;
+            if (!standaloneChapterPreview || campaign == null || state.chapter is not (7 or 8) ||
+                state.completedEvents.Contains("interaction:M6_TO_M7") ||
+                state.completedEvents.Contains("pickup:M1_AMULET")) return;
+
+            // Older standalone saves started with the investigation and had no history from M1–6.
+            var chapterSeven = Array.Find(campaign.chapters, entry => entry.number == 7);
+            var earlier = CheckpointCodec.Restore(chapterSeven.editorPreviewCheckpoint);
+            var items = earlier.inventory.FindAll(item =>
+                (state.world == WorldPhase.PastEnclosed || !item.pastOnly) &&
+                !state.inventory.Exists(current => current.id == item.id) &&
+                !state.completedEvents.Contains("pickup:" + item.id));
+            state.inventory.InsertRange(0, items);
+            foreach (var item in items) session.Story.CompleteEvent("pickup:" + item.id);
+            state.clues.InsertRange(0, earlier.clues.FindAll(id => !state.clues.Contains(id)));
+        }
+#endif
 
         private void RestartGame()
         {
@@ -99,7 +123,7 @@ namespace FabricatedDawn.CaseFile
             pendingChapter = new ChapterTransfer {
                 contentId = content.contentId, roomId = session.CurrentRoom.id,
                 checkpoint = session.CaptureCheckpoint(), selectedItem = session.SelectedItemId,
-                feedback = feedback, checkpointPath = saves.FilePath
+                feedback = feedback, checkpointPath = saves.FilePath, arrivalCue = chapterArrivalCue
             };
 #if UNITY_EDITOR
             pendingChapter.standalone = standaloneChapterPreview;

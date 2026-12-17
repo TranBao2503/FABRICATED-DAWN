@@ -160,12 +160,13 @@ namespace FabricatedDawn.CaseFile.Editor
                         Require(ui.Session.CurrentRoom.id == "M7_BEDROOM_1_PAST" &&
                             ui.Session.Story.State.world == WorldPhase.PastEnclosed &&
                             ui.Session.Story.State.sanctuary == SanctuaryPhase.Broken && ui.Session.Story.State.dread == 5 &&
-                            ui.Session.Story.State.choices.Count == 0 &&
-                            ui.Session.Story.State.inventory.Count == 0 &&
-                            ui.Session.Story.State.clues.Count == 0, "Preview synthesized prior chapter progress.");
+                            ui.Session.Story.State.choices.Contains("M5_CHOICE_LEAVE") &&
+                            !ui.Session.Story.State.inventory.Exists(item => item.id == "ITEM_PENCIL") &&
+                            !ui.Session.Story.State.clues.Contains("M7_FEVER_LOG"), "The preview did not start before Chapter 7 investigation.");
+                        CampaignPlayVerification.VerifyEarlierChapterUi(ui);
                         if (!SessionState.GetBool(WoodBoxOnly, false) && !SessionState.GetBool(LockPickOnly, false))
                             SilenceAndReduce(ui, root);
-                        Pass("Standalone entry is PastEnclosed with a broken sanctuary and no imported M5/M6 choices or items.");
+                        Pass("Standalone Chapter 7 opens with earlier items and notes, before any Chapter 7 investigation.");
                         woodBoxTour = WoodBoxPlayVerification.Tour(ui, root, Pass);
                         break;
                     case 1:
@@ -221,7 +222,8 @@ namespace FabricatedDawn.CaseFile.Editor
                             taskPage.Query<Label>().ToList().Exists(label => label.text == "Chưa biết"), "The journal lost the current task.");
                         Click(root, "fd-horror-marginalia");
                         if (FullGamePlayTour.Active) FullGamePlayTour.CheckHistory(story);
-                        else Require(story.choices.Count == 0, "The optional journal page made a story choice.");
+                        else Require(story.choices.SequenceEqual(CheckpointCodec.Restore(ui.chapter.editorPreviewCheckpoint).choices),
+                            "The optional journal page changed a story choice.");
                         ui.Show(CaseFileScreen.Hud);
                         ui.Show(CaseFileScreen.Journal);
                         Require(root.Q("fd-horror-margin") == null, "The journal horror repeated.");
@@ -512,7 +514,9 @@ namespace FabricatedDawn.CaseFile.Editor
                         Click(root, "menu-item-02");
                         Require(ui.Session.CurrentRoom.id == "M7_BEDROOM_1_PAST" &&
                             ui.Session.Story.State.world == WorldPhase.PastEnclosed &&
-                            ui.Session.Story.State.inventory.Count == 0, "New game after Continue did not reset correctly.");
+                            !ui.Session.Story.State.inventory.Exists(item => item.id == "ITEM_PENCIL") &&
+                            !ui.Session.Story.State.clues.Contains("M7_FEVER_LOG"), "New game after Continue did not reset correctly.");
+                        CampaignPlayVerification.VerifyEarlierChapterUi(ui);
                         Pass("Unity scene reload can Continue; New Game resets to the standalone Chapter07 entry.");
                         Finish(null);
                         return;

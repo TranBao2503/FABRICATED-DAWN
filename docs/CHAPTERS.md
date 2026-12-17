@@ -27,6 +27,7 @@ Mỗi asset chapter chứa phòng, hotspot, lời thoại và manh mối do màn
 
 - Phòng, vị trí tương tác, thoại và manh mối: sửa `.asset` của chapter trong Inspector; giữ nguyên ID đang dùng.
 - Cấu hình chung và thứ tự objective: `Shared/GameSettings.asset`. File này chỉ giữ cấu hình, được ghép với các chapter khi chạy.
+- Nhạc menu và tiếng giao diện nằm trong `Shared/GameSettings.asset`. Tiếng tương tác dùng trường `cue` trong hotspot của từng màn. Clip dùng chung từ bộ sound nằm ở `Audio/Campaign`; màn 7–8 tiếp tục dùng cấu hình kinh dị hiện có. Các clip đang dùng được bật Preload Audio Data để bản web nạp dữ liệu trước khi phát.
 - Hình ảnh: thư mục Art dùng chung. Không đổi bố cục hay tạo art trong lượt tách này.
 - UI và chuyển chapter: `Assets/FabricatedDawn/Integrations/HorrorCaseFile/CaseFileAdventureUI.cs` và `CaseFileAdventureUI.Chapters.cs`.
 - Schema: package `Packages/com.4koq.fabricated-dawn/Runtime/AdventureChapterDefinition.cs`, `AdventureCampaignDefinition.cs` và `AdventureDefinition.cs`.

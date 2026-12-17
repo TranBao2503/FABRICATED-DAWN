@@ -92,6 +92,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 19c605d759214f218d40d38b798f2173, type: 3}
     - id: M1_CABINET_USE
       label: "T\u1EE7 qu\u1EA7n \xE1o \xB7 d\xF9ng ch\xECa kh\xF3a"
       kind: 2
@@ -141,6 +142,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
     - id: M1_BED_OUT
       label: "Ra h\xE0nh lang \u2192"
       kind: 5
@@ -294,6 +296,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 34b45aec969e49829633f4cfc34b0101, type: 3}
   - id: M1_HALL
     title: "H\xE0nh lang t\u1EA7ng 2"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
@@ -733,6 +736,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: M1_LIVING_KITCHEN
       label: "B\u1EBFp + \u0103n \u2192"
       kind: 5
@@ -1705,6 +1709,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 11f0149f4fc04ba5af91d8fb2f41b166, type: 3}
     - id: M1_MIRROR
       label: "B\xF3ng ng\u01B0\u1EDDi ph\u1EE5 n\u1EEF trong g\u01B0\u01A1ng"
       kind: 3
@@ -1754,6 +1759,7 @@ MonoBehaviour:
       apparitionSeconds: 0.28
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ab3475f83bbf458e8869968da45c9f5d, type: 3}
     - id: M1_TURN
       label: "Quay l\u1EA1i nh\xECn ph\xEDa sau"
       kind: 0
@@ -1852,6 +1858,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 0831550cb7f148b98a5e51e7f81aa8dc, type: 3}
     - id: M1_WC2_BACK
       label: "\u2190 Ra h\xE0nh lang"
       kind: 5
@@ -2483,6 +2490,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 34b45aec969e49829633f4cfc34b0101, type: 3}
   - id: M1_HALL_NIGHT
     title: "H\xE0nh lang t\u1EA7ng 2 \xB7 \u0111\xEAm"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
@@ -2554,6 +2562,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 299164acdb6645b7ae8e7533128f8e90, type: 3}
     - id: M1_NIGHT_TO_WC
       label: WC 2
       kind: 5
@@ -2723,6 +2732,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 11f0149f4fc04ba5af91d8fb2f41b166, type: 3}
     - id: M1_NIGHT_RETURN
       label: "\u2190 Ra h\xE0nh lang"
       kind: 5
@@ -2843,6 +2853,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 299164acdb6645b7ae8e7533128f8e90, type: 3}
     - id: M1_RETURN_BED
       label: "\u2190 V\xE0o ph\xF2ng ng\u1EE7"
       kind: 5
@@ -3016,6 +3027,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 34b45aec969e49829633f4cfc34b0101, type: 3}
   - id: M1_READY
     title: "Ph\xF2ng kh\xE1ch \xB7 t\u1ED1i h\xF4m sau"
     subtitle: "M\xC0N 1 \xB7 NH\u1EEENG NG\xC0Y \u1EDE TR\u1ECC"
@@ -3143,6 +3155,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 4e570f340a10456ab7cada654f33fac9, type: 3}
     - id: M1_END_BANG
       label: "B\u0103ng \xB7 nghe chuy\u1EC7n l\u1EA1"
       kind: 4
@@ -3330,6 +3343,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 19c605d759214f218d40d38b798f2173, type: 3}
     - id: M1_DAY_CABINET_USE
       label: "T\u1EE7 qu\u1EA7n \xE1o \xB7 d\xF9ng ch\xECa kh\xF3a"
       kind: 2
@@ -3379,6 +3393,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
     - id: M1_DAY_BED_OUT
       label: "Ra h\xE0nh lang \u2192"
       kind: 5
@@ -3526,6 +3541,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 34b45aec969e49829633f4cfc34b0101, type: 3}
     - id: M1_DAY_PUT_CLOTHES
       label: "C\u1EA5t qu\u1EA7n \xE1o v\xE0o t\u1EE7"
       kind: 0
@@ -4031,6 +4047,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: ec449283fd254662a3b9215970364056, type: 3}
     - id: M1_DAY_LIVING_KITCHEN
       label: "B\u1EBFp + \u0103n \u2192"
       kind: 5
@@ -4963,6 +4980,7 @@ MonoBehaviour:
       apparitionSeconds: 0
       apparitionApproaches: 0
       afterApparition: 
+      cue: {fileID: 8300000, guid: 11f0149f4fc04ba5af91d8fb2f41b166, type: 3}
     - id: M1_DAY_WC2_BACK
       label: "\u2190 Ra h\xE0nh lang"
       kind: 5

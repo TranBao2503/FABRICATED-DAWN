@@ -152,6 +152,12 @@ namespace FabricatedDawn
                 return Fail("Vị trí này không nhận câu trả lời.");
             if (confirmSacrifice && h.kind != InteractionKind.BadEnding)
                 return Fail("Đây không phải lựa chọn ở ngưỡng cửa.");
+            DialogueDefinition dialogue = null;
+            if (h.kind == InteractionKind.Talk || !string.IsNullOrEmpty(h.dialogueId))
+            {
+                dialogue = Content.Dialogue(h.dialogueId);
+                if (dialogue?.lines == null || dialogue.lines.Length == 0) return Fail("Thiếu hội thoại.");
+            }
             string previousRoom = CurrentRoom.id;
             string detourFeedback = null;
             switch (h.kind)
@@ -197,11 +203,6 @@ namespace FabricatedDawn
                 case InteractionKind.ReadClue:
                     if (Content.Clue(h.clueId) == null) return Fail("Thiếu dữ liệu manh mối.");
                     Story.RecordClue(h.clueId);
-                    break;
-                case InteractionKind.Talk:
-                    var dialogue = Content.Dialogue(h.dialogueId);
-                    if (dialogue == null || dialogue.lines == null || dialogue.lines.Length == 0) return Fail("Thiếu hội thoại.");
-                    ActiveDialogue = dialogue; DialogueLine = 0;
                     break;
                 case InteractionKind.Travel:
                     var detour = Horror.DetourFor(id);
@@ -274,6 +275,11 @@ namespace FabricatedDawn
                 }
             }
             Story.CompleteEvent("interaction:" + h.id);
+            if (dialogue != null)
+            {
+                ActiveDialogue = dialogue;
+                DialogueLine = 0;
+            }
             Horror.Initialize();
             Horror.Enter(previousRoom);
             Horror.Signal(HorrorTrigger.Interaction, id);

@@ -94,7 +94,8 @@ namespace FabricatedDawn.Editor
                         errors.Add("Unbound minigame hotspot: " + h.id);
                     if (h.minigame is LockPickDefinition cabinet) ValidateLockPick(content, h, cabinet, errors);
                     if (h.kind == InteractionKind.EvidencePuzzle) ValidateEvidencePuzzle(content, h, errors);
-                    if (h.kind == InteractionKind.Talk && content.Dialogue(h.dialogueId) == null) errors.Add("Unknown dialogue: " + h.id);
+                    if ((h.kind == InteractionKind.Talk || !string.IsNullOrEmpty(h.dialogueId)) &&
+                        content.Dialogue(h.dialogueId) == null) errors.Add("Unknown dialogue: " + h.id);
                     if (h.kind == InteractionKind.Travel && content.Room(h.destinationRoom) == null) errors.Add("Unknown destination: " + h.id);
                     if (h.kind == InteractionKind.GoodEnding &&
                         (content.Room(h.destinationRoom)?.ending != StoryEnding.Good ||
