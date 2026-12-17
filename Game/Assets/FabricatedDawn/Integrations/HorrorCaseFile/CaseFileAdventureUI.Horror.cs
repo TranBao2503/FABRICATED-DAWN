@@ -49,6 +49,7 @@ namespace FabricatedDawn.CaseFile
 
         private void Update()
         {
+            UpdateRitualPov();
             if (session == null || content.horror == null) return;
             float elapsed = Time.unscaledDeltaTime;
             UpdateAmbience(elapsed);

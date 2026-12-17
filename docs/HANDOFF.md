@@ -365,3 +365,13 @@ Chạy một Unity batchmode tại một thời điểm. Đọc dòng `UNITY_EXI
 4. Đặt một bước chờ cuối có `delay > 0` sau caption. Nếu các bước chạy hết trong cùng frame, `FinishHorror` dọn caption ngay. `H7_WOOD_BOX_OPEN` có khoảng thở 2,2 giây.
 
 Selector USS của màn dùng tiền tố `.fd-rush`. Viết giá trị scale dạng `0.69`.
+
+## Bản ghép fullgame và POV trên máy — 17/12/2026
+
+Nguồn: fullgame/integration-review 712ffef và main fef9388; ghép trên integration/local-pov-fullgame trong worktree riêng. Giữ art, tám chapter, hồ sơ, minigame và encounter của fullgame; phục hồi shared sound, CharacterLibrary và POV 2D của main. Không nhập nhánh upload chapter-5-&-6 b9abf4b trong lượt này, vì đó là một nguồn scene riêng chưa được rà soát.
+
+Hai hệ hoạt ảnh dùng một Unity Update: .Horror.cs gọi UpdateRitualPov rồi giữ nguyên luồng horror/encounter. Không vỗ lượt ma: mô tả lưng lạ, chờ 3 giây, quay lại, tan đi; không ghi thao tác chạm, không phát lại mặt bên trái. Front art mới trong scene giữ nguyên, các pose lưng gốc được giữ cho POV. Shared ambience M1–6 tắt khi sang M7–8 để fullgame sở hữu ambience của đoạn cuối.
+
+Giữ các sửa M5–6 đã có trên máy: chứng cứ trước lựa chọn, RUSH_WARD thay vật trấn cấp thêm, childTrust/childHarmed được lưu, nghe xong giấc mơ mới đối chiếu, phá bảo hộ thật và lưu sau khi thoát. Bản đồ, hình và bố cục không được sinh lại trong lượt ghép.
+
+Các feedback về tuyến phòng M5, trùng chứng cứ M5/M7 và trải nghiệm tìm đường vẫn nằm trong FEEDBACK_CHAPTER01_06.md. Việc tour biết đường đi qua không có nghĩa đã xử lý hết feedback đó. Không sửa Google Docs, không push trong lượt ghép này. Bằng chứng kiểm tra nằm ở workspace chat: worklogs/2026-12-17-fullgame-pov-integration.

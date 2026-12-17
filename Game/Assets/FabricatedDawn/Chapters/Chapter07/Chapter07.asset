@@ -97,6 +97,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -111,6 +113,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: P7_1_WOOD_BOX
@@ -186,6 +189,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -226,6 +231,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -301,6 +307,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: ba27bd9eb8a138142ba21c6e2e23ada2, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -315,6 +323,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -352,6 +361,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -383,6 +399,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -397,6 +415,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LANDING
       solvesPuzzle: 
@@ -434,6 +453,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -465,6 +491,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -479,6 +507,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -554,6 +583,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -568,6 +599,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -643,6 +675,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -657,6 +691,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -725,6 +760,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -756,6 +798,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -770,6 +814,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_BEDROOM_2_PAST
       solvesPuzzle: 
@@ -807,6 +852,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -834,10 +886,12 @@ MonoBehaviour:
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle:
+      hiddenAfterPuzzle: 
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -852,6 +906,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_BEDROOM_1_PAST
       solvesPuzzle: 
@@ -889,6 +944,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -920,6 +982,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -934,6 +998,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_BEDROOM_2_MEMORY_PAST
       solvesPuzzle: 
@@ -971,6 +1036,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -1002,6 +1074,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1016,6 +1090,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LIVING
       solvesPuzzle: 
@@ -1122,6 +1197,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1149,6 +1226,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -1228,6 +1306,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M7_FEVER_CONCLUSION
       dialogueId: 
       evidencePuzzle:
@@ -1276,6 +1356,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_FEVER_RECONCILED
@@ -1351,6 +1432,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1378,6 +1461,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -1453,6 +1537,8 @@ MonoBehaviour:
       hiddenAfterEvent: pickup:ITEM_CASSETTE
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1467,6 +1553,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -1542,6 +1629,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: ba27bd9eb8a138142ba21c6e2e23ada2, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1556,6 +1645,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: 07580b01fcdf202418b68c497b388203, type: 3}
       destinationRoom: 
       solvesPuzzle: M7_TAPE_REPAIRED
@@ -1631,6 +1721,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 402813cb987bb0e40a7e3c7f72c30de7, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1645,6 +1737,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: 443033009a63d2f438ad1e8553247ba9, type: 3}
       destinationRoom: 
       solvesPuzzle: M7_TAPE_LOADED
@@ -1720,6 +1813,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: M7_TAPE_TRANSCRIPT
       evidencePuzzle:
@@ -1734,6 +1829,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: bd9628c2f46b94a41af49d6a556368c0, type: 3}
       destinationRoom: 
       solvesPuzzle: 
@@ -1771,6 +1867,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -1802,6 +1905,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1816,6 +1921,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LANDING
       solvesPuzzle: 
@@ -1853,6 +1959,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -1884,6 +1997,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1898,6 +2013,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_KITCHEN
       solvesPuzzle: 
@@ -1935,6 +2051,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -1966,6 +2089,8 @@ MonoBehaviour:
       hiddenAfterEvent: interaction:M7_LOOK_SHIFTED
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1980,6 +2105,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2086,6 +2212,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2126,6 +2254,7 @@ MonoBehaviour:
               width: 0.27
               height: 0.28
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2201,6 +2330,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: b379290290963a44a9f412e067f19d2a, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2215,6 +2346,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2252,6 +2384,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -2283,6 +2422,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2297,6 +2438,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LIVING
       solvesPuzzle: 
@@ -2403,6 +2545,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2430,6 +2574,7 @@ MonoBehaviour:
               width: 0.58
               height: 0.49
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2467,6 +2612,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -2498,6 +2650,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: b379290290963a44a9f412e067f19d2a, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2589,6 +2743,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2616,6 +2772,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
       destinationRoom: 
       solvesPuzzle: M7_ARCHIVE_INDEXED
@@ -2691,6 +2848,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2731,6 +2890,7 @@ MonoBehaviour:
               width: 0.41
               height: 0.25
             cue: {fileID: 8300000, guid: 47a00628fe42b0243b38582fc54115e6, type: 3}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2806,6 +2966,8 @@ MonoBehaviour:
       hiddenAfterEvent: pickup:ITEM_CASSETTE
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2837,6 +2999,7 @@ MonoBehaviour:
           artwork: {fileID: 21300000, guid: 0adaa92d0b6bfb34b8cf40e22417fae1, type: 3}
           documentId: 
           observations: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -2912,6 +3075,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 402813cb987bb0e40a7e3c7f72c30de7, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -2926,6 +3091,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -3001,6 +3167,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3054,6 +3222,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -3132,6 +3301,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M7_COMPLICITY_CONCLUSION
       dialogueId: 
       evidencePuzzle:
@@ -3173,6 +3344,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_COMPLICITY_RECONCILED
@@ -3210,6 +3382,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3241,6 +3420,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3255,6 +3436,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LANDING
       solvesPuzzle: 
@@ -3292,6 +3474,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3323,6 +3512,8 @@ MonoBehaviour:
       hiddenAfterEvent: interaction:M7_SECOND_DRAWER
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3337,6 +3528,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: 3e3319b8547d1a34ea4c3ef6b9adca73, type: 3}
       destinationRoom: 
       solvesPuzzle: 
@@ -3443,6 +3635,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3483,6 +3677,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -3561,6 +3756,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M7_TIMELINE_CONCLUSION
       dialogueId: 
       evidencePuzzle:
@@ -3608,6 +3805,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_THREE_DEATHS
@@ -3645,6 +3843,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3676,6 +3881,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: M7_MEMORY_SEQUENCE
       evidencePuzzle:
@@ -3690,6 +3897,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: 2ad3102be91aae747ba1356be51fd1a8, type: 3}
       destinationRoom: 
       solvesPuzzle: 
@@ -3727,6 +3935,12 @@ MonoBehaviour:
         width: 0.146
         height: 0.039
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
       artworkTint: {r: 0.56, g: 0.69, b: 0.72, a: 1}
       artworkRotation: 0
       artworkDepth: 0
@@ -3759,6 +3973,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3786,6 +4002,7 @@ MonoBehaviour:
               width: 0.3
               height: 0.26
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -3823,6 +4040,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -3856,6 +4080,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3887,6 +4113,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: aefdc536d8a43bb4baa82fccd51cbd12, type: 3}
       destinationRoom: 
       solvesPuzzle: M7_CACHE_OPEN
@@ -3962,6 +4189,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -3976,6 +4205,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 8300000, guid: ebd4e762d45944b44a8d10b492683e42, type: 3}
       destinationRoom: 
       solvesPuzzle: 
@@ -4013,6 +4243,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4044,6 +4281,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4058,6 +4297,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_KNIFE_LEARNED
@@ -4095,6 +4335,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4126,6 +4373,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: M7_KNIFE_LINK
       evidencePuzzle:
@@ -4140,6 +4389,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -4177,6 +4427,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4208,6 +4465,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4222,6 +4481,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_LANDING
       solvesPuzzle: 
@@ -4259,6 +4519,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4290,6 +4557,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4304,6 +4573,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_CHASE
       solvesPuzzle: M7_CHASE_STARTED
@@ -4379,6 +4649,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4406,6 +4678,7 @@ MonoBehaviour:
               width: 0
               height: 0
             cue: {fileID: 0}
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -4474,6 +4747,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4505,6 +4785,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 11400000, guid: 9fab0ca1cc2f6a3439511747bbe37f49, type: 2}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4519,6 +4801,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: M7_MOTHER_HELD
@@ -4556,6 +4839,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4587,6 +4877,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4601,6 +4893,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_RETREAT
       solvesPuzzle: 
@@ -4638,6 +4931,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4669,6 +4969,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4683,6 +4985,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_MILESTONE
       solvesPuzzle: M7_COMPLETE
@@ -4751,6 +5054,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4782,6 +5092,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4796,6 +5108,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M7_CHASE
       solvesPuzzle: 
@@ -4833,6 +5146,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4864,6 +5184,8 @@ MonoBehaviour:
       hiddenAfterEvent: interaction:M7_PRACTICE_HIDE
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4878,6 +5200,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: 
       solvesPuzzle: 
@@ -4946,6 +5269,13 @@ MonoBehaviour:
         width: 0
         height: 0
       contactShadow: 0
+      artworkContact:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 0
+        height: 0
+      artworkTint: {r: 0, g: 0, b: 0, a: 0}
       artworkRotation: 0
       artworkDepth: 0
       artworkAfterClue: 
@@ -4977,6 +5307,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -4991,6 +5323,7 @@ MonoBehaviour:
       examination:
         introduction: 
         surfaces: []
+      minigame: {fileID: 0}
       cue: {fileID: 0}
       destinationRoom: M8_LOOP_A
       solvesPuzzle: 
@@ -5115,4 +5448,4 @@ MonoBehaviour:
     illustrations:
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
     - {fileID: 21300000, guid: 79e251390eb24ef8a624d64d690c8a6e, type: 3}
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 7,\n    \"roomId\": \"M7_BEDROOM_1_PAST\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [],\n    \"clues\": [],\n    \"solvedPuzzles\": [],\n    \"completedEvents\": [],\n    \"unlockedRooms\": [\n        \"M7_BEDROOM_1_PAST\"\n    ],\n    \"choices\": [],\n    \"dread\": 5,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    }\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 7,\n    \"roomId\": \"M7_BEDROOM_1_PAST\",\n    \"world\": 1,\n    \"sanctuary\": 1,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M1_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_WARD\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_INCENSE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_MATCHES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_BATTERIES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_SIDEKEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_1\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_2\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_3\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_TOY_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_HUSBAND_LETTER\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_CASSETTE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M1_ROUTE_CLUE\",\n        \"M1_BOWL_CLUE\",\n        \"M1_MIRROR_CLUE\",\n        \"M1_HAND_CLUE\",\n        \"M1_BALLOON_CLUE\",\n        \"M3_LEASE\",\n        \"M3_FAMILY\",\n        \"M3_GRANDMA\",\n        \"M3_NEIGHBOR\",\n        \"M3_RENOVATION\",\n        \"M4_FIXED_A\",\n        \"M4_FIXED_B\",\n        \"M4_OBJECT_CLUE\",\n        \"M4_EXIT_CLUE\",\n        \"M4_WINDOW_CLUE\",\n        \"M5_CHILD_BOX_CLUE\",\n        \"M5_CHOICE_LEAVE_CLUE\",\n        \"M5_HUSBAND_SECRET_CLUE\",\n        \"M5_SHRINE_CLUE_CLUE\"\n    ],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\",\n        \"M1_CABINET\",\n        \"M1_DAY_CLOTHES\",\n        \"M1_DAY_UNPACK\",\n        \"M1_DAY_BIA\",\n        \"M1_DAY_BANG\",\n        \"M1_DAY_BAO\",\n        \"M1_DAY_MEAL\",\n        \"M1_DAY_COOK\",\n        \"M1_DAY_WASH\",\n        \"M1_ROUTE\",\n        \"M1_DAY_DONE\",\n        \"M1_SIGNS_BEGIN\",\n        \"M1_SIGNS_BIA\",\n        \"M1_SIGNS_BANG\",\n        \"M1_SIGNS_BAO\",\n        \"M1_BOWL\",\n        \"M1_WASHED\",\n        \"M1_MIRROR\",\n        \"M1_TURNED\",\n        \"M1_HAND\",\n        \"M1_NIGHT\",\n        \"M1_FLOAT\",\n        \"M1_NIGHT_WC\",\n        \"M1_BALLOON\",\n        \"M1_READY\",\n        \"DEMO_GAME_START\",\n        \"DEMO_CORNER_1\",\n        \"DEMO_CORNER_2\",\n        \"DEMO_CORNER_3\",\n        \"DEMO_CORNER_4\",\n        \"DEMO_M2_COMPLETE\",\n        \"M3_BEGIN\",\n        \"M3_ELDER\",\n        \"M3_EVIDENCE\",\n        \"M3_FACT_CRIME\",\n        \"M3_FACT_HIDDEN\",\n        \"M3_FACT_KIN\",\n        \"M3_COMPARE\",\n        \"M3_PACK\",\n        \"M4_BEGIN\",\n        \"M4_MARK_A\",\n        \"M4_MARK_B\",\n        \"M4_LOOP\",\n        \"M4_SIDE_DOOR\",\n        \"M4_CHANGED\",\n        \"M4_OBJECT\",\n        \"M4_EXIT\",\n        \"M4_WINDOW\",\n        \"M4_COMPLETE\",\n        \"M5_SHARD_1\",\n        \"M5_SHARD_2\",\n        \"M5_SHARD_3\",\n        \"M5_SHARDS_READY\",\n        \"M5_TOY_BOX_OPENED\",\n        \"M5_CHILD_BOX_READ\",\n        \"M5_TOY_DECIDED\",\n        \"M5_CODE_1904\",\n        \"M5_CODE_88\",\n        \"M5_DRAWER_UNLOCKED\",\n        \"M5_GOT_LETTER\",\n        \"M5_GOT_CASSETTE\",\n        \"M5_HUSBAND_OPENED\",\n        \"M5_FLED_TO_SHRINE\",\n        \"M5_SHRINE_CLUE\",\n        \"M6_DREAM\",\n        \"M6_DREAM_GUESSED\",\n        \"M6_BREACH_OCCURRED\",\n        \"M6_BREACH_ESCAPED\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\",\n        \"pickup:M1_KEY\",\n        \"interaction:M1_DAY_KEY_PICK\",\n        \"interaction:M1_DAY_CABINET_USE\",\n        \"interaction:M1_DAY_PUT_CLOTHES\",\n        \"interaction:M1_DAY_PACK\",\n        \"interaction:M1_DAY_BED_OUT\",\n        \"interaction:M1_DAY_HALL_DOWN\",\n        \"interaction:M1_DAY_BIA\",\n        \"dialogue:M1_BIA_TALK\",\n        \"interaction:M1_DAY_BANG\",\n        \"dialogue:M1_BANG_TALK\",\n        \"interaction:M1_DAY_BAO\",\n        \"dialogue:M1_BAO_TALK\",\n        \"interaction:M1_DAY_RICE_0\",\n        \"interaction:M1_DAY_LIVING_KITCHEN\",\n        \"interaction:M1_DAY_COOK\",\n        \"interaction:M1_DAY_KITCHEN_BACK\",\n        \"interaction:M1_DAY_LIVING_UP\",\n        \"interaction:M1_DAY_HALL_WC\",\n        \"interaction:M1_DAY_WASH\",\n        \"interaction:M1_DAY_WC2_BACK\",\n        \"interaction:M1_DAY_HALL_SHRINE\",\n        \"interaction:M1_DAY_SHRINE_SIGN\",\n        \"interaction:M1_DAY_SHRINE_BACK\",\n        \"interaction:M1_DAY_HALL_BED\",\n        \"interaction:M1_DAY_REST\",\n        \"interaction:M1_DAYS_LATER_NEXT\",\n        \"interaction:M1_BIA\",\n        \"dialogue:M1_SIGNS_BIA_TALK\",\n        \"interaction:M1_BANG\",\n        \"dialogue:M1_SIGNS_BANG_TALK\",\n        \"interaction:M1_BAO\",\n        \"dialogue:M1_SIGNS_BAO_TALK\",\n        \"interaction:M1_BOWL_LOOK\",\n        \"interaction:M1_LIVING_UP\",\n        \"interaction:M1_HALL_WC\",\n        \"interaction:M1_WASH\",\n        \"interaction:M1_MIRROR\",\n        \"interaction:M1_TURN\",\n        \"interaction:M1_HAND\",\n        \"interaction:M1_WC2_BACK\",\n        \"interaction:M1_HALL_BED\",\n        \"interaction:M1_SLEEP\",\n        \"interaction:M1_NIGHT_OUT\",\n        \"interaction:M1_FLOAT\",\n        \"interaction:M1_NIGHT_TO_WC\",\n        \"interaction:M1_NIGHT_WASH\",\n        \"interaction:M1_NIGHT_RETURN\",\n        \"interaction:M1_BALLOON_RETURN\",\n        \"interaction:M1_RETURN_BED\",\n        \"interaction:M1_NEXT_EVENING\",\n        \"interaction:M1_END_GROUP\",\n        \"dialogue:M1_END_TALK\",\n        \"interaction:M1_TO_M2\",\n        \"interaction:DEMO_GAME_BEGIN\",\n        \"dialogue:DEMO_GAME_DIALOGUE\",\n        \"interaction:DEMO_CORNER_HOTSPOT_1\",\n        \"interaction:DEMO_CORNER_HOTSPOT_2\",\n        \"interaction:DEMO_CORNER_HOTSPOT_3\",\n        \"interaction:DEMO_CORNER_HOTSPOT_4\",\n        \"interaction:DEMO_RUN\",\n        \"interaction:DEMO_ESCAPE_UP\",\n        \"interaction:DEMO_ESCAPE_SHRINE\",\n        \"interaction:RUSH_MANAGER\",\n        \"dialogue:RUSH_MANAGER_TALK\",\n        \"interaction:RUSH_TO_M3\",\n        \"interaction:M3_READ_LEASE\",\n        \"interaction:M3_HOME_PHONE\",\n        \"interaction:M3_CALL_FAMILY\",\n        \"dialogue:M3_FAMILY_TALK\",\n        \"interaction:M3_CALL_GRANDMA\",\n        \"dialogue:M3_GRANDMA_TALK\",\n        \"interaction:M3_PHONE_BACK\",\n        \"interaction:M3_HOME_STREET\",\n        \"interaction:M3_ASK_NEIGHBOR\",\n        \"dialogue:M3_NEIGHBOR_TALK\",\n        \"interaction:M3_STREET_SHOP\",\n        \"interaction:M3_ASK_ELDER\",\n        \"dialogue:M3_ELDER_TALK\",\n        \"pickup:RUSH_WARD\",\n        \"interaction:M3_TAKE_WARD\",\n        \"pickup:RUSH_INCENSE\",\n        \"interaction:M3_BUY_INCENSE\",\n        \"pickup:RUSH_MATCHES\",\n        \"interaction:M3_BUY_MATCHES\",\n        \"pickup:RUSH_BATTERIES\",\n        \"interaction:M3_BUY_BATTERIES\",\n        \"interaction:M3_SHOP_BACK\",\n        \"interaction:M3_STREET_HOME\",\n        \"interaction:M3_HOME_BOARD\",\n        \"interaction:M3_FACT_CRIME\",\n        \"interaction:M3_FACT_HIDDEN\",\n        \"interaction:M3_FACT_KIN\",\n        \"interaction:M3_COMPARE\",\n        \"interaction:M3_BOARD_BACK\",\n        \"interaction:M3_HOME_PACK\",\n        \"pickup:RUSH_SIDEKEY\",\n        \"interaction:M3_TAKE_SIDEKEY\",\n        \"interaction:M3_PACK_GROUP\",\n        \"dialogue:M3_PACK_TALK\",\n        \"interaction:M3_LEAVE\",\n        \"interaction:M4_MARK_A\",\n        \"interaction:M4_STAIRS_A\",\n        \"interaction:M4_MARK_B\",\n        \"interaction:M4_ROUTE_B\",\n        \"interaction:M4_UNLOCK\",\n        \"M4_DOOR_OPENED\",\n        \"interaction:M4_OPEN_DOOR\",\n        \"interaction:M4_PAST_UP\",\n        \"interaction:M4_TO_HIDDEN\",\n        \"interaction:M4_MATCH_OBJECT\",\n        \"interaction:M4_HIDDEN_BACK\",\n        \"interaction:M4_PAST_DOWN\",\n        \"interaction:M4_CHECK_EXIT\",\n        \"interaction:M4_CHECK_WINDOW\",\n        \"interaction:M4_CONFIRM\",\n        \"interaction:M4_REST\",\n        \"interaction:M4_TO_M5\",\n        \"pickup:M5_SHARD_1\",\n        \"interaction:M5_PICK_SHARD_1\",\n        \"pickup:M5_SHARD_2\",\n        \"interaction:M5_PICK_SHARD_2\",\n        \"pickup:M5_SHARD_3\",\n        \"interaction:M5_PICK_SHARD_3\",\n        \"interaction:M5_MERGE_SHARDS\",\n        \"interaction:M5_TO_CHILD_ROOM\",\n        \"pickup:M5_TOY_KEY\",\n        \"interaction:M5_PICK_TOY_KEY\",\n        \"interaction:M5_OPEN_TOY_BOX\",\n        \"interaction:M5_READ_TOY_BOX\",\n        \"interaction:M5_CHOICE_LEAVE\",\n        \"interaction:M5_CHILD_BACK\",\n        \"interaction:M5_TO_STUDY\",\n        \"interaction:M5_CHECK_CALENDAR\",\n        \"interaction:M5_CHECK_OLD_PHOTO\",\n        \"interaction:M5_UNLOCK_DRAWER\",\n        \"pickup:M5_HUSBAND_LETTER\",\n        \"interaction:M5_TAKE_LETTER\",\n        \"pickup:M5_CASSETTE\",\n        \"interaction:M5_TAKE_CASSETTE\",\n        \"interaction:M5_READ_HUSBAND_SECRET\",\n        \"interaction:M5_HIDE_AND_FLEE\",\n        \"interaction:M5_CHASE_TO_SHRINE\",\n        \"interaction:M5_EXAMINE_CLUES_IN_SHRINE\",\n        \"interaction:M5_TO_M6_DREAM\",\n        \"interaction:M6_DREAM_VOICE\",\n        \"dialogue:M6_ANCESTOR_DREAM\",\n        \"interaction:M6_MAP_WALL\",\n        \"M6_SANCTUARY_BROKEN\",\n        \"interaction:M6_SHRINE_BREACH\",\n        \"interaction:M6_DODGE_FIRST_STRIKE\",\n        \"interaction:M6_LEAVE_SHRINE_TO_M7_TARGET\",\n        \"interaction:M6_TO_M7\",\n        \"horror-visit:M7_BEDROOM_1_PAST\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM_1\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BEDROOM_1_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_BEDROOM_1\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_BEDROOM_2_PAST\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM_1\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\",\n        \"M5_PAST_DINING\",\n        \"M5_BEDROOM_1_PAST\",\n        \"M5_BEDROOM_2_PAST\",\n        \"M5_SHRINE_M5\",\n        \"M6_DREAM_SHRINE\",\n        \"M6_HALL_TO_M7\",\n        \"M7_BEDROOM_1_PAST\"\n    ],\n    \"choices\": [\n        \"M5_CHOICE_LEAVE\"\n    ],\n    \"dread\": 5,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    },\n    \"woodBox\": {\n        \"puzzleId\": \"\",\n        \"stage\": 0,\n        \"view\": 0,\n        \"markSeen\": false,\n        \"positions\": [],\n        \"petalsPressed\": 0\n    },\n    \"lockPicks\": []\n}"

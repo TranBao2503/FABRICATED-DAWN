@@ -50,7 +50,7 @@ MonoBehaviour:
         y: 0.44
         width: 0.22
         height: 0.16
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -83,20 +83,22 @@ MonoBehaviour:
       opensPastDoor: 0
       leadsOutside: 0
       protectionItem: {fileID: 0}
-      requiredPuzzle: 
+      requiredPuzzle: M6_DREAM
       requiredPuzzles: []
       requiredEvent: 
       requiredEvents: []
-      visibleAfterPuzzle: 
+      visibleAfterPuzzle: M6_DREAM
       visibleAfterEvent: 
       visibleAfterClue: 
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M6_DREAM_GUESSED
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -121,7 +123,7 @@ MonoBehaviour:
       response: "Kh\u1EDBp t\u1EEB kh\xF3a v\u1EDBi s\u01A1 \u0111\u1ED3 nh\xE0 qu\xE1 kh\u1EE9: \u0111\xE1nh d\u1EA5u v\u1ECB tr\xED sau v\xE1ch \u0111\u1EC3 t\u1EDBi \u1EDF M\xE0n 7."
       lockedResponse: 
       checkpointAfter: 1
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -140,7 +142,7 @@ MonoBehaviour:
         y: 0.585
         width: 0.18
         height: 0.078
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -173,20 +175,22 @@ MonoBehaviour:
       opensPastDoor: 0
       leadsOutside: 0
       protectionItem: {fileID: 0}
-      requiredPuzzle: 
+      requiredPuzzle: M6_DREAM
       requiredPuzzles: []
       requiredEvent: 
       requiredEvents: []
-      visibleAfterPuzzle: 
+      visibleAfterPuzzle: M6_DREAM
       visibleAfterEvent: 
       visibleAfterClue: 
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M6_DREAM_GUESSED
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -211,7 +215,7 @@ MonoBehaviour:
       response: "T\u1EEB kh\xF3a ng\u1EAFn \u201Ct\u1EE7\u201D vang l\u1EA1i; nghe r\xF5 l\u1EDDi nh\u1EAFc ng\u1EAFn v\xE0 th\u1EED \u0111\u1ED1i chi\u1EBFu l\u1EA1i tr\xEAn s\u01A1 \u0111\u1ED3."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -230,7 +234,7 @@ MonoBehaviour:
         y: 0.44
         width: 0.18
         height: 0.16
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -263,20 +267,22 @@ MonoBehaviour:
       opensPastDoor: 0
       leadsOutside: 0
       protectionItem: {fileID: 0}
-      requiredPuzzle: 
+      requiredPuzzle: M6_DREAM
       requiredPuzzles: []
       requiredEvent: 
       requiredEvents: []
-      visibleAfterPuzzle: 
+      visibleAfterPuzzle: M6_DREAM
       visibleAfterEvent: 
       visibleAfterClue: 
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M6_DREAM_GUESSED
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -301,7 +307,7 @@ MonoBehaviour:
       response: "T\u1EEB kh\xF3a ng\u1EAFn \u201Cdao\u201D vang l\u1EA1i; nghe r\xF5 l\u1EDDi nh\u1EAFc ng\u1EAFn v\xE0 th\u1EED \u0111\u1ED1i chi\u1EBFu l\u1EA1i tr\xEAn s\u01A1 \u0111\u1ED3."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -320,7 +326,7 @@ MonoBehaviour:
         y: 0.66
         width: 0.28
         height: 0.14
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -357,16 +363,18 @@ MonoBehaviour:
       requiredPuzzles: []
       requiredEvent: 
       requiredEvents: []
-      visibleAfterPuzzle: 
+      visibleAfterPuzzle: M6_DREAM_GUESSED
       visibleAfterEvent: 
       visibleAfterClue: 
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M6_BREACH_OCCURRED
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 1
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -391,7 +399,7 @@ MonoBehaviour:
       response: "Ti\u1EBFng ru x\xE9 to\u1EA1c gi\u1EA5c m\u01A1. H\xECnh t\u01B0\u1EE3ng trong ph\xF2ng th\u1EDD b\u1ECB b\u1EBB v\u1EB7n, l\u1EC7 qu\u1EF7 \u0111\xE3 v\u01B0\u1EE3t ng\u01B0\u1EE1ng ngay b\xEAn trong!"
       lockedResponse: 
       checkpointAfter: 1
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -410,7 +418,7 @@ MonoBehaviour:
         y: 0.57
         width: 0.26
         height: 0.115
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -457,6 +465,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -481,7 +491,7 @@ MonoBehaviour:
       response: "B\u1EA1n tr\xE1nh \u0111\u01B0\u1EE3c \u0111\xF2n \u0111\u1EA7u ti\xEAn c\u1EE7a l\u1EC7 qu\u1EF7 ngay trong ph\xF2ng th\u1EDD. T\u1EEB \u0111\xE2y kh\xF4ng c\xF2n ph\xF2ng tr\xFA ch\u1EAFc ch\u1EAFn."
       lockedResponse: 
       checkpointAfter: 1
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -500,7 +510,7 @@ MonoBehaviour:
         y: 0.83
         width: 0.3
         height: 0.1
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -547,6 +557,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -570,8 +582,8 @@ MonoBehaviour:
       unlocksRoom: 
       response: "\u0110\xE3 t\u1EDBi khu v\u1EF1c ti\u1EBFp theo."
       lockedResponse: 
-      checkpointAfter: 0
-      sceneHotspot: 1
+      checkpointAfter: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -637,6 +649,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M6_BREACH_CLUE
       dialogueId: 
       evidencePuzzle:
@@ -727,6 +741,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M6_DREAM_WORDS_CLUE
       dialogueId: 
       evidencePuzzle:
@@ -817,6 +833,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: M6_MAP_MARKED_CLUE
       dialogueId: 
       evidencePuzzle:
@@ -860,7 +878,7 @@ MonoBehaviour:
         y: 0.22
         width: 0.22
         height: 0.12
-      visualClass: 
+      visualClass: choice
       artwork: {fileID: 0}
       artworkBounds:
         serializedVersion: 2
@@ -903,10 +921,12 @@ MonoBehaviour:
       visibleWhenReady: 0
       requiresUnharmedChild: 0
       visibleAfterPuzzles: []
-      hiddenAfterPuzzle: 
+      hiddenAfterPuzzle: M6_DREAM
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: M6_ANCESTOR_DREAM
       evidencePuzzle:
@@ -931,7 +951,7 @@ MonoBehaviour:
       response: "S\u1EF1 ki\u1EC7n hi\u1EC7n ra r\xF5 r\xE0ng h\u01A1n."
       lockedResponse: 
       checkpointAfter: 0
-      sceneHotspot: 1
+      sceneHotspot: 0
       reverseView: 0
       apparitionSeconds: 0
       apparitionApproaches: 0
@@ -1028,6 +1048,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1118,6 +1140,8 @@ MonoBehaviour:
       hiddenAfterEvent: 
       item: {fileID: 0}
       consumeItem: 0
+      childDisposition: 0
+      breaksSanctuary: 0
       clueId: 
       dialogueId: 
       evidencePuzzle:
@@ -1139,7 +1163,7 @@ MonoBehaviour:
       toggleEvent: 
       alternateResponse: 
       unlocksRoom: 
-      response: "Đã vào phòng bé."
+      response: "\u0110\xE3 v\xE0o ph\xF2ng b\xE9."
       lockedResponse: 
       checkpointAfter: 1
       sceneHotspot: 0
@@ -1173,10 +1197,10 @@ MonoBehaviour:
   - id: M6_ANCESTOR_DREAM
     speaker: "Gi\u1EA5c m\u01A1 \xB7 T\u1ED5 ti\xEAn / Th\u1ED5 \u0111\u1ECBa"
     clueOnComplete: 
-    puzzleOnComplete: 
+    puzzleOnComplete: M6_DREAM
     documentId: 
     lines:
     - "\u201Ct\u1EE7\u201D... \u201Csau v\xE1ch\u201D... \u201Cdao\u201D..."
     - "\"Con \u0111\xE0n b\xE0 \u0111i\xEAn \u0111\xF3 s\u1EAFp \u0111\u1EBFn r\u1ED3i!\" \"\u0110\u1EBFn r\u1ED3i!\""
     illustrations: []
-  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 6,\n    \"roomId\": \"M6_DREAM_SHRINE\",\n    \"world\": 1,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M1_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_WARD\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_INCENSE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_MATCHES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_BATTERIES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_SIDEKEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_WARD_CHARM\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_1\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_2\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_3\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_TOY_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_HUSBAND_LETTER\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_CASSETTE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M1_ROUTE_CLUE\",\n        \"M1_BOWL_CLUE\",\n        \"M1_MIRROR_CLUE\",\n        \"M1_HAND_CLUE\",\n        \"M1_BALLOON_CLUE\",\n        \"M3_LEASE\",\n        \"M3_FAMILY\",\n        \"M3_GRANDMA\",\n        \"M3_NEIGHBOR\",\n        \"M3_RENOVATION\",\n        \"M4_FIXED_A\",\n        \"M4_FIXED_B\",\n        \"M4_OBJECT_CLUE\",\n        \"M4_EXIT_CLUE\",\n        \"M4_WINDOW_CLUE\",\n        \"M5_CHOICE_LEAVE_CLUE\",\n        \"M5_HUSBAND_SECRET_CLUE\",\n        \"M5_SHRINE_CLUE_CLUE\"\n    ],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\",\n        \"M1_CABINET\",\n        \"M1_DAY_CLOTHES\",\n        \"M1_DAY_UNPACK\",\n        \"M1_DAY_BIA\",\n        \"M1_DAY_BANG\",\n        \"M1_DAY_BAO\",\n        \"M1_DAY_MEAL\",\n        \"M1_DAY_COOK\",\n        \"M1_DAY_WASH\",\n        \"M1_ROUTE\",\n        \"M1_DAY_DONE\",\n        \"M1_SIGNS_BEGIN\",\n        \"M1_SIGNS_BIA\",\n        \"M1_SIGNS_BANG\",\n        \"M1_SIGNS_BAO\",\n        \"M1_BOWL\",\n        \"M1_WASHED\",\n        \"M1_MIRROR\",\n        \"M1_TURNED\",\n        \"M1_HAND\",\n        \"M1_NIGHT\",\n        \"M1_FLOAT\",\n        \"M1_NIGHT_WC\",\n        \"M1_BALLOON\",\n        \"M1_READY\",\n        \"DEMO_GAME_START\",\n        \"DEMO_CORNER_1\",\n        \"DEMO_CORNER_2\",\n        \"DEMO_CORNER_3\",\n        \"DEMO_CORNER_4\",\n        \"DEMO_M2_COMPLETE\",\n        \"M3_BEGIN\",\n        \"M3_ELDER\",\n        \"M3_EVIDENCE\",\n        \"M3_FACT_CRIME\",\n        \"M3_FACT_HIDDEN\",\n        \"M3_FACT_KIN\",\n        \"M3_COMPARE\",\n        \"M3_PACK\",\n        \"M4_BEGIN\",\n        \"M4_MARK_A\",\n        \"M4_MARK_B\",\n        \"M4_LOOP\",\n        \"M4_SIDE_DOOR\",\n        \"M4_CHANGED\",\n        \"M4_OBJECT\",\n        \"M4_EXIT\",\n        \"M4_WINDOW\",\n        \"M4_COMPLETE\",\n        \"M5_SHARD_1\",\n        \"M5_SHARD_2\",\n        \"M5_SHARD_3\",\n        \"M5_SHARDS_READY\",\n        \"M5_TOY_BOX_OPENED\",\n        \"M5_TOY_DECIDED\",\n        \"M5_CODE_1904\",\n        \"M5_CODE_88\",\n        \"M5_DRAWER_UNLOCKED\",\n        \"M5_GOT_LETTER\",\n        \"M5_GOT_CASSETTE\",\n        \"M5_HUSBAND_OPENED\",\n        \"M5_FLED_TO_SHRINE\",\n        \"M5_SHRINE_CLUE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\",\n        \"pickup:M1_KEY\",\n        \"interaction:M1_DAY_KEY_PICK\",\n        \"interaction:M1_DAY_CABINET_USE\",\n        \"interaction:M1_DAY_PUT_CLOTHES\",\n        \"interaction:M1_DAY_PACK\",\n        \"interaction:M1_DAY_BED_OUT\",\n        \"interaction:M1_DAY_HALL_DOWN\",\n        \"interaction:M1_DAY_BIA\",\n        \"dialogue:M1_BIA_TALK\",\n        \"interaction:M1_DAY_BANG\",\n        \"dialogue:M1_BANG_TALK\",\n        \"interaction:M1_DAY_BAO\",\n        \"dialogue:M1_BAO_TALK\",\n        \"interaction:M1_DAY_RICE_0\",\n        \"interaction:M1_DAY_LIVING_KITCHEN\",\n        \"interaction:M1_DAY_COOK\",\n        \"interaction:M1_DAY_KITCHEN_BACK\",\n        \"interaction:M1_DAY_LIVING_UP\",\n        \"interaction:M1_DAY_HALL_WC\",\n        \"interaction:M1_DAY_WASH\",\n        \"interaction:M1_DAY_WC2_BACK\",\n        \"interaction:M1_DAY_HALL_SHRINE\",\n        \"interaction:M1_DAY_SHRINE_SIGN\",\n        \"interaction:M1_DAY_SHRINE_BACK\",\n        \"interaction:M1_DAY_HALL_BED\",\n        \"interaction:M1_DAY_REST\",\n        \"interaction:M1_DAYS_LATER_NEXT\",\n        \"interaction:M1_BIA\",\n        \"dialogue:M1_SIGNS_BIA_TALK\",\n        \"interaction:M1_BANG\",\n        \"dialogue:M1_SIGNS_BANG_TALK\",\n        \"interaction:M1_BAO\",\n        \"dialogue:M1_SIGNS_BAO_TALK\",\n        \"interaction:M1_BOWL_LOOK\",\n        \"interaction:M1_LIVING_UP\",\n        \"interaction:M1_HALL_WC\",\n        \"interaction:M1_WASH\",\n        \"interaction:M1_MIRROR\",\n        \"interaction:M1_TURN\",\n        \"interaction:M1_HAND\",\n        \"interaction:M1_WC2_BACK\",\n        \"interaction:M1_HALL_BED\",\n        \"interaction:M1_SLEEP\",\n        \"interaction:M1_NIGHT_OUT\",\n        \"interaction:M1_FLOAT\",\n        \"interaction:M1_NIGHT_TO_WC\",\n        \"interaction:M1_NIGHT_WASH\",\n        \"interaction:M1_NIGHT_RETURN\",\n        \"interaction:M1_BALLOON_RETURN\",\n        \"interaction:M1_RETURN_BED\",\n        \"interaction:M1_NEXT_EVENING\",\n        \"interaction:M1_END_GROUP\",\n        \"dialogue:M1_END_TALK\",\n        \"interaction:M1_TO_M2\",\n        \"interaction:DEMO_GAME_BEGIN\",\n        \"dialogue:DEMO_GAME_DIALOGUE\",\n        \"interaction:DEMO_CORNER_HOTSPOT_1\",\n        \"interaction:DEMO_CORNER_HOTSPOT_2\",\n        \"interaction:DEMO_CORNER_HOTSPOT_3\",\n        \"interaction:DEMO_CORNER_HOTSPOT_4\",\n        \"interaction:DEMO_RUN\",\n        \"interaction:DEMO_ESCAPE_UP\",\n        \"interaction:DEMO_ESCAPE_SHRINE\",\n        \"interaction:RUSH_MANAGER\",\n        \"dialogue:RUSH_MANAGER_TALK\",\n        \"interaction:RUSH_TO_M3\",\n        \"interaction:M3_READ_LEASE\",\n        \"interaction:M3_HOME_PHONE\",\n        \"interaction:M3_CALL_FAMILY\",\n        \"dialogue:M3_FAMILY_TALK\",\n        \"interaction:M3_CALL_GRANDMA\",\n        \"dialogue:M3_GRANDMA_TALK\",\n        \"interaction:M3_PHONE_BACK\",\n        \"interaction:M3_HOME_STREET\",\n        \"interaction:M3_ASK_NEIGHBOR\",\n        \"dialogue:M3_NEIGHBOR_TALK\",\n        \"interaction:M3_STREET_SHOP\",\n        \"interaction:M3_ASK_ELDER\",\n        \"dialogue:M3_ELDER_TALK\",\n        \"pickup:RUSH_WARD\",\n        \"interaction:M3_TAKE_WARD\",\n        \"pickup:RUSH_INCENSE\",\n        \"interaction:M3_BUY_INCENSE\",\n        \"pickup:RUSH_MATCHES\",\n        \"interaction:M3_BUY_MATCHES\",\n        \"pickup:RUSH_BATTERIES\",\n        \"interaction:M3_BUY_BATTERIES\",\n        \"interaction:M3_SHOP_BACK\",\n        \"interaction:M3_STREET_HOME\",\n        \"interaction:M3_HOME_BOARD\",\n        \"interaction:M3_FACT_CRIME\",\n        \"interaction:M3_FACT_HIDDEN\",\n        \"interaction:M3_FACT_KIN\",\n        \"interaction:M3_COMPARE\",\n        \"interaction:M3_BOARD_BACK\",\n        \"interaction:M3_HOME_PACK\",\n        \"pickup:RUSH_SIDEKEY\",\n        \"interaction:M3_TAKE_SIDEKEY\",\n        \"interaction:M3_PACK_GROUP\",\n        \"dialogue:M3_PACK_TALK\",\n        \"interaction:M3_LEAVE\",\n        \"interaction:M4_MARK_A\",\n        \"interaction:M4_STAIRS_A\",\n        \"interaction:M4_MARK_B\",\n        \"interaction:M4_ROUTE_B\",\n        \"interaction:M4_UNLOCK\",\n        \"M4_DOOR_OPENED\",\n        \"interaction:M4_OPEN_DOOR\",\n        \"interaction:M4_PAST_UP\",\n        \"interaction:M4_TO_HIDDEN\",\n        \"interaction:M4_MATCH_OBJECT\",\n        \"interaction:M4_HIDDEN_BACK\",\n        \"interaction:M4_PAST_DOWN\",\n        \"interaction:M4_CHECK_EXIT\",\n        \"interaction:M4_CHECK_WINDOW\",\n        \"interaction:M4_CONFIRM\",\n        \"interaction:M4_REST\",\n        \"pickup:M5_WARD_CHARM\",\n        \"interaction:M4_TO_M5\",\n        \"pickup:M5_SHARD_1\",\n        \"interaction:M5_PICK_SHARD_1\",\n        \"pickup:M5_SHARD_2\",\n        \"interaction:M5_PICK_SHARD_2\",\n        \"pickup:M5_SHARD_3\",\n        \"interaction:M5_PICK_SHARD_3\",\n        \"interaction:M5_MERGE_SHARDS\",\n        \"interaction:M5_TO_CHILD_ROOM\",\n        \"pickup:M5_TOY_KEY\",\n        \"interaction:M5_PICK_TOY_KEY\",\n        \"interaction:M5_OPEN_TOY_BOX\",\n        \"interaction:M5_CHOICE_LEAVE\",\n        \"interaction:M5_CHILD_BACK\",\n        \"interaction:M5_TO_STUDY\",\n        \"interaction:M5_CHECK_CALENDAR\",\n        \"interaction:M5_CHECK_OLD_PHOTO\",\n        \"interaction:M5_UNLOCK_DRAWER\",\n        \"pickup:M5_HUSBAND_LETTER\",\n        \"interaction:M5_TAKE_LETTER\",\n        \"pickup:M5_CASSETTE\",\n        \"interaction:M5_TAKE_CASSETTE\",\n        \"interaction:M5_READ_HUSBAND_SECRET\",\n        \"interaction:M5_HIDE_AND_FLEE\",\n        \"interaction:M5_CHASE_TO_SHRINE\",\n        \"interaction:M5_EXAMINE_CLUES_IN_SHRINE\",\n        \"interaction:M5_TO_M6_DREAM\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM_1\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BEDROOM_1_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_BEDROOM_1\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_BEDROOM_2_PAST\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM_1\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\",\n        \"M5_PAST_DINING\",\n        \"M5_BEDROOM_1_PAST\",\n        \"M5_BEDROOM_2_PAST\",\n        \"M5_SHRINE_M5\",\n        \"M6_DREAM_SHRINE\"\n    ],\n    \"choices\": [\n        \"M5_CHOICE_LEAVE\"\n    ],\n    \"dread\": 0,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    },\n    \"woodBox\": {\n        \"puzzleId\": \"\",\n        \"stage\": 0,\n        \"view\": 0,\n        \"markSeen\": false,\n        \"positions\": [],\n        \"petalsPressed\": 0\n    },\n    \"lockPicks\": []\n}"
+  editorPreviewCheckpoint: "{\n    \"schemaVersion\": 1,\n    \"chapter\": 6,\n    \"roomId\": \"M6_DREAM_SHRINE\",\n    \"world\": 1,\n    \"sanctuary\": 0,\n    \"childTrust\": 0,\n    \"husbandAttitude\": 0,\n    \"protectionCharges\": 1,\n    \"childHarmed\": false,\n    \"ending\": 0,\n    \"inventory\": [\n        {\n            \"id\": \"M1_AMULET\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M1_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_WARD\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_INCENSE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_MATCHES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_BATTERIES\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"RUSH_SIDEKEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_1\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_2\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_SHARD_3\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_TOY_KEY\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_HUSBAND_LETTER\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        },\n        {\n            \"id\": \"M5_CASSETTE\",\n            \"origin\": 0,\n            \"pastOnly\": false,\n            \"remainingUses\": 1\n        }\n    ],\n    \"clues\": [\n        \"M1_ROUTE_CLUE\",\n        \"M1_BOWL_CLUE\",\n        \"M1_MIRROR_CLUE\",\n        \"M1_HAND_CLUE\",\n        \"M1_BALLOON_CLUE\",\n        \"M3_LEASE\",\n        \"M3_FAMILY\",\n        \"M3_GRANDMA\",\n        \"M3_NEIGHBOR\",\n        \"M3_RENOVATION\",\n        \"M4_FIXED_A\",\n        \"M4_FIXED_B\",\n        \"M4_OBJECT_CLUE\",\n        \"M4_EXIT_CLUE\",\n        \"M4_WINDOW_CLUE\",\n        \"M5_CHILD_BOX_CLUE\",\n        \"M5_CHOICE_LEAVE_CLUE\",\n        \"M5_HUSBAND_SECRET_CLUE\",\n        \"M5_SHRINE_CLUE_CLUE\"\n    ],\n    \"solvedPuzzles\": [\n        \"RUSH_INTRO_DONE\",\n        \"M1_CABINET\",\n        \"M1_DAY_CLOTHES\",\n        \"M1_DAY_UNPACK\",\n        \"M1_DAY_BIA\",\n        \"M1_DAY_BANG\",\n        \"M1_DAY_BAO\",\n        \"M1_DAY_MEAL\",\n        \"M1_DAY_COOK\",\n        \"M1_DAY_WASH\",\n        \"M1_ROUTE\",\n        \"M1_DAY_DONE\",\n        \"M1_SIGNS_BEGIN\",\n        \"M1_SIGNS_BIA\",\n        \"M1_SIGNS_BANG\",\n        \"M1_SIGNS_BAO\",\n        \"M1_BOWL\",\n        \"M1_WASHED\",\n        \"M1_MIRROR\",\n        \"M1_TURNED\",\n        \"M1_HAND\",\n        \"M1_NIGHT\",\n        \"M1_FLOAT\",\n        \"M1_NIGHT_WC\",\n        \"M1_BALLOON\",\n        \"M1_READY\",\n        \"DEMO_GAME_START\",\n        \"DEMO_CORNER_1\",\n        \"DEMO_CORNER_2\",\n        \"DEMO_CORNER_3\",\n        \"DEMO_CORNER_4\",\n        \"DEMO_M2_COMPLETE\",\n        \"M3_BEGIN\",\n        \"M3_ELDER\",\n        \"M3_EVIDENCE\",\n        \"M3_FACT_CRIME\",\n        \"M3_FACT_HIDDEN\",\n        \"M3_FACT_KIN\",\n        \"M3_COMPARE\",\n        \"M3_PACK\",\n        \"M4_BEGIN\",\n        \"M4_MARK_A\",\n        \"M4_MARK_B\",\n        \"M4_LOOP\",\n        \"M4_SIDE_DOOR\",\n        \"M4_CHANGED\",\n        \"M4_OBJECT\",\n        \"M4_EXIT\",\n        \"M4_WINDOW\",\n        \"M4_COMPLETE\",\n        \"M5_SHARD_1\",\n        \"M5_SHARD_2\",\n        \"M5_SHARD_3\",\n        \"M5_SHARDS_READY\",\n        \"M5_TOY_BOX_OPENED\",\n        \"M5_CHILD_BOX_READ\",\n        \"M5_TOY_DECIDED\",\n        \"M5_CODE_1904\",\n        \"M5_CODE_88\",\n        \"M5_DRAWER_UNLOCKED\",\n        \"M5_GOT_LETTER\",\n        \"M5_GOT_CASSETTE\",\n        \"M5_HUSBAND_OPENED\",\n        \"M5_FLED_TO_SHRINE\",\n        \"M5_SHRINE_CLUE\"\n    ],\n    \"completedEvents\": [\n        \"pickup:M1_AMULET\",\n        \"interaction:RUSH_INTRO_NEXT\",\n        \"pickup:M1_KEY\",\n        \"interaction:M1_DAY_KEY_PICK\",\n        \"interaction:M1_DAY_CABINET_USE\",\n        \"interaction:M1_DAY_PUT_CLOTHES\",\n        \"interaction:M1_DAY_PACK\",\n        \"interaction:M1_DAY_BED_OUT\",\n        \"interaction:M1_DAY_HALL_DOWN\",\n        \"interaction:M1_DAY_BIA\",\n        \"dialogue:M1_BIA_TALK\",\n        \"interaction:M1_DAY_BANG\",\n        \"dialogue:M1_BANG_TALK\",\n        \"interaction:M1_DAY_BAO\",\n        \"dialogue:M1_BAO_TALK\",\n        \"interaction:M1_DAY_RICE_0\",\n        \"interaction:M1_DAY_LIVING_KITCHEN\",\n        \"interaction:M1_DAY_COOK\",\n        \"interaction:M1_DAY_KITCHEN_BACK\",\n        \"interaction:M1_DAY_LIVING_UP\",\n        \"interaction:M1_DAY_HALL_WC\",\n        \"interaction:M1_DAY_WASH\",\n        \"interaction:M1_DAY_WC2_BACK\",\n        \"interaction:M1_DAY_HALL_SHRINE\",\n        \"interaction:M1_DAY_SHRINE_SIGN\",\n        \"interaction:M1_DAY_SHRINE_BACK\",\n        \"interaction:M1_DAY_HALL_BED\",\n        \"interaction:M1_DAY_REST\",\n        \"interaction:M1_DAYS_LATER_NEXT\",\n        \"interaction:M1_BIA\",\n        \"dialogue:M1_SIGNS_BIA_TALK\",\n        \"interaction:M1_BANG\",\n        \"dialogue:M1_SIGNS_BANG_TALK\",\n        \"interaction:M1_BAO\",\n        \"dialogue:M1_SIGNS_BAO_TALK\",\n        \"interaction:M1_BOWL_LOOK\",\n        \"interaction:M1_LIVING_UP\",\n        \"interaction:M1_HALL_WC\",\n        \"interaction:M1_WASH\",\n        \"interaction:M1_MIRROR\",\n        \"interaction:M1_TURN\",\n        \"interaction:M1_HAND\",\n        \"interaction:M1_WC2_BACK\",\n        \"interaction:M1_HALL_BED\",\n        \"interaction:M1_SLEEP\",\n        \"interaction:M1_NIGHT_OUT\",\n        \"interaction:M1_FLOAT\",\n        \"interaction:M1_NIGHT_TO_WC\",\n        \"interaction:M1_NIGHT_WASH\",\n        \"interaction:M1_NIGHT_RETURN\",\n        \"interaction:M1_BALLOON_RETURN\",\n        \"interaction:M1_RETURN_BED\",\n        \"interaction:M1_NEXT_EVENING\",\n        \"interaction:M1_END_GROUP\",\n        \"dialogue:M1_END_TALK\",\n        \"interaction:M1_TO_M2\",\n        \"interaction:DEMO_GAME_BEGIN\",\n        \"dialogue:DEMO_GAME_DIALOGUE\",\n        \"interaction:DEMO_CORNER_HOTSPOT_1\",\n        \"interaction:DEMO_CORNER_HOTSPOT_2\",\n        \"interaction:DEMO_CORNER_HOTSPOT_3\",\n        \"interaction:DEMO_CORNER_HOTSPOT_4\",\n        \"interaction:DEMO_RUN\",\n        \"interaction:DEMO_ESCAPE_UP\",\n        \"interaction:DEMO_ESCAPE_SHRINE\",\n        \"interaction:RUSH_MANAGER\",\n        \"dialogue:RUSH_MANAGER_TALK\",\n        \"interaction:RUSH_TO_M3\",\n        \"interaction:M3_READ_LEASE\",\n        \"interaction:M3_HOME_PHONE\",\n        \"interaction:M3_CALL_FAMILY\",\n        \"dialogue:M3_FAMILY_TALK\",\n        \"interaction:M3_CALL_GRANDMA\",\n        \"dialogue:M3_GRANDMA_TALK\",\n        \"interaction:M3_PHONE_BACK\",\n        \"interaction:M3_HOME_STREET\",\n        \"interaction:M3_ASK_NEIGHBOR\",\n        \"dialogue:M3_NEIGHBOR_TALK\",\n        \"interaction:M3_STREET_SHOP\",\n        \"interaction:M3_ASK_ELDER\",\n        \"dialogue:M3_ELDER_TALK\",\n        \"pickup:RUSH_WARD\",\n        \"interaction:M3_TAKE_WARD\",\n        \"pickup:RUSH_INCENSE\",\n        \"interaction:M3_BUY_INCENSE\",\n        \"pickup:RUSH_MATCHES\",\n        \"interaction:M3_BUY_MATCHES\",\n        \"pickup:RUSH_BATTERIES\",\n        \"interaction:M3_BUY_BATTERIES\",\n        \"interaction:M3_SHOP_BACK\",\n        \"interaction:M3_STREET_HOME\",\n        \"interaction:M3_HOME_BOARD\",\n        \"interaction:M3_FACT_CRIME\",\n        \"interaction:M3_FACT_HIDDEN\",\n        \"interaction:M3_FACT_KIN\",\n        \"interaction:M3_COMPARE\",\n        \"interaction:M3_BOARD_BACK\",\n        \"interaction:M3_HOME_PACK\",\n        \"pickup:RUSH_SIDEKEY\",\n        \"interaction:M3_TAKE_SIDEKEY\",\n        \"interaction:M3_PACK_GROUP\",\n        \"dialogue:M3_PACK_TALK\",\n        \"interaction:M3_LEAVE\",\n        \"interaction:M4_MARK_A\",\n        \"interaction:M4_STAIRS_A\",\n        \"interaction:M4_MARK_B\",\n        \"interaction:M4_ROUTE_B\",\n        \"interaction:M4_UNLOCK\",\n        \"M4_DOOR_OPENED\",\n        \"interaction:M4_OPEN_DOOR\",\n        \"interaction:M4_PAST_UP\",\n        \"interaction:M4_TO_HIDDEN\",\n        \"interaction:M4_MATCH_OBJECT\",\n        \"interaction:M4_HIDDEN_BACK\",\n        \"interaction:M4_PAST_DOWN\",\n        \"interaction:M4_CHECK_EXIT\",\n        \"interaction:M4_CHECK_WINDOW\",\n        \"interaction:M4_CONFIRM\",\n        \"interaction:M4_REST\",\n        \"interaction:M4_TO_M5\",\n        \"pickup:M5_SHARD_1\",\n        \"interaction:M5_PICK_SHARD_1\",\n        \"pickup:M5_SHARD_2\",\n        \"interaction:M5_PICK_SHARD_2\",\n        \"pickup:M5_SHARD_3\",\n        \"interaction:M5_PICK_SHARD_3\",\n        \"interaction:M5_MERGE_SHARDS\",\n        \"interaction:M5_TO_CHILD_ROOM\",\n        \"pickup:M5_TOY_KEY\",\n        \"interaction:M5_PICK_TOY_KEY\",\n        \"interaction:M5_OPEN_TOY_BOX\",\n        \"interaction:M5_READ_TOY_BOX\",\n        \"interaction:M5_CHOICE_LEAVE\",\n        \"interaction:M5_CHILD_BACK\",\n        \"interaction:M5_TO_STUDY\",\n        \"interaction:M5_CHECK_CALENDAR\",\n        \"interaction:M5_CHECK_OLD_PHOTO\",\n        \"interaction:M5_UNLOCK_DRAWER\",\n        \"pickup:M5_HUSBAND_LETTER\",\n        \"interaction:M5_TAKE_LETTER\",\n        \"pickup:M5_CASSETTE\",\n        \"interaction:M5_TAKE_CASSETTE\",\n        \"interaction:M5_READ_HUSBAND_SECRET\",\n        \"interaction:M5_HIDE_AND_FLEE\",\n        \"interaction:M5_CHASE_TO_SHRINE\",\n        \"interaction:M5_EXAMINE_CLUES_IN_SHRINE\",\n        \"interaction:M5_TO_M6_DREAM\"\n    ],\n    \"unlockedRooms\": [\n        \"RUSH_INTRO\",\n        \"M1_BEDROOM_1\",\n        \"M1_HALL\",\n        \"M1_LIVING\",\n        \"M1_KITCHEN\",\n        \"M1_WC1\",\n        \"M1_WC2\",\n        \"M1_SHRINE\",\n        \"M1_YARD\",\n        \"M1_ALLEY\",\n        \"M1_BEDROOM_1_NIGHT\",\n        \"M1_HALL_NIGHT\",\n        \"M1_WC_NIGHT\",\n        \"M1_HALL_RETURN\",\n        \"M1_LATER\",\n        \"M1_READY\",\n        \"DEMO_LIVING\",\n        \"DEMO_CHASE_STAIRS\",\n        \"DEMO_CHASE_HALL\",\n        \"DEMO_BAD\",\n        \"DEMO_M2_SHRINE\",\n        \"M3_HOME\",\n        \"M3_PHONE\",\n        \"M3_STREET\",\n        \"M3_SHOP\",\n        \"M3_BOARD\",\n        \"M3_BEDROOM_1\",\n        \"M4_LOOP_A\",\n        \"M4_LOOP_B\",\n        \"M4_SIDE\",\n        \"M4_PAST_ENTRY\",\n        \"M4_PAST_HALL\",\n        \"M4_BEDROOM_2_PAST\",\n        \"M4_MILESTONE\",\n        \"M1_DAY_BEDROOM_1\",\n        \"M1_DAY_HALL\",\n        \"M1_DAY_LIVING\",\n        \"M1_DAY_KITCHEN\",\n        \"M1_DAY_WC1\",\n        \"M1_DAY_WC2\",\n        \"M1_DAY_SHRINE\",\n        \"M1_DAY_YARD\",\n        \"M1_DAY_ALLEY\",\n        \"M1_DAYS_LATER\",\n        \"M5_PAST_DINING\",\n        \"M5_BEDROOM_1_PAST\",\n        \"M5_BEDROOM_2_PAST\",\n        \"M5_SHRINE_M5\",\n        \"M6_DREAM_SHRINE\"\n    ],\n    \"choices\": [\n        \"M5_CHOICE_LEAVE\"\n    ],\n    \"dread\": 0,\n    \"lastExplorationHorror\": 0,\n    \"pendingHorrorEvents\": [],\n    \"encounterCheckpoint\": {\n        \"room\": \"\",\n        \"mother\": 0,\n        \"direction\": 0,\n        \"target\": 0,\n        \"phase\": 0,\n        \"hidden\": false,\n        \"remaining\": 0.0,\n        \"knifeUses\": 0\n    },\n    \"woodBox\": {\n        \"puzzleId\": \"\",\n        \"stage\": 0,\n        \"view\": 0,\n        \"markSeen\": false,\n        \"positions\": [],\n        \"petalsPressed\": 0\n    },\n    \"lockPicks\": []\n}"

@@ -1,0 +1,409 @@
+{
+  "tool": "built-in image_gen",
+  "records": [
+    {
+      "id": "nam",
+      "prompt": "Use case: identity-preserve and precise character asset edit. FABRICATED DAWN, Vietnamese first-person point-and-click supernatural horror, Hanoi 2004.\nINPUT 1 is the primary CHARACTER IDENTITY/COSTUME REFERENCE. INPUT 2 is only the APPROVED ENVIRONMENT ART-STYLE reference, not a scene to include.\nCreate ONE full-body standing neutral/listening cutout of the person in input 1, clearly recognizable as the same person. Calm, natural expression with mouth closed, arms relaxed at sides, both hands visible, a relaxed natural stance. Slight three-quarter view toward the viewer, eye-level perspective, realistic human proportions.\nPreserve the face shape, age, haircut, eye shape, glasses where present, shirt, exact clothing colors and distinctive details. The portrait is cropped, so extend only the missing lower body with understated early-2000s everyday clothing described below.\nRender as traditionally hand-painted 2D game illustration matching input 2's restrained brushwork, matte surfaces, delicate edge definition and faint paper texture. Subtle muted natural colors. Natural eyes and anatomy, not glossy CGI, not photorealistic, not plastic skin, not exaggerated anime or chibi. Keep original person recognizable; do not redesign the face.\nOUTPUT: exactly ONE complete character, transparent PNG with real alpha. Entire hair, hands and shoes visible, no cropping, portrait 2:3 canvas preferably 1024x1536. Centered with 6-8% transparent margin around silhouette; shoes near bottom at a consistent baseline. No environment, ground plane, floor shadow, chair, speech bubble, text, watermark, label, pose sheet, duplicate person, magical effects, weapon, phone or extra props. Neutral soft diffuse lighting; do not bake blue night light or yellow/orange glow into the skin/clothes; game lighting is applied later.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-3c2244e7-44be-4f84-b407-5b61d1b61845.png"
+    },
+    {
+      "id": "bia",
+      "prompt": "Use case: identity-preserve and precise character asset edit. FABRICATED DAWN, Vietnamese first-person point-and-click supernatural horror, Hanoi 2004.\nINPUT 1 is the primary CHARACTER IDENTITY/COSTUME REFERENCE. INPUT 2 is only the APPROVED ENVIRONMENT ART-STYLE reference, not a scene to include.\nCreate ONE full-body standing neutral/listening cutout of the person in input 1, clearly recognizable as the same person. Calm, natural expression with mouth closed, arms relaxed at sides, both hands visible, a relaxed natural stance. Slight three-quarter view toward the viewer, eye-level perspective, realistic human proportions.\nPreserve the face shape, age, haircut, eye shape, glasses where present, shirt, exact clothing colors and distinctive details. The portrait is cropped, so extend only the missing lower body with understated early-2000s everyday clothing described below.\nRender as traditionally hand-painted 2D game illustration matching input 2's restrained brushwork, matte surfaces, delicate edge definition and faint paper texture. Subtle muted natural colors. Natural eyes and anatomy, not glossy CGI, not photorealistic, not plastic skin, not exaggerated anime or chibi. Keep original person recognizable; do not redesign the face.\nOUTPUT: exactly ONE complete character, transparent PNG with real alpha. Entire hair, hands and shoes visible, no cropping, portrait 2:3 canvas preferably 1024x1536. Centered with 6-8% transparent margin around silhouette; shoes near bottom at a consistent baseline. No environment, ground plane, floor shadow, chair, speech bubble, text, watermark, label, pose sheet, duplicate person, magical effects, weapon, phone or extra props. Neutral soft diffuse lighting; do not bake blue night light or yellow/orange glow into the skin/clothes; game lighting is applied later.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-d80367a5-fd2a-470a-8152-3d88cda0d18c.png"
+    },
+    {
+      "id": "bang",
+      "prompt": "Use case: identity-preserve and precise character asset edit. FABRICATED DAWN, Vietnamese first-person point-and-click supernatural horror, Hanoi 2004.\nINPUT 1 is the primary CHARACTER IDENTITY/COSTUME REFERENCE. INPUT 2 is only the APPROVED ENVIRONMENT ART-STYLE reference, not a scene to include.\nCreate ONE full-body standing neutral/listening cutout of the person in input 1, clearly recognizable as the same person. Calm, natural expression with mouth closed, arms relaxed at sides, both hands visible, a relaxed natural stance. Slight three-quarter view toward the viewer, eye-level perspective, realistic human proportions.\nPreserve the face shape, age, haircut, eye shape, glasses where present, shirt, exact clothing colors and distinctive details. The portrait is cropped, so extend only the missing lower body with understated early-2000s everyday clothing described below.\nRender as traditionally hand-painted 2D game illustration matching input 2's restrained brushwork, matte surfaces, delicate edge definition and faint paper texture. Subtle muted natural colors. Natural eyes and anatomy, not glossy CGI, not photorealistic, not plastic skin, not exaggerated anime or chibi. Keep original person recognizable; do not redesign the face.\nOUTPUT: exactly ONE complete character, transparent PNG with real alpha. Entire hair, hands and shoes visible, no cropping, portrait 2:3 canvas preferably 1024x1536. Centered with 6-8% transparent margin around silhouette; shoes near bottom at a consistent baseline. No environment, ground plane, floor shadow, chair, speech bubble, text, watermark, label, pose sheet, duplicate person, magical effects, weapon, phone or extra props. Neutral soft diffuse lighting; do not bake blue night light or yellow/orange glow into the skin/clothes; game lighting is applied later.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-bce65668-9ba3-485f-adae-dd265b53ae7b.png"
+    },
+    {
+      "id": "bao",
+      "prompt": "Use case: identity-preserve and precise character asset edit. FABRICATED DAWN, Vietnamese first-person point-and-click supernatural horror, Hanoi 2004.\nINPUT 1 is the primary CHARACTER IDENTITY/COSTUME REFERENCE. INPUT 2 is only the APPROVED ENVIRONMENT ART-STYLE reference, not a scene to include.\nCreate ONE full-body standing neutral/listening cutout of the person in input 1, clearly recognizable as the same person. Calm, natural expression with mouth closed, arms relaxed at sides, both hands visible, a relaxed natural stance. Slight three-quarter view toward the viewer, eye-level perspective, realistic human proportions.\nPreserve the face shape, age, haircut, eye shape, glasses where present, shirt, exact clothing colors and distinctive details. The portrait is cropped, so extend only the missing lower body with understated early-2000s everyday clothing described below.\nRender as traditionally hand-painted 2D game illustration matching input 2's restrained brushwork, matte surfaces, delicate edge definition and faint paper texture. Subtle muted natural colors. Natural eyes and anatomy, not glossy CGI, not photorealistic, not plastic skin, not exaggerated anime or chibi. Keep original person recognizable; do not redesign the face.\nOUTPUT: exactly ONE complete character, transparent PNG with real alpha. Entire hair, hands and shoes visible, no cropping, portrait 2:3 canvas preferably 1024x1536. Centered with 6-8% transparent margin around silhouette; shoes near bottom at a consistent baseline. No environment, ground plane, floor shadow, chair, speech bubble, text, watermark, label, pose sheet, duplicate person, magical effects, weapon, phone or extra props. Neutral soft diffuse lighting; do not bake blue night light or yellow/orange glow into the skin/clothes; game lighting is applied later.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-f1293780-91a9-4a10-9bf1-e86ed2c37a08.png"
+    },
+    {
+      "id": "bang",
+      "key": "flee",
+      "vi": "Chạy thoát",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/flee.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: ONE static full-body key pose of the person fleeing urgently, shown in readable three-quarter side view: body leaning forward, one knee lifted, opposite leg extended back, arms naturally counter-swinging, face frightened but recognizable. Entire head, hands and both shoes visible with generous transparent margin. No motion blur, speed lines, dust or ground shadow. Not an animation strip.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-52a9cb9a-7008-438b-885b-5a5887711b6c.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bang",
+      "key": "ritual-back",
+      "vi": "Quay lưng đứng góc",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/ritual-back.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: Full back view of the same person standing facing away from the viewer, head also facing away, arms relaxed at sides and shoulders clearly readable for the shoulder-tap ritual. Do not show the face turned toward viewer. No wall or scene; isolated person only. Remove Bảo's bag for this indoor ritual but keep his exact gray shirt, black T-shirt and hair.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-752c3607-5ab9-4e53-a7a9-05c9cbb317d6.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bang",
+      "key": "seated-meal",
+      "vi": "Ngồi ăn, trò chuyện",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/seated-meal.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: The same person seated naturally on an invisible low bench, viewed in the same three-quarter angle: hips on a horizontal seat, knees bent, both feet low at a shared baseline, hands resting relaxed on thighs, calm conversational face. Do NOT draw the bench, chair, table, bowl, food or chopsticks. Keep the same pixel size of head and torso as the standing reference; do not zoom in to fill the canvas. The seated pose is naturally shorter and leaves extra transparency above. Remove Bảo's shoulder bag for sitting indoors, keeping his shirt/glasses unchanged.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-5594fd5e-bb0e-42bc-8b91-b5a4e19fb901.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bang",
+      "key": "startled",
+      "vi": "Giật mình",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/startled.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: A single readable startled reaction: eyes widened naturally, mouth slightly parted, torso recoils a little, one hand lifted protectively at chest height and the other partly open. Feet remain visible and balanced, no scream caricature, no extreme contortion.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-ca86a354-803c-4363-9339-5baa2430889a.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bang",
+      "key": "talk",
+      "vi": "Nói chuyện bình thường",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/talk.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: Standing in the same orientation, speaking calmly, mouth slightly open, one hand making a small natural open-palm conversational gesture near waist height, the other relaxed. Friendly natural expression, restrained.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-e88644a1-8af3-4373-a112-c46ff821c0f8.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bang",
+      "key": "uneasy",
+      "vi": "Lo lắng, nghi ngờ",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/uneasy.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bang/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 3.png",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Băng: preserve his slim angular youthful face, neatly side-parted short black hair, narrow dark eyes, ivory mandarin-collar hip-length shirt with its distinctive three visible frog-button closures. Keep this exact shirt identity; plain dark straight trousers and simple black cloth shoes below. No robe, no ancient costume, no new jewelry.\nBăng's manner is serious and composed; restrained expression, follows the group, no smug grin.\nPOSE / EXPRESSION: Standing, mildly worried and suspicious: subtly drawn brows, attentive sideways glance, lips slightly pressed, shoulders a little tense, one hand lightly touching the opposite forearm. No melodramatic horror face.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-563a379f-b9f5-433c-ad41-cc79081cdade.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "flee",
+      "vi": "Chạy thoát",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/flee.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: ONE static full-body key pose of the person fleeing urgently, shown in readable three-quarter side view: body leaning forward, one knee lifted, opposite leg extended back, arms naturally counter-swinging, face frightened but recognizable. Entire head, hands and both shoes visible with generous transparent margin. No motion blur, speed lines, dust or ground shadow. Not an animation strip.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-0386c128-316e-44cb-87aa-9f32eb301ff0.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "ritual-back",
+      "vi": "Quay lưng đứng góc",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/ritual-back.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: Full back view of the same person standing facing away from the viewer, head also facing away, arms relaxed at sides and shoulders clearly readable for the shoulder-tap ritual. Do not show the face turned toward viewer. No wall or scene; isolated person only. Remove Bảo's bag for this indoor ritual but keep his exact gray shirt, black T-shirt and hair.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-cf7023d9-27e0-492c-b616-2e5f0439969a.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "seated-meal",
+      "vi": "Ngồi ăn, trò chuyện",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/seated-meal.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: The same person seated naturally on an invisible low bench, viewed in the same three-quarter angle: hips on a horizontal seat, knees bent, both feet low at a shared baseline, hands resting relaxed on thighs, calm conversational face. Do NOT draw the bench, chair, table, bowl, food or chopsticks. Keep the same pixel size of head and torso as the standing reference; do not zoom in to fill the canvas. The seated pose is naturally shorter and leaves extra transparency above. Remove Bảo's shoulder bag for sitting indoors, keeping his shirt/glasses unchanged.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-3ff005f7-8cdf-4015-8fef-b1c66251751b.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "startled",
+      "vi": "Giật mình",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/startled.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: A single readable startled reaction: eyes widened naturally, mouth slightly parted, torso recoils a little, one hand lifted protectively at chest height and the other partly open. Feet remain visible and balanced, no scream caricature, no extreme contortion.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-d7015ee1-5b7b-431d-b326-7d77e3358ba4.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "talk",
+      "vi": "Nói chuyện bình thường",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/talk.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: Standing in the same orientation, speaking calmly, mouth slightly open, one hand making a small natural open-palm conversational gesture near waist height, the other relaxed. Friendly natural expression, restrained.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-9e243201-acb6-4055-b22f-68568b0f100f.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bao",
+      "key": "uneasy",
+      "vi": "Lo lắng, nghi ngờ",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/uneasy.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bao/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật 4.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bảo: preserve his youthful face, voluminous swept dark brown hair, round thin metal eyeglasses, dark gray open collared shirt over a black crewneck T-shirt and the simple shoulder-bag strap from his reference. Plain charcoal straight trousers and simple dark cloth shoes. Bag is a plain understated period shoulder bag, no modern logo.\nBảo is earnest and easily drawn into friends' ideas; conversational gestures are a little tentative and startled reactions clearer, not mocking or caricatured.\nPOSE / EXPRESSION: Standing, mildly worried and suspicious: subtly drawn brows, attentive sideways glance, lips slightly pressed, shoulders a little tense, one hand lightly touching the opposite forearm. No melodramatic horror face.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-1f062a74-4d24-4fe4-bd99-5373fa36c64c.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "flee",
+      "vi": "Chạy thoát",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/flee.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: ONE static full-body key pose of the person fleeing urgently, shown in readable three-quarter side view: body leaning forward, one knee lifted, opposite leg extended back, arms naturally counter-swinging, face frightened but recognizable. Entire head, hands and both shoes visible with generous transparent margin. No motion blur, speed lines, dust or ground shadow. Not an animation strip.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-a9aa2ef9-2f9d-401b-8c9b-dfabc27e3789.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "ritual-back",
+      "vi": "Quay lưng đứng góc",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/ritual-back.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: Full back view of the same person standing facing away from the viewer, head also facing away, arms relaxed at sides and shoulders clearly readable for the shoulder-tap ritual. Do not show the face turned toward viewer. No wall or scene; isolated person only. Remove Bảo's bag for this indoor ritual but keep his exact gray shirt, black T-shirt and hair.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-71ca592a-5a80-4aaf-ad17-2a5218989b09.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "seated-meal",
+      "vi": "Ngồi ăn, trò chuyện",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/seated-meal.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: The same person seated naturally on an invisible low bench, viewed in the same three-quarter angle: hips on a horizontal seat, knees bent, both feet low at a shared baseline, hands resting relaxed on thighs, calm conversational face. Do NOT draw the bench, chair, table, bowl, food or chopsticks. Keep the same pixel size of head and torso as the standing reference; do not zoom in to fill the canvas. The seated pose is naturally shorter and leaves extra transparency above. Remove Bảo's shoulder bag for sitting indoors, keeping his shirt/glasses unchanged.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-243acfe6-1ec9-4ec1-be05-8dc6f682b612.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "startled",
+      "vi": "Giật mình",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/startled.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: A single readable startled reaction: eyes widened naturally, mouth slightly parted, torso recoils a little, one hand lifted protectively at chest height and the other partly open. Feet remain visible and balanced, no scream caricature, no extreme contortion.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-b49f6816-e3a3-4ef9-84fa-ae62e8a4d704.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "talk",
+      "vi": "Nói chuyện bình thường",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/talk.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: Standing in the same orientation, speaking calmly, mouth slightly open, one hand making a small natural open-palm conversational gesture near waist height, the other relaxed. Friendly natural expression, restrained.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-222a1613-d6f0-4be5-8666-4ab9eafbd8a2.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "bia",
+      "key": "uneasy",
+      "vi": "Lo lắng, nghi ngờ",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/uneasy.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/bia/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/nhân vật 2.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Bia: preserve his oval youthful face, dark brown side-swept hair, rectangular black-rim eyeglasses, open gray-and-black plaid long-sleeve overshirt over a plain white crewneck T-shirt, small round silver pendant on a dark cord. Plain dark straight jeans and simple dark cloth shoes.\nBia's manner is intelligent and slightly playful; a restrained wry smile when talking, genuine concern in fearful states.\nPOSE / EXPRESSION: Standing, mildly worried and suspicious: subtly drawn brows, attentive sideways glance, lips slightly pressed, shoulders a little tense, one hand lightly touching the opposite forearm. No melodramatic horror face.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-a83e34ad-ba06-458d-97dc-08cf2cd12223.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "flee",
+      "vi": "Chạy thoát",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/flee.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: ONE static full-body key pose of the person fleeing urgently, shown in readable three-quarter side view: body leaning forward, one knee lifted, opposite leg extended back, arms naturally counter-swinging, face frightened but recognizable. Entire head, hands and both shoes visible with generous transparent margin. No motion blur, speed lines, dust or ground shadow. Not an animation strip.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-4dd67228-a6ea-46a7-9f74-8450afccca34.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "ritual-back",
+      "vi": "Quay lưng đứng góc",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/ritual-back.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: Full back view of the same person standing facing away from the viewer, head also facing away, arms relaxed at sides and shoulders clearly readable for the shoulder-tap ritual. Do not show the face turned toward viewer. No wall or scene; isolated person only. Remove Bảo's bag for this indoor ritual but keep his exact gray shirt, black T-shirt and hair.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-4089b606-b5c1-4ec4-8554-566a09aa4556.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "seated-meal",
+      "vi": "Ngồi ăn, trò chuyện",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/seated-meal.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: The same person seated naturally on an invisible low bench, viewed in the same three-quarter angle: hips on a horizontal seat, knees bent, both feet low at a shared baseline, hands resting relaxed on thighs, calm conversational face. Do NOT draw the bench, chair, table, bowl, food or chopsticks. Keep the same pixel size of head and torso as the standing reference; do not zoom in to fill the canvas. The seated pose is naturally shorter and leaves extra transparency above. Remove Bảo's shoulder bag for sitting indoors, keeping his shirt/glasses unchanged.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-1b289215-677e-45aa-a545-9db62bb510ec.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "startled",
+      "vi": "Giật mình",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/startled.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: A single readable startled reaction: eyes widened naturally, mouth slightly parted, torso recoils a little, one hand lifted protectively at chest height and the other partly open. Feet remain visible and balanced, no scream caricature, no extreme contortion.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-c57fc42e-4c76-45ba-8360-8e7eb6e07dd8.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "talk",
+      "vi": "Nói chuyện bình thường",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/talk.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: Standing in the same orientation, speaking calmly, mouth slightly open, one hand making a small natural open-palm conversational gesture near waist height, the other relaxed. Friendly natural expression, restrained.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-85988fb6-e32a-4a5b-affc-961525e1068e.png",
+      "tool": "built-in image_gen"
+    },
+    {
+      "id": "nam",
+      "key": "uneasy",
+      "vi": "Lo lắng, nghi ngờ",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "output": "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/uneasy.png",
+      "references": [
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/prepared/nam/neutral.png",
+        "C:/Users/Admin/Documents/ChatGPT/Fabricated dawn/worklogs/2026-12-06-character-variants/source/Nhân vật chính.webp",
+        "F:/Ổ D/Project Dawn/Game/Assets/FabricatedDawn/Art/RushFour/living.png"
+      ],
+      "prompt": "Use case: identity-preserve, precise-object-edit. FABRICATED DAWN game character PNG.\nINPUT 1 is the NEUTRAL FULL-BODY EDIT TARGET: lock this person's exact face/hair/glasses, body proportions, costume, clothing colors, lower-body clothes/shoes, illustration brushwork and neutral lighting. INPUT 2 is the ORIGINAL identity reference, to prevent face drift. INPUT 3 is the game's approved painting-style reference only, not background content.\nChange ONLY the expression/pose as requested below. Exactly ONE isolated complete character per image. Keep the same restrained 2D hand-painted style, matte muted colors, soft diffuse neutral light, delicate edges and fine paper texture of input 1. No glossy CGI, photo skin, exaggerated anime proportions, new clothing, jewelry changes, extra character or prop. Maintain character identity and body scale, with consistent shoe baseline and canvas 1024x1536 (portrait 2:3). Include the entire hair, hands and shoes with safe transparent padding. Genuine transparent alpha; no environment, floor, shadow, glow, background gradient, fake checkerboard, text, labels, watermarks or sprite-sheet layout. These are preparation assets; no scene or horror event is being added.\nCHARACTER: Nam: preserve his youthful angular face, black layered short hair, dark eyes, white collared long-sleeve shirt under a navy blue V-neck sleeveless knitted vest. Extend the cropped clothing with plain charcoal straight trousers and simple dark period-appropriate cloth shoes.\nNam's manner is curious, observant and focused rather than swaggering.\nPOSE / EXPRESSION: Standing, mildly worried and suspicious: subtly drawn brows, attentive sideways glance, lips slightly pressed, shoulders a little tense, one hand lightly touching the opposite forearm. No melodramatic horror face.",
+      "status": "generated",
+      "generatedSource": "C:\\Users\\Admin\\.codex\\generated_images\\01a19c88-1fc1-7471-81e6-777d3b3bf819\\exec-8dd1dbea-f2cc-4712-8503-54ea83cd01f1.png",
+      "tool": "built-in image_gen"
+    }
+  ]
+}

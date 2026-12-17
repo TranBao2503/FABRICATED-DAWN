@@ -1,6 +1,6 @@
 # Mở và phát triển các chapter
 
-Project Unity trong worktree tích hợp là `D:/TLUer/nam_bon/Game/FULL_DEMO_1-8/Game`, phiên bản 6000.6.6f1.
+Project Unity đang dùng trên máy: `F:/Ổ D/Project Dawn/Game`, phiên bản 6000.6.6f1.
 
 | Phần | Scene | Nội dung riêng |
 | --- | --- | --- |
@@ -50,3 +50,11 @@ Các scene demo Chapter cũ đã được rút khỏi Assets. LegacySceneEntry v
 - Các đoạn narration thường dùng class `fd-scene-narration` có nền đỡ chữ. Nội dung thoại và màn 5–8 không được thêm trong lượt sửa này.
 - Kiểm tra: 42 gameplay + 7 cấu trúc + 5 hành vi sửa lỗi đạt; tour Play riêng 9 nhóm đạt, chuyển chapter/save 11 nhóm đạt. Công cụ kiểm tra trong Tools → Fabricated Dawn → Game; report tương ứng ở Assets/FabricatedDawn/Reports và thư mục test tạm.
 - CampaignVerification giữ kiểm tra ID/route/save và nội dung thoại/manh mối; không còn bắt dữ liệu các phòng phải giống nguyên byte bản demo cũ, vì chapter hiện tại đã tiếp tục phát triển.
+
+## Ghép POV trên máy với fullgame — 17/12/2026
+
+Nhánh integration/local-pov-fullgame ghép main fef9388 với fullgame/integration-review 712ffef. Dùng scene/art/encounter của fullgame và giữ bộ POV, sprite nhìn sau, sound bank cùng các sửa điều kiện M5–6 trên máy. UpdateRitualPov chạy từ vòng Update của .Horror.cs; không có camera hay mesh 3D mới.
+
+M5 yêu cầu xem chứng cứ trong hộp trước ba lựa chọn, dùng RUSH_WARD đã mang từ M3 và lưu childTrust/childHarmed. M6 phải nghe xong giấc mơ; đoán sai được thử lại, bảo hộ chỉ vỡ một lần và checkpoint sau thoát được lưu. Luồng M6→M7 tiếp tục dùng fullgame.
+
+IntegrationMergeSetup chỉ nối thư viện, điều kiện và preview đã kiếm được; không chạy generator để tái sinh bố cục. Chapter56Verification/PlayVerification giữ các kiểm tra riêng M5–6 và nhận cả campaign 6 hoặc 8 màn. RitualPovVerification kiểm tra riêng hai lựa chọn và việc không hiện lại mặt ma.

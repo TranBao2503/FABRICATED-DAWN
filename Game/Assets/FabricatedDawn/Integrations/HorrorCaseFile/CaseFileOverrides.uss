@@ -562,3 +562,23 @@
 .fd-rush .fd-item-tooltip {
     translate: 0 -74px;
 }
+
+/* Local 2D shoulder ritual, retained with the full campaign. */
+.fd-ritual-viewport { position:absolute; left:0; right:0; top:0; bottom:0; overflow:hidden; background-color:#141719; }
+.fd-ritual-world { position:absolute; left:0; top:0; width:100%; height:100%; -unity-background-scale-mode:scale-and-crop; }
+.fd-ritual-target { position:absolute; top:18%; width:24%; height:110%; }
+.fd-ritual-friends { display:none; }
+.fd-ritual-darkness { position:absolute; left:0; right:0; top:0; bottom:0; background-color:rgba(6,10,15,.28); }
+.fd-ritual-light-flash { position:absolute; left:0; right:0; top:0; bottom:0; background-color:#ede4cc; opacity:0; }
+.fd-ritual-controls { position:absolute; left:18%; right:18%; bottom:7%; align-items:center; }
+.fd-ritual-status { color:#f5ecd8; font-size:32px; white-space:normal; -unity-text-align:middle-center; background-color:rgba(13,16,15,.92); padding:14px 26px; margin-bottom:22px; border-left-width:2px; border-left-color:#b5a681; }
+.fd-ritual-choices { flex-direction:row; justify-content:center; }
+.fd-ritual-choice { min-width:255px; min-height:68px; font-size:30px; border-radius:10px; margin:0 12px; background-color:#ddd0b1; border-color:#8c7c60; }
+.fd-ritual-choice:disabled { opacity:.38; }
+
+/* Portrait sprites retain their aspect ratio; the 2D POV crops the lower body. */
+.fd-ritual-character-art { top: 26%; width: 45%; height: 120%; -unity-background-scale-mode: scale-to-fit; }
+.fd-ritual-ghost-art { top: 24%; width: 30%; height: 76%; -unity-background-scale-mode: scale-to-fit; }
+
+.fd-context-choices { position: absolute; left: 6%; right: 6%; bottom: 12%; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.fd-context-choices .fd-nav-button { margin: 4px; max-width: 42%; white-space: normal; min-height: 44px; }

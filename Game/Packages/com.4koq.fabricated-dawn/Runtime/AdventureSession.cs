@@ -82,7 +82,7 @@ namespace FabricatedDawn
         {
             Content = content ?? throw new ArgumentNullException(nameof(content));
             if (content.Room(content.startRoomId) == null) throw new ArgumentException("Unknown starting room.");
-            var initial = new StoryState { roomId = content.startRoomId };
+            var initial = new StoryState { roomId = content.startRoomId, chapter = Mathf.Max(1,content.Room(content.startRoomId).chapter), world = content.Room(content.startRoomId).pastOnly ? WorldPhase.PastEnclosed : WorldPhase.Present };
             initial.unlockedRooms.Clear(); initial.unlockedRooms.Add(content.startRoomId);
             foreach (var id in content.initiallyUnlockedRooms ?? Array.Empty<string>())
             {
@@ -152,6 +152,7 @@ namespace FabricatedDawn
                 return Fail("Vị trí này không nhận câu trả lời.");
             if (confirmSacrifice && h.kind != InteractionKind.BadEnding)
                 return Fail("Đây không phải lựa chọn ở ngưỡng cửa.");
+            if(h.breaksSanctuary&&!Story.BreakSanctuary())return Fail("Bảo hộ chưa thể bị phá ở đây.");
             string previousRoom = CurrentRoom.id;
             string detourFeedback = null;
             switch (h.kind)
@@ -221,7 +222,7 @@ namespace FabricatedDawn
                     }
                     else if ((destination.pastOnly && Story.State.world != WorldPhase.PastEnclosed) ||
                         (destination.presentOnly && Story.State.world != WorldPhase.Present) ||
-                        !Story.TryTravel(destinationId, h.leadsOutside, h.opensDestination))
+                        !Story.TryTravel(destinationId, h.leadsOutside, (h.opensDestination || h.unlocksRoom==destinationId)))
                         return Fail(string.IsNullOrEmpty(h.lockedResponse) ? "Không thể ra ngoài theo lối này." : h.lockedResponse);
                     SelectedItemId = null;
                     if (CurrentRoom.chapter > 0) Story.State.chapter = CurrentRoom.chapter;
@@ -245,6 +246,11 @@ namespace FabricatedDawn
                     SelectedItemId = null;
                     break;
             }
+            if(h.childDisposition!=ChildDisposition.None&&!Story.State.completedEvents.Contains("interaction:"+h.id)){
+                Story.RecordChoice(h.id);
+                if(h.childDisposition==ChildDisposition.Return)Story.State.childTrust++;
+                else if(h.childDisposition==ChildDisposition.Harm){Story.State.childHarmed=true;Story.State.childTrust--;}
+            }
             if (!string.IsNullOrEmpty(h.solvesPuzzle)) Story.SolvePuzzle(h.solvesPuzzle);
             if (!string.IsNullOrEmpty(h.unlocksRoom) && !Story.State.unlockedRooms.Contains(h.unlocksRoom))
                 Story.State.unlockedRooms.Add(h.unlocksRoom);
@@ -261,7 +267,8 @@ namespace FabricatedDawn
             if (Content.finale != null)
             {
                 if (id == "M4_TO_M5")
-                    foreach (var item in Content.chapterFiveItems) Story.Collect(item);
+                    foreach (var item in Content.chapterFiveItems)
+                        if(item.id!="M5_WARD_CHARM"||!Story.State.inventory.Exists(i=>i.id=="RUSH_WARD"))Story.Collect(item);
                 if (id is "M5_CHOICE_RETURN" or "M5_CHOICE_LEAVE" or "M5_CHOICE_HARM")
                 {
                     Story.RecordChoice(id);

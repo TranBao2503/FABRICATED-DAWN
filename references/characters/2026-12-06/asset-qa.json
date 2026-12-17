@@ -1,0 +1,478 @@
+[
+  {
+    "file": "prepared/bang/flee.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.6336,
+    "silhouetteBounds": [
+      55,
+      41,
+      943,
+      1478
+    ],
+    "sha256": "fb2da0f44cfcbad9a61ac616e32f17f2aa599ced2b53d8924e2bc26ec7929b52",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/neutral.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7399,
+    "silhouetteBounds": [
+      310,
+      38,
+      709,
+      1515
+    ],
+    "sha256": "bcfc7119452557a1feedcb4245c6dca789e0ab5a0024815b766394b22fbf8099",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/ritual-back.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7352,
+    "silhouetteBounds": [
+      304,
+      27,
+      716,
+      1516
+    ],
+    "sha256": "df6520dfdf422068abadd7375909939cbfa346c5840f941befcc8075a0b366d2",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/seated-meal.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7784,
+    "silhouetteBounds": [
+      219,
+      321,
+      765,
+      1502
+    ],
+    "sha256": "15e97f35875420fcdd35f202b7a5bc50dbfc1db817f430302fc8a343587995ac",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/startled.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7531,
+    "silhouetteBounds": [
+      276,
+      39,
+      752,
+      1512
+    ],
+    "sha256": "6f440c5da3ce643fa7c1cd44aa1063cd2d422e216041d1b04262d42054e85c11",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/talk.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7447,
+    "silhouetteBounds": [
+      231,
+      38,
+      714,
+      1515
+    ],
+    "sha256": "d93b17c8040cebe48b3205de62b80608fc4a21a863cb9d63b482a0e08bf8bf9c",
+    "issues": []
+  },
+  {
+    "file": "prepared/bang/uneasy.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.761,
+    "silhouetteBounds": [
+      334,
+      37,
+      686,
+      1516
+    ],
+    "sha256": "7206405d56ba337a207d8fd7c1eedb79d32cdcd9592175582bf76bd80d32f936",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/flee.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.6495,
+    "silhouetteBounds": [
+      51,
+      89,
+      957,
+      1485
+    ],
+    "sha256": "f75e81567abe2d6aecd9d2983ac0bb2b95764fcb2752b0293574b80dcb50d575",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/neutral.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7358,
+    "silhouetteBounds": [
+      298,
+      47,
+      735,
+      1512
+    ],
+    "sha256": "8e1a175cd18df34952c3a39ca7c95b554f736094d02132d84660521ec27af65d",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/ritual-back.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7427,
+    "silhouetteBounds": [
+      307,
+      40,
+      712,
+      1507
+    ],
+    "sha256": "624546ccb3ad7bc1b6200069579c5c08c990c9e184afb49c964b6674f4e6621c",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/seated-meal.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7797,
+    "silhouetteBounds": [
+      221,
+      353,
+      777,
+      1504
+    ],
+    "sha256": "41015e9eeed114d4f5a5c18e8ee19a2b96b0072913f2355266c5c3449d4cf2c6",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/startled.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.726,
+    "silhouetteBounds": [
+      255,
+      47,
+      740,
+      1499
+    ],
+    "sha256": "a5236733f4d8bfa031dc0c8dd3540f51a6e1fe5aa458f0da4e1dbf2ae9c8d9f2",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/talk.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7342,
+    "silhouetteBounds": [
+      223,
+      45,
+      742,
+      1511
+    ],
+    "sha256": "e126ed4cb5443aa29f46a38c145f7508bbf8d033204a716c007a705677f58ce4",
+    "issues": []
+  },
+  {
+    "file": "prepared/bao/uneasy.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7538,
+    "silhouetteBounds": [
+      321,
+      46,
+      721,
+      1511
+    ],
+    "sha256": "09ef00906c9f4eca794dbe172feebe50a25017be97b52a8ed7e74068f92b6ed9",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/flee.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.701,
+    "silhouetteBounds": [
+      42,
+      80,
+      934,
+      1495
+    ],
+    "sha256": "afd36466ee48cab8861e74251cee5805ec6aa08a81309829469200a6d52e158f",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/neutral.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7421,
+    "silhouetteBounds": [
+      292,
+      31,
+      698,
+      1523
+    ],
+    "sha256": "0ab854153e2bceafd80ef237210df0bf4bfb9bd0546f47e8b8ba48f0ffeec296",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/ritual-back.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.753,
+    "silhouetteBounds": [
+      301,
+      26,
+      707,
+      1508
+    ],
+    "sha256": "edcac2b2b1e4ede18dbf3f9a7543869bccd7631d59e0c95ae742fec1ba7df3fd",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/seated-meal.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7579,
+    "silhouetteBounds": [
+      242,
+      311,
+      828,
+      1503
+    ],
+    "sha256": "c25db12f8b20f4f8c1fd75aaf37702ae170e2e73a1d1624da5a2f93b040f08db",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/startled.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7382,
+    "silhouetteBounds": [
+      239,
+      38,
+      798,
+      1521
+    ],
+    "sha256": "f9f43e46a95b368dca0f005ee5a8ce4c29b34c03759f5ea2c0c06defc2013f50",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/talk.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.744,
+    "silhouetteBounds": [
+      288,
+      31,
+      813,
+      1522
+    ],
+    "sha256": "c8e74087b5f28f5b70ff0ab596183ae28c4aca42e0bcd24e43f27e6eccb1f055",
+    "issues": []
+  },
+  {
+    "file": "prepared/bia/uneasy.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7664,
+    "silhouetteBounds": [
+      315,
+      31,
+      673,
+      1523
+    ],
+    "sha256": "28dca11348a170e602edeee1700ff84d13b1eff13aa17db74f1caacd64a3f3db",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/flee.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.6842,
+    "silhouetteBounds": [
+      35,
+      45,
+      886,
+      1508
+    ],
+    "sha256": "0ad83fe6e3195cb463507f16b7ebf21a1dc5fae40ca74d1a3ea9970d4f999c04",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/neutral.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7361,
+    "silhouetteBounds": [
+      294,
+      34,
+      695,
+      1521
+    ],
+    "sha256": "617ab89e02a2c1af0623aca33feaadeb83eae8d33a6acd7141f25dd6a365f016",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/ritual-back.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7372,
+    "silhouetteBounds": [
+      297,
+      36,
+      725,
+      1508
+    ],
+    "sha256": "75c6880dacbf48033ca6aa057da9ffac351479b8e62747253fcd2ddeb0997714",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/seated-meal.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7618,
+    "silhouetteBounds": [
+      192,
+      319,
+      791,
+      1489
+    ],
+    "sha256": "de7c8a2371efc66bb8d11bd0efdcff7ab05a6f13eea124fa0e4369a87264de16",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/startled.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7538,
+    "silhouetteBounds": [
+      244,
+      38,
+      767,
+      1520
+    ],
+    "sha256": "14f6a999445308f878df6cee3467823d7712efbb9c7cf3b9ae8c2af451a049fc",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/talk.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7333,
+    "silhouetteBounds": [
+      288,
+      33,
+      802,
+      1521
+    ],
+    "sha256": "880a26c482d94dc7d76b9bf477becf435676f801fafc96f0bdbccedb382c687d",
+    "issues": []
+  },
+  {
+    "file": "prepared/nam/uneasy.png",
+    "size": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA",
+    "transparentFraction": 0.7603,
+    "silhouetteBounds": [
+      310,
+      34,
+      676,
+      1520
+    ],
+    "sha256": "02da6e5c2c5d8c8adea3518a88615c4064518f7150d62e2b23cbd6840cb56144",
+    "issues": []
+  }
+]

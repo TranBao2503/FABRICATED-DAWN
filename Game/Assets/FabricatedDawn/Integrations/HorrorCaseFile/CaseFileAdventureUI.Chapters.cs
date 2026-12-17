@@ -62,6 +62,8 @@ namespace FabricatedDawn.CaseFile
 
         public void BeginCurrentChapter()
         {
+            ResetRitualPov();
+            audioPlayer?.StopAll();
             session = new AdventureSession(content);
 #if UNITY_EDITOR
             // Opening a chapter directly in the Editor is a preview, not a chapter-select feature in the game.
@@ -72,6 +74,7 @@ namespace FabricatedDawn.CaseFile
             feedback = session.CurrentRoom.chapter is 7 or 8 && !string.IsNullOrWhiteSpace(session.CurrentRoom.description)
                 ? session.CurrentRoom.description : "Bắt đầu hành trình của Nam.";
             Show(CaseFileScreen.Hud);
+            Sound("new-game");
         }
 
         private void RestartGame()
@@ -84,9 +87,12 @@ namespace FabricatedDawn.CaseFile
             }
 #endif
             chapterPreview = false;
+            ResetRitualPov();
+            audioPlayer?.StopAll();
             session = new AdventureSession(content);
             feedback = "Bắt đầu hành trình của Nam.";
             Show(CaseFileScreen.Hud);
+            Sound("new-game");
         }
 
         private void LateUpdate()

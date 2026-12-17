@@ -1,0 +1,634 @@
+{
+  "version": "draft-1",
+  "date": "2026-12-06",
+  "status": "bia-bang-bao-imported-2026-12-13; nam-preview-only-first-person",
+  "sourceFolder": "https://drive.google.com/drive/folders/1EWsv2qo0grzNEnZjP4o0EamjCM-eLoT_",
+  "userConfirmedMapping": {
+    "Nhân vật chính.webp": "Nam",
+    "nhân vật 2.webp": "Bia",
+    "Nhân vật 3.png": "Băng",
+    "Nhân vật 4.webp": "Bảo"
+  },
+  "ghostMapping": {
+    "Ma cười 1.jpg": "M2 fifth person and threshold apparition; user selected 2026-12-13",
+    "others": "pending user assignment; preserve originals"
+  },
+  "assets": [
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "neutral",
+      "label": "Đứng bình thường",
+      "file": "nam/neutral.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        294,
+        34,
+        695,
+        1521
+      ],
+      "alpha": true,
+      "sha256": "617ab89e02a2c1af0623aca33feaadeb83eae8d33a6acd7141f25dd6a365f016",
+      "context": "Mẫu nhận dạng và tư thế nghỉ",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": ""
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "talk",
+      "label": "Nói chuyện",
+      "file": "nam/talk.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        288,
+        33,
+        802,
+        1521
+      ],
+      "alpha": true,
+      "sha256": "880a26c482d94dc7d76b9bf477becf435676f801fafc96f0bdbccedb382c687d",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": ""
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "uneasy",
+      "label": "Lo lắng / nghi ngờ",
+      "file": "nam/uneasy.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        310,
+        34,
+        676,
+        1520
+      ],
+      "alpha": true,
+      "sha256": "02da6e5c2c5d8c8adea3518a88615c4064518f7150d62e2b23cbd6840cb56144",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": ""
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "startled",
+      "label": "Giật mình",
+      "file": "nam/startled.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        244,
+        38,
+        767,
+        1520
+      ],
+      "alpha": true,
+      "sha256": "14f6a999445308f878df6cee3467823d7712efbb9c7cf3b9ae8c2af451a049fc",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": ""
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "ritual-back",
+      "label": "Quay lưng · Vỗ Vai Ma",
+      "file": "nam/ritual-back.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        297,
+        36,
+        725,
+        1508
+      ],
+      "alpha": true,
+      "sha256": "75c6880dacbf48033ca6aa057da9ffac351479b8e62747253fcd2ddeb0997714",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": ""
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "flee",
+      "label": "Chạy thoát · key pose",
+      "file": "nam/flee.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        35,
+        45,
+        886,
+        1508
+      ],
+      "alpha": true,
+      "sha256": "0ad83fe6e3195cb463507f16b7ebf21a1dc5fae40ca74d1a3ea9970d4f999c04",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": "Static key pose, not an animation clip."
+    },
+    {
+      "character": "nam",
+      "name": "Nam",
+      "variant": "seated-meal",
+      "label": "Ngồi ăn / trò chuyện",
+      "file": "nam/seated-meal.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        192,
+        319,
+        791,
+        1489
+      ],
+      "alpha": true,
+      "sha256": "de7c8a2371efc66bb8d11bd0efdcff7ab05a6f13eea124fa0e4369a87264de16",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "integration": "portrait_or_cutscene_only_for_first_person_player",
+      "notes": "Seat/pelvis alignment must be checked against scene furniture; chair and dishes excluded."
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "neutral",
+      "label": "Đứng bình thường",
+      "file": "bia/neutral.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        292,
+        31,
+        698,
+        1523
+      ],
+      "alpha": true,
+      "sha256": "0ab854153e2bceafd80ef237210df0bf4bfb9bd0546f47e8b8ba48f0ffeec296",
+      "context": "Mẫu nhận dạng và tư thế nghỉ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "talk",
+      "label": "Nói chuyện",
+      "file": "bia/talk.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        288,
+        31,
+        813,
+        1522
+      ],
+      "alpha": true,
+      "sha256": "c8e74087b5f28f5b70ff0ab596183ae28c4aca42e0bcd24e43f27e6eccb1f055",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "uneasy",
+      "label": "Lo lắng / nghi ngờ",
+      "file": "bia/uneasy.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        315,
+        31,
+        673,
+        1523
+      ],
+      "alpha": true,
+      "sha256": "28dca11348a170e602edeee1700ff84d13b1eff13aa17db74f1caacd64a3f3db",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "startled",
+      "label": "Giật mình",
+      "file": "bia/startled.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        239,
+        38,
+        798,
+        1521
+      ],
+      "alpha": true,
+      "sha256": "f9f43e46a95b368dca0f005ee5a8ce4c29b34c03759f5ea2c0c06defc2013f50",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "ritual-back",
+      "label": "Quay lưng · Vỗ Vai Ma",
+      "file": "bia/ritual-back.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        301,
+        26,
+        707,
+        1508
+      ],
+      "alpha": true,
+      "sha256": "edcac2b2b1e4ede18dbf3f9a7543869bccd7631d59e0c95ae742fec1ba7df3fd",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "flee",
+      "label": "Chạy thoát · key pose",
+      "file": "bia/flee.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        42,
+        80,
+        934,
+        1495
+      ],
+      "alpha": true,
+      "sha256": "afd36466ee48cab8861e74251cee5805ec6aa08a81309829469200a6d52e158f",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Static key pose, not an animation clip."
+    },
+    {
+      "character": "bia",
+      "name": "Bia",
+      "variant": "seated-meal",
+      "label": "Ngồi ăn / trò chuyện",
+      "file": "bia/seated-meal.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        242,
+        311,
+        828,
+        1503
+      ],
+      "alpha": true,
+      "sha256": "c25db12f8b20f4f8c1fd75aaf37702ae170e2e73a1d1624da5a2f93b040f08db",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Seat/pelvis alignment must be checked against scene furniture; chair and dishes excluded."
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "neutral",
+      "label": "Đứng bình thường",
+      "file": "bang/neutral.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        310,
+        38,
+        709,
+        1515
+      ],
+      "alpha": true,
+      "sha256": "bcfc7119452557a1feedcb4245c6dca789e0ab5a0024815b766394b22fbf8099",
+      "context": "Mẫu nhận dạng và tư thế nghỉ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "talk",
+      "label": "Nói chuyện",
+      "file": "bang/talk.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        231,
+        38,
+        714,
+        1515
+      ],
+      "alpha": true,
+      "sha256": "d93b17c8040cebe48b3205de62b80608fc4a21a863cb9d63b482a0e08bf8bf9c",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "uneasy",
+      "label": "Lo lắng / nghi ngờ",
+      "file": "bang/uneasy.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        334,
+        37,
+        686,
+        1516
+      ],
+      "alpha": true,
+      "sha256": "7206405d56ba337a207d8fd7c1eedb79d32cdcd9592175582bf76bd80d32f936",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "startled",
+      "label": "Giật mình",
+      "file": "bang/startled.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        276,
+        39,
+        752,
+        1512
+      ],
+      "alpha": true,
+      "sha256": "6f440c5da3ce643fa7c1cd44aa1063cd2d422e216041d1b04262d42054e85c11",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "ritual-back",
+      "label": "Quay lưng · Vỗ Vai Ma",
+      "file": "bang/ritual-back.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        304,
+        27,
+        716,
+        1516
+      ],
+      "alpha": true,
+      "sha256": "df6520dfdf422068abadd7375909939cbfa346c5840f941befcc8075a0b366d2",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "flee",
+      "label": "Chạy thoát · key pose",
+      "file": "bang/flee.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        55,
+        41,
+        943,
+        1478
+      ],
+      "alpha": true,
+      "sha256": "fb2da0f44cfcbad9a61ac616e32f17f2aa599ced2b53d8924e2bc26ec7929b52",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Static key pose, not an animation clip."
+    },
+    {
+      "character": "bang",
+      "name": "Băng",
+      "variant": "seated-meal",
+      "label": "Ngồi ăn / trò chuyện",
+      "file": "bang/seated-meal.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        219,
+        321,
+        765,
+        1502
+      ],
+      "alpha": true,
+      "sha256": "15e97f35875420fcdd35f202b7a5bc50dbfc1db817f430302fc8a343587995ac",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Seat/pelvis alignment must be checked against scene furniture; chair and dishes excluded."
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "neutral",
+      "label": "Đứng bình thường",
+      "file": "bao/neutral.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        298,
+        47,
+        735,
+        1512
+      ],
+      "alpha": true,
+      "sha256": "8e1a175cd18df34952c3a39ca7c95b554f736094d02132d84660521ec27af65d",
+      "context": "Mẫu nhận dạng và tư thế nghỉ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "talk",
+      "label": "Nói chuyện",
+      "file": "bao/talk.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        223,
+        45,
+        742,
+        1511
+      ],
+      "alpha": true,
+      "sha256": "e126ed4cb5443aa29f46a38c145f7508bbf8d033204a716c007a705677f58ce4",
+      "context": "M1 sinh hoạt/bữa cơm; M3 trao đổi thông tin",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "uneasy",
+      "label": "Lo lắng / nghi ngờ",
+      "file": "bao/uneasy.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        321,
+        46,
+        721,
+        1511
+      ],
+      "alpha": true,
+      "sha256": "09ef00906c9f4eca794dbe172feebe50a25017be97b52a8ed7e74068f92b6ed9",
+      "context": "M1 nghe kể dấu hiệu lạ; M3 điều tra; M4 mắc kẹt",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "startled",
+      "label": "Giật mình",
+      "file": "bao/startled.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        255,
+        47,
+        740,
+        1499
+      ],
+      "alpha": true,
+      "sha256": "a5236733f4d8bfa031dc0c8dd3540f51a6e1fe5aa458f0da4e1dbf2ae9c8d9f2",
+      "context": "M2 nhận ra người thứ năm; phản ứng khi thấy hiện tượng lạ",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "ritual-back",
+      "label": "Quay lưng · Vỗ Vai Ma",
+      "file": "bao/ritual-back.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        307,
+        40,
+        712,
+        1507
+      ],
+      "alpha": true,
+      "sha256": "624546ccb3ad7bc1b6200069579c5c08c990c9e184afb49c964b6674f4e6621c",
+      "context": "M2 Vỗ Vai Ma: người đứng ở góc quay mặt vào tường",
+      "integration": "unassigned_scene_sprite",
+      "notes": ""
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "flee",
+      "label": "Chạy thoát · key pose",
+      "file": "bao/flee.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        51,
+        89,
+        957,
+        1485
+      ],
+      "alpha": true,
+      "sha256": "f75e81567abe2d6aecd9d2983ac0bb2b95764fcb2752b0293574b80dcb50d575",
+      "context": "M2 chạy về phòng thờ; tư thế chạy tĩnh để ghép chuyển động sau",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Static key pose, not an animation clip."
+    },
+    {
+      "character": "bao",
+      "name": "Bảo",
+      "variant": "seated-meal",
+      "label": "Ngồi ăn / trò chuyện",
+      "file": "bao/seated-meal.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "silhouetteBoundsTopLeftPx": [
+        221,
+        353,
+        777,
+        1504
+      ],
+      "alpha": true,
+      "sha256": "41015e9eeed114d4f5a5c18e8ee19a2b96b0072913f2355266c5c3449d4cf2c6",
+      "context": "M1 bữa cơm đời thường; cần ghép đúng mặt ghế khi tích hợp",
+      "integration": "unassigned_scene_sprite",
+      "notes": "Seat/pelvis alignment must be checked against scene furniture; chair and dishes excluded."
+    }
+  ]
+}

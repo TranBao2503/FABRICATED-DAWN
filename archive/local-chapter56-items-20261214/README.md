@@ -1,0 +1,1 @@
+Unused local M5 item copies kept from main fef9388. Active fullgame items live in Game/Assets/FabricatedDawn/Data/Items and retain their GUIDs. No active scene or data asset referenced these copies when archived.
